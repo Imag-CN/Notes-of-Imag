@@ -279,7 +279,9 @@ The question is whether such a polynomial exists for $m\geq2$.
 
 > [!question] 7.2 Hurwitz–Radon Function
 > For an arbitrary field $K$, define
-> $$r_K(n)=\max\{\dim_K W:W\leq M_n(K),\ W\setminus\{0\}\subseteq\operatorname{GL}_n(K)\}.$$
+> $$
+> r_K(n)=\max\{\dim_K W:W\leq M_n(K),\ W\setminus\{0\}\subseteq\operatorname{GL}_n(K)\}.
+> $$
 >
 > For every real closed field $K$, it is known that $r_K(n)=\rho(n)$, where $\rho$ is the Hurwitz–Radon function given by
 > $$\rho(2^{4a+b}u)=8a+2^b,$$
