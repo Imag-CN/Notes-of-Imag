@@ -13,19 +13,6 @@ The standard proof uses characteristic classes, specifically the Stiefel–Whitn
 By introducing a sign invariant, we shall give a more elementary proof using only linear algebra and basic continuity arguments.
 ___
 
-Before introducing our sign invariant, we first make a few elementary deductions from the original problem:
-
-The problem is equivalent to
-$$
-\det(xI+yA+zB)\neq0
-$$
-for every $(x,y,z)\neq(0,0,0)$.
-
-Equivalently, for every $(y,z)\neq(0,0)$, the matrix $yA+zB$ has no real eigenvalues.
-
-In particular, $A$ has no real eigenvalues, so $n$ must be even, thus let $n=2m$.
-___
-
 > [!definition] Definition 2.1 (Spectral Projection)
 > Denote the space of real matrices without real eigenvalues by
 > $$\Omega_{2m}=\{A\in M_{2m}(\mathbb R):\operatorname{Spec}(A)\cap\mathbb R=\varnothing\}.$$
@@ -68,8 +55,12 @@ ___
 > J_A=i(2E_A-I).
 > $$
 > By Proposition 2.2,
-> $$J_A\in M_{2m}(\mathbb R),\quad J_A^2=-I,\quad J_{-A}=-J_A.$$
+> $$
+> J_A\in M_{2m}(\mathbb R),\quad J_A^2=-I,\quad J_{-A}=-J_A.
+> $$
 > Moreover, $A\mapsto J_A$ is continuous.
+> 
+> This indicates that every element in $\Omega_{{2m}}$ induces a complex structure. 
 
 > [!lemma] Proposition 3.2
 > If $J\in M_{2m}(\mathbb R)$ satisfies $J^2=-I$, then $J-J^t$ is an invertible skew-symmetric matrix.
@@ -79,7 +70,7 @@ Clearly, $J-J^t$ is skew-symmetric. Since $J^2=-I$,
 $$J-J^t=J(I+JJ^t).$$
 As $I+JJ^t$ is positive definite and $J$ is invertible, $J-J^t$ is invertible.
 
-> [!definition] 3.3 Sign Invariant
+> [!definition] Definition 3.3 (Sign Invariant)
 > Define
 > $$\varepsilon:\Omega_{2m}\to\{\pm1\}$$
 > by
@@ -88,61 +79,71 @@ As $I+JJ^t$ is positive definite and $J$ is invertible, $J-J^t$ is invertible.
 > $$\varepsilon(A)=\operatorname{sgn}\operatorname{Pf}\big(i(E_A-E_A^t)\big).$$
 > By Lemma 3.2 and the identity $\operatorname{Pf}(M)^2=\det M$, this invariant is well-defined.
 
-> [!theorem] 3.4 Properties of the Sign Invariant
+> [!theorem] Proposition 3.4
 > - $\varepsilon$ is continuous.
 > - $\varepsilon(-A)=(-1)^m\varepsilon(A)$.
 
-**Proof.**
-
+**Proof:**
 Since $A\mapsto J_A$ is continuous and the Pfaffian is a polynomial in the matrix entries, the map
 $$A\mapsto\operatorname{Pf}(J_A-J_A^t)$$
 is continuous and nowhere vanishing. Hence $\varepsilon$ is continuous.
 
 On the other hand, $J_{-A}=-J_A$. By the homogeneity of the Pfaffian,
 $$\operatorname{Pf}(-M)=(-1)^m\operatorname{Pf}(M).$$
-Therefore $\varepsilon(-A)=(-1)^m\varepsilon(A)$. $\square$
+Therefore $\varepsilon(-A)=(-1)^m\varepsilon(A)$.
+___
+Now go back to the original problem.
 
-## 4. Application
+**Proof of 1.1:**
+The condition is equivalent to
+$$
+\det(xI+yA+zB)\neq0
+$$
+for every $(x,y,z)\neq(0,0,0)$.
 
-> [!theorem] 4.1
-> Let $A,B\in M_n(\mathbb R)$. If $v,Av,Bv$ are linearly independent for every nonzero vector $v\in\mathbb R^n$, then $4\mid n$.
+Equivalently, for every $(y,z)\neq(0,0)$, the matrix $yA+zB$ has no real eigenvalues, i.e. $xA+yB\in\Omega_{2m}$.
 
-**Proof.**
-
-By Remark 1.2, $n=2m$ and $xA+yB\in\Omega_{2m}$ for every $(x,y)\neq(0,0)$.
+In particular, $A$ has no real eigenvalues, so $n$ must be even, thus let $n=2m$.
 
 Consider the continuous path
-$$C:[0,\pi]\to\Omega_{2m},\quad t\mapsto\cos t\,A+\sin t\,B.$$
+$$
+C:[0,\pi]\to\Omega_{2m},\quad t\mapsto\cos t\,A+\sin t\,B.
+$$
 
 Since $\varepsilon$ is continuous and $\{\pm1\}$ is discrete, $\varepsilon\circ C$ must be constant. Thus
-$$\varepsilon(A)=\varepsilon(-A)=(-1)^m\varepsilon(A).$$
+$$
+\varepsilon(A)=\varepsilon(-A)=(-1)^m\varepsilon(A).
+$$
 
-Hence $m$ is even, and therefore $4\mid n$. $\square$
+Hence $m$ is even, and therefore $4\mid n$. 
 
-> [!corollary] 4.2 Real Closed Fields
-> Theorem 4.1 holds over every real closed field.
+> [!corollary] Corollary 4.1
+> Problem 1.1 holds over every real closed field.
 
-**Proof.**
+**Proof:**
+For each fixed $n$, the assertion of Problem 1.1 is expressible as a first-order sentence in the language of ordered fields.
 
-For each fixed $n$, the assertion of Theorem 4.1 is expressible as a first-order sentence in the language of ordered fields.
+The result follows from the completeness of $\operatorname{RCF}$.
 
-The result follows from the completeness of $\operatorname{RCF}$. $\square$
-
-> [!remark] 4.3
+> [!tip] Remark 4.2
 > Alternatively, the entire construction can be carried out over an arbitrary real closed field. The resulting invariant $\varepsilon$ is continuous and semialgebraic.
 >
 > Replacing the trigonometric path by a piecewise linear path from $A$ to $B$ and then to $-A$, the proof follows from semialgebraic connectedness.
 
-## 5. Further Properties
+___
+This sign invariant has some further properties.
 
-> [!proposition] 5.1 Orientation
+> [!proposition] Proposition 5.1 (Orientation)
 > Let $z_1,\ldots,z_m$ be any basis of $V_+(A)$. Then
-> $$\varepsilon(A)=\operatorname{sgn}\det(\operatorname{Re}z_1,\operatorname{Im}z_1,\ldots,\operatorname{Re}z_m,\operatorname{Im}z_m).$$
+> $$
+>\varepsilon(A)=\operatorname{sgn}\det(\operatorname{Re}z_1,\operatorname{Im}z_1,\ldots,\operatorname{Re}z_m,\operatorname{Im}z_m).
+>$$
 > In particular, for every $P\in\operatorname{GL}_{2m}(\mathbb R)$,
-> $$\varepsilon(PAP^{-1})=\operatorname{sgn}(\det P)\varepsilon(A).$$
+>$$
+>\varepsilon(PAP^{-1})=\operatorname{sgn}(\det P)\varepsilon(A).
+>$$
 
-**Proof.**
-
+**Proof:**
 Since $V_+(A)\oplus\overline{V_+(A)}=\mathbb C^{2m}$, the determinant above is nonzero.
 
 A complex change of basis $Q\in\operatorname{GL}_m(\mathbb C)$ induces a real change of basis whose determinant is
@@ -150,40 +151,51 @@ $$\det Q\cdot\overline{\det Q}=|\det Q|^2>0.$$
 Thus the sign is independent of the choice of basis.
 
 Let
-$$P_0=(\operatorname{Re}z_1,\operatorname{Im}z_1,\ldots,\operatorname{Re}z_m,\operatorname{Im}z_m).$$
+$$
+P_0=(\operatorname{Re}z_1,\operatorname{Im}z_1,\ldots,\operatorname{Re}z_m,\operatorname{Im}z_m).
+$$
 Then $J_A=P_0J_0P_0^{-1}$, where
-$$J_0=\operatorname{diag}\left(
+$$
+J_0=\operatorname{diag}\left(
 \begin{pmatrix}0&1\\-1&0\end{pmatrix},
 \ldots,
 \begin{pmatrix}0&1\\-1&0\end{pmatrix}
-\right).$$
+\right).
+$$
 
 Set $G=P_0^tP_0$. Then
 $$P_0^t(J_A-J_A^t)P_0=GJ_0+J_0G.$$
 
 For every positive definite $G$, the matrix $GJ_0+J_0G$ is invertible, since
-$$GJ_0+J_0G=(G+J_0^tGJ_0)J_0.$$
+$$
+GJ_0+J_0G=(G+J_0^tGJ_0)J_0.
+$$
 
 By deforming $G$ to $I$ through positive definite matrices, we obtain
 $$\operatorname{sgn}\operatorname{Pf}(GJ_0+J_0G)=\operatorname{sgn}\operatorname{Pf}(2J_0)=1.$$
 
 The Pfaffian congruence identity
-$$\operatorname{Pf}(P^tMP)=\det(P)\operatorname{Pf}(M)$$
+$$
+\operatorname{Pf}(P^tMP)=\det(P)\operatorname{Pf}(M)
+$$
 therefore gives $\varepsilon(A)=\operatorname{sgn}\det P_0$.
 
-The similarity transformation formula follows immediately. $\square$
+The similarity transformation formula follows immediately.
 
 > [!proposition] 5.2 Connected Components
 > The space $\Omega_{2m}$ has exactly two path-connected components, distinguished by $\varepsilon$.
 
-**Proof.**
-
+**Proof:**
 Let
-$$\mathcal J_{2m}=\{J\in M_{2m}(\mathbb R):J^2=-I\}$$
+$$
+\mathcal J_{2m}=\{J\in M_{2m}(\mathbb R):J^2=-I\}
+$$
 be the space of linear complex structures.
 
 The map
-$$H:\Omega_{2m}\times[0,1]\to\Omega_{2m},\quad H(A,t)=(1-t)A+tJ_A$$
+$$
+H:\Omega_{2m}\times[0,1]\to\Omega_{2m},\quad H(A,t)=(1-t)A+tJ_A
+$$
 defines a strong deformation retraction onto $\mathcal J_{2m}$.
 
 Indeed, $A$ commutes with $J_A$, and the eigenvalues of $H(A,t)$ on $V_\pm(A)$ are of the form $(1-t)\lambda\pm ti$. Their imaginary parts remain nonzero throughout the deformation.
@@ -191,9 +203,11 @@ Indeed, $A$ commutes with $J_A$, and the eigenvalues of $H(A,t)$ on $V_\pm(A)$ a
 Moreover, $J_A=A$ whenever $A\in\mathcal J_{2m}$.
 
 Every linear complex structure is conjugate to the standard complex structure, whose stabilizer is $\operatorname{GL}_m(\mathbb C)$. Hence
-$$\mathcal J_{2m}\cong\operatorname{GL}_{2m}(\mathbb R)/\operatorname{GL}_m(\mathbb C).$$
+$$
+\mathcal J_{2m}\cong\operatorname{GL}_{2m}(\mathbb R)/\operatorname{GL}_m(\mathbb C).
+$$
 
-Since $\operatorname{GL}_m(\mathbb C)$ is contained in $\operatorname{GL}_{2m}^+(\mathbb R)$, the quotient has exactly two path-connected components, distinguished by the induced orientation. By Proposition 5.1, these components are precisely the fibers of $\varepsilon$. $\square$
+Since $\operatorname{GL}_m(\mathbb C)$ is contained in $\operatorname{GL}_{2m}^+(\mathbb R)$, the quotient has exactly two path-connected components, distinguished by the induced orientation. By Proposition 5.1, these components are precisely the fibers of $\varepsilon$.
 
 > [!remark] 5.3 Homotopy Type
 > The space of linear complex structures deformation retracts onto the space of orthogonal complex structures. Consequently,
