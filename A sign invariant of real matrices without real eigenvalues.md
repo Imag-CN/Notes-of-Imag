@@ -60,7 +60,7 @@ ___
 > $$
 > Moreover, $A\mapsto J_A$ is continuous.
 > 
-> This indicates that every element in $\Omega_{{2m}}$ induces a complex structure. 
+> Thus every element in $\Omega_{{2m}}$ induces a complex structure. 
 
 > [!lemma] Proposition 3.2
 > If $J\in M_{2m}(\mathbb R)$ satisfies $J^2=-I$, then $J-J^t$ is an invertible skew-symmetric matrix.
@@ -77,7 +77,7 @@ As $I+JJ^t$ is positive definite and $J$ is invertible, $J-J^t$ is invertible.
 > $$\varepsilon(A)=\operatorname{sgn}\operatorname{Pf}(J_A-J_A^t).$$
 > Equivalently,
 > $$\varepsilon(A)=\operatorname{sgn}\operatorname{Pf}\big(i(E_A-E_A^t)\big).$$
-> By Lemma 3.2 and the identity $\operatorname{Pf}(M)^2=\det M$, this invariant is well-defined.
+> By Proposition 3.2 and the identity $\operatorname{Pf}(M)^2=\det M$, this invariant is well-defined.
 
 > [!theorem] Proposition 3.4
 > - $\varepsilon$ is continuous.
@@ -92,7 +92,7 @@ On the other hand, $J_{-A}=-J_A$. By the homogeneity of the Pfaffian,
 $$\operatorname{Pf}(-M)=(-1)^m\operatorname{Pf}(M).$$
 Therefore $\varepsilon(-A)=(-1)^m\varepsilon(A)$.
 ___
-Now go back to the original problem.
+We now return to the original problem.
 
 **Proof of 1.1:**
 The condition is equivalent to
@@ -101,9 +101,9 @@ $$
 $$
 for every $(x,y,z)\neq(0,0,0)$.
 
-Equivalently, for every $(y,z)\neq(0,0)$, the matrix $yA+zB$ has no real eigenvalues, i.e. $xA+yB\in\Omega_{2m}$.
+Equivalently, for every $(y,z)\neq(0,0)$, the matrix $yA+zB$ has no real eigenvalues.
 
-In particular, $A$ has no real eigenvalues, so $n$ must be even, thus let $n=2m$.
+In particular, $A$ has no real eigenvalues, so $n$ must be even. Write $n=2m$. Then $yA+zB\in\Omega_{2m}$ for every $(y,z)\neq(0,0)$.
 
 Consider the continuous path
 $$
@@ -118,7 +118,7 @@ $$
 Hence $m$ is even, and therefore $4\mid n$. 
 
 > [!corollary] Corollary 4.1
-> Problem 1.1 holds over every real closed field.
+>The conclusion of Problem 1.1 remains valid over every real closed field.|
 
 **Proof:**
 For each fixed $n$, the assertion of Problem 1.1 is expressible as a first-order sentence in the language of ordered fields.
@@ -144,41 +144,28 @@ This sign invariant has some further properties.
 >$$
 
 **Proof:**
-Since $V_+(A)\oplus\overline{V_+(A)}=\mathbb C^{2m}$, the determinant above is nonzero.
-
-A complex change of basis $Q\in\operatorname{GL}_m(\mathbb C)$ induces a real change of basis whose determinant is
-$$\det Q\cdot\overline{\det Q}=|\det Q|^2>0.$$
-Thus the sign is independent of the choice of basis.
+Since $V_+(A)\oplus\overline{V_+(A)}=\mathbb C^{2m}$, the determinant is nonzero. Moreover, a complex change of basis $Q$ induces a real change of basis with determinant $|\det Q|^2>0$. Hence its sign is independent of the choice of basis.
 
 Let
-$$
-P_0=(\operatorname{Re}z_1,\operatorname{Im}z_1,\ldots,\operatorname{Re}z_m,\operatorname{Im}z_m).
-$$
-Then $J_A=P_0J_0P_0^{-1}$, where
-$$
-J_0=\operatorname{diag}\left(
+$$P=(\operatorname{Re}z_1,\operatorname{Im}z_1,\ldots,\operatorname{Re}z_m,\operatorname{Im}z_m).$$
+Then $J_A=PJ_0P^{-1}$, where
+$$J_0=\operatorname{diag}\left(
 \begin{pmatrix}0&1\\-1&0\end{pmatrix},
 \ldots,
 \begin{pmatrix}0&1\\-1&0\end{pmatrix}
-\right).
-$$
+\right).$$
 
-Set $G=P_0^tP_0$. Then
-$$P_0^t(J_A-J_A^t)P_0=GJ_0+J_0G.$$
+Set $G=P^tP$ and $D=G+J_0^tGJ_0$. Then
+$$P^t(J_A-J_A^t)P=DJ_0.$$
 
-For every positive definite $G$, the matrix $GJ_0+J_0G$ is invertible, since
-$$
-GJ_0+J_0G=(G+J_0^tGJ_0)J_0.
-$$
+Since $D$ is positive definite and commutes with $J_0$, so does $D^{1/2}$. Hence
+$$DJ_0=D^{1/2}J_0D^{1/2}.$$
 
-By deforming $G$ to $I$ through positive definite matrices, we obtain
-$$\operatorname{sgn}\operatorname{Pf}(GJ_0+J_0G)=\operatorname{sgn}\operatorname{Pf}(2J_0)=1.$$
+By the Pfaffian congruence identity,
+$$\det(P)\operatorname{Pf}(J_A-J_A^t)
+=\det(D^{1/2})\operatorname{Pf}(J_0)>0.$$
 
-The Pfaffian congruence identity
-$$
-\operatorname{Pf}(P^tMP)=\det(P)\operatorname{Pf}(M)
-$$
-therefore gives $\varepsilon(A)=\operatorname{sgn}\det P_0$.
+Therefore $\varepsilon(A)=\operatorname{sgn}\det P$.
 
 The similarity transformation formula follows immediately.
 
@@ -207,19 +194,39 @@ $$
 \mathcal J_{2m}\cong\operatorname{GL}_{2m}(\mathbb R)/\operatorname{GL}_m(\mathbb C).
 $$
 
-Since $\operatorname{GL}_m(\mathbb C)$ is contained in $\operatorname{GL}_{2m}^+(\mathbb R)$, the quotient has exactly two path-connected components, distinguished by the induced orientation. By Proposition 5.1, these components are precisely the fibers of $\varepsilon$.
+Since $\operatorname{GL}_{2m}(\mathbb R)$ has exactly two path-connected components and $\operatorname{GL}_m(\mathbb C)$ is contained in $\operatorname{GL}_{2m}^+(\mathbb R)$, the quotient also has exactly two path-connected components, distinguished by the induced orientation. By Proposition 5.1, these components are precisely the fibers of $\varepsilon$.
 
 > [!remark] 5.3 Homotopy Type
 > The space of linear complex structures deformation retracts onto the space of orthogonal complex structures. Consequently,
 > $$\Omega_{2m}\simeq\operatorname{O}(2m)/\operatorname{U}(m).$$
 > The invariant $\varepsilon$ can therefore be interpreted as the connected-component invariant of this homogeneous space.
 
-## 6. Further Questions
+**Proof:**
+For $J\in\mathcal J_{2m}$, set $G_J=I+J^tJ$. Then $G_J$ is positive definite and $J^tG_JJ=G_J$.
+
+Define
+$$H(J,t)=G_J^{t/2}JG_J^{-t/2}.$$
+
+Clearly, $H(J,t)^2=-I$. Moreover, $H(J,1)$ is orthogonal. If $J$ is already orthogonal, then $G_J=2I$, so $H(J,t)=J$ for every $t$.
+
+Thus $H$ defines a strong deformation retraction onto the space of orthogonal complex structures, which is homeomorphic to $\operatorname{O}(2m)/\operatorname{U}(m)$.
+___
+We conclude with several related questions.
 
 > [!question] 6.1 Polynomial Realization
 > Does there exist a polynomial $F_m\in\mathbb R[x_{11},\ldots,x_{2m,2m}]$ such that
 > $$\operatorname{sgn}F_m(A)=\varepsilon(A)$$
 > for every $A\in\Omega_{2m}$?
+
+For $m=1$, the answer is affirmative. Let
+$$A=\begin{pmatrix}a&b\\c&d\end{pmatrix}\in\Omega_2.$$
+Since $A$ has no real eigenvalues, $(a-d)^2+4bc<0$. Moreover,
+$$J_A=\frac{2A-\operatorname{tr}(A)I}{\sqrt{-((a-d)^2+4bc)}}.$$
+Hence
+$$\varepsilon(A)=\operatorname{sgn}(b-c).$$
+Thus we may take $F_1(A)=b-c$.
+
+The question is whether such a polynomial exists for $m\geq2$.
 
 > [!question] 6.2 Hurwitz–Radon Function
 > For an arbitrary field $K$, define
