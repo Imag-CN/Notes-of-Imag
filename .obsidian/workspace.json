@@ -55,12 +55,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Symmetric factorization of matrices.md",
+                "file": "A sign invariant of real matrices without real eigenvalues.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Symmetric factorization of matrices"
+              "title": "A sign invariant of real matrices without real eigenvalues"
             }
           },
           {
@@ -266,8 +266,8 @@
   },
   "active": "693aeb70c83c74f3",
   "lastOpenFiles": [
-    "A sign invariant of real matrices without real eigenvalues.md",
     "Symmetric factorization of matrices.md",
+    "A sign invariant of real matrices without real eigenvalues.md",
     "Algebraic combinatorics homework/Algebraic combinatorics HW5.md",
     "Number theory homework/未命名.md",
     "Algebraic combinatorics homework/Algebraic combinatorics HW1.md",

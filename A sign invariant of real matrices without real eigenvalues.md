@@ -211,9 +211,58 @@ Clearly, $H(J,t)^2=-I$. Moreover, $H(J,1)$ is orthogonal. If $J$ is already orth
 
 Thus $H$ defines a strong deformation retraction onto the space of orthogonal complex structures, which is homeomorphic to $\operatorname{O}(2m)/\operatorname{U}(m)$.
 ___
+By dropping the sign function in the definition of $\varepsilon$ and introducing a normalization factor, we obtain a geometric refinement of the sign invariant.
+
+> [!definition] Definition 6.1 (Geometric Invariant)
+> For every $A\in\Omega_{2m}$, define
+> $$\eta(A)=2^{-m}\operatorname{Pf}(J_A-J_A^t)=\operatorname{Pf}\big(i(E_A-E_A^t)\big).$$
+> In particular, $\varepsilon(A)=\operatorname{sgn}\eta(A)$.
+
+> [!proposition] Proposition 6.2
+> The invariant $\eta$ satisfies the following properties:
+> - $\eta$ is continuous and nowhere vanishing.
+> - $\eta(-A)=(-1)^m\eta(A)$.
+> - For every $P\in\operatorname{O}(2m)$,
+> $$\eta(PAP^{-1})=\det(P)\eta(A).$$
+> - $|\eta(A)|\geq1$, with equality if and only if $J_A$ is an orthogonal complex structure.
+
+**Proof:**
+The first two properties follow directly from Proposition 3.4 and its proof.
+
+For every orthogonal matrix $P$, we have $J_{PAP^{-1}}=PJ_AP^t$. Hence the third property follows from the Pfaffian congruence identity.
+
+For the last property, recall that
+$$J_A-J_A^t=J_A(I+J_AJ_A^t).$$
+Since $\det J_A=1$, we obtain
+$$|\eta(A)|=2^{-m}\sqrt{\det(I+J_AJ_A^t)}.$$
+
+As $J_A^{-1}=-J_A$, the singular values of $J_A$ occur in reciprocal pairs, say $s_1,s_1^{-1},\ldots,s_m,s_m^{-1}$. Therefore
+$$|\eta(A)|=\prod_{k=1}^m\frac{s_k+s_k^{-1}}{2}\geq1.$$
+
+Equality holds if and only if $s_k=1$ for every $k$, or equivalently, $J_A^tJ_A=I$.
+
+> [!tip] Remark 6.3 (Geometric Interpretation)
+> Define the alternating bilinear form
+> $$\omega_A(u,v)=\frac12\langle u,(J_A-J_A^t)v\rangle.$$
+> Since $J_A-J_A^t$ is invertible, $\omega_A$ is a symplectic form. By the exterior algebra interpretation of the Pfaffian,
+> $$\frac{1}{m!}\omega_A^{\wedge m}=\eta(A)\operatorname{vol}_{\mathbb R^{2m}}.$$
+> Thus $\eta(A)$ is the ratio of the induced symplectic volume form to the standard Euclidean volume form.
+>
+> Its sign records the orientation of the associated complex structure, while its absolute value measures its deviation from orthogonality.
+>
+> In particular, the restriction of $|\eta|$ to $\mathcal J_{2m}$ attains its minimum precisely on the space of orthogonal complex structures $\operatorname{O}(2m)/\operatorname{U}(m)$.
+
+> [!tip] Remark 6.4
+> The essential difference between $\varepsilon$ and $\eta$ is that the former is a topological invariant, while the latter is a metric-dependent geometric quantity.
+>
+> The invariant $\varepsilon$ depends only on the orientation induced by the associated complex structure, whereas $\eta$ also depends on the choice of Euclidean inner product. This explains why the transformation law for $\varepsilon$ holds under arbitrary similarity transformations, while that for $\eta$ holds under orthogonal similarity transformations.
+>
+> In this sense, $\eta$ refines $\varepsilon$ by incorporating continuous geometric information in addition to discrete topological information.
+
+___
 We conclude with several related questions.
 
-> [!question] 6.1 Polynomial Realization
+> [!question] 7.1 Polynomial Realization
 > Does there exist a polynomial $F_m\in\mathbb R[x_{11},\ldots,x_{2m,2m}]$ such that
 > $$\operatorname{sgn}F_m(A)=\varepsilon(A)$$
 > for every $A\in\Omega_{2m}$?
@@ -228,7 +277,7 @@ Thus we may take $F_1(A)=b-c$.
 
 The question is whether such a polynomial exists for $m\geq2$.
 
-> [!question] 6.2 Hurwitz–Radon Function
+> [!question] 7.2 Hurwitz–Radon Function
 > For an arbitrary field $K$, define
 > $$r_K(n)=\max\{\dim_K W:W\leq M_n(K),\ W\setminus\{0\}\subseteq\operatorname{GL}_n(K)\}.$$
 >
@@ -238,7 +287,7 @@ The question is whether such a polynomial exists for $m\geq2$.
 >
 > Can this upper bound be established using algebraic or semialgebraic invariants analogous to $\varepsilon$, without invoking algebraic topology?
 
-> [!question] 6.3 Ordered Fields
+> [!question] 7.3 Ordered Fields
 > Let $K$ be a formally real field and $X_K$ its space of orderings.
 >
 > Suppose $A\in M_{2m}(K)$ has no real eigenvalues over the real closure corresponding to any ordering $\alpha\in X_K$.
@@ -246,6 +295,24 @@ The question is whether such a polynomial exists for $m\geq2$.
 > What properties does the induced sign function
 > $$\varepsilon_A:X_K\to\{\pm1\}$$
 > satisfy? Can it be interpreted in terms of quadratic forms, signatures, or the Witt ring of $K$?
+
+> [!question] 7.4 Higher Homotopy Invariants
+> The sign invariant $\varepsilon$ completely detects the path-connected components of $\Omega_{2m}$.
+>
+> Can one construct analogous explicit invariants for continuous families of matrices
+> $$A:S^k\to\Omega_{2m}$$
+> that detect their higher homotopy classes?
+>
+> In particular, can such invariants be expressed directly in terms of the spectral projections $E_A$, without passing through the homogeneous space $\operatorname{O}(2m)/\operatorname{U}(m)$?
+
+> [!question] 7.5 Equivariant Homotopy and Nonsingular Matrix Spaces
+> Suppose that $A_1,\ldots,A_r\in M_{2m}(\mathbb R)$ are such that $v,A_1v,\ldots,A_rv$ are linearly independent for every nonzero $v$.
+>
+> Then the map
+> $$\Phi:S^{r-1}\to\Omega_{2m},\quad x\mapsto\sum_{j=1}^r x_jA_j$$
+> satisfies $\Phi(-x)=-\Phi(x)$.
+>
+> Can higher equivariant homotopy invariants of $\Omega_{2m}$ provide obstructions to the existence of such maps? To what extent can these obstructions recover the Hurwitz–Radon bound?
 
 *References*
 - J. F. Adams, P. D. Lax, R. S. Phillips, *On matrices whose real linear combinations are nonsingular*, Proceedings of the American Mathematical Society 16 (1965), 318–322.
