@@ -1,20 +1,32 @@
 ___
+Consider the following elementary-looking problem, whose standard proof is far from elementary.
 
-> [!problem] 1.1
+> [!problem] 1.1 Problem
 > Let $A,B\in M_n(\mathbb R)$. Suppose that for every nonzero vector $v\in\mathbb R^n$, the vectors $v,Av,Bv$ are linearly independent. Prove that $4\mid n$.
 
-> [!remark] 1.2
-> The hypothesis is equivalent to
-> $$\det(xI+yA+zB)\neq0$$
-> for every $(x,y,z)\neq(0,0,0)$.
->
-> Equivalently, for every $(y,z)\neq(0,0)$, the matrix $yA+zB$ has no real eigenvalues.
->
-> In particular, $A$ has no real eigenvalues, so $n$ must be even.
+When $4\mid n$, identify $\mathbb R^n$ with $\mathbb H^{n/4}$ and let $A,B,C$ be the operators of left multiplication by $i,j,k$, respectively. Then $v,Av,Bv,Cv$ are pairwise orthogonal for every nonzero $v$. Thus we can actually obtain four linearly independent vectors.
 
-## 2. Spectral Projection
+However, proving that the existence of such $A,B$ forces $4\mid n$ is much more difficult.
 
-> [!definition] 2.1 Spectral Projection
+The standard proof uses characteristic classes, specifically the Stiefel–Whitney classes of the tangent bundle of real projective space.
+
+By introducing a sign invariant, we shall give a more elementary proof using only linear algebra and basic continuity arguments.
+___
+
+Before introducing our sign invariant, we first make a few elementary deductions from the original problem:
+
+The problem is equivalent to
+$$
+\det(xI+yA+zB)\neq0
+$$
+for every $(x,y,z)\neq(0,0,0)$.
+
+Equivalently, for every $(y,z)\neq(0,0)$, the matrix $yA+zB$ has no real eigenvalues.
+
+In particular, $A$ has no real eigenvalues, so $n$ must be even, thus let $n=2m$.
+___
+
+> [!definition] Definition 2.1 (Spectral Projection)
 > Denote the space of real matrices without real eigenvalues by
 > $$\Omega_{2m}=\{A\in M_{2m}(\mathbb R):\operatorname{Spec}(A)\cap\mathbb R=\varnothing\}.$$
 > For $A\in\Omega_{2m}$, let $V_+(A)$ and $V_-(A)$ be the direct sums of the generalized eigenspaces corresponding to eigenvalues with positive and negative imaginary parts, respectively.
@@ -23,13 +35,14 @@ ___
 > $$\mathbb C^{2m}=V_+(A)\oplus V_-(A),\quad V_-(A)=\overline{V_+(A)}.$$
 > Define $E_A$ to be the projection onto $V_+(A)$ along $V_-(A)$.
 
-> [!proposition] 2.2 Properties of Spectral Projection
+> [!proposition] Proposition 2.2
 > For every $A\in\Omega_{2m}$,
-> $$E_A^2=E_A,\quad \overline{E_A}=I-E_A,\quad E_{-A}=I-E_A.$$
+> $$
+> E_A^2=E_A,\quad \overline{E_A}=I-E_A,\quad E_{-A}=I-E_A.
+> $$
 > Moreover, the map $A\mapsto E_A$ is continuous.
 
-**Proof.**
-
+**Proof:**
 The first three identities follow directly from the definition.
 
 Factor the characteristic polynomial uniquely as
@@ -46,25 +59,25 @@ $$E_A=v_A(A)\overline{f_A}(A).$$
 The Bézout identity can be regarded as a linear system in the coefficients of $u_A,v_A$. Its coefficient matrix is a Sylvester matrix, whose determinant is, up to sign,
 $$\operatorname{Res}(f_A,\overline{f_A})\neq0.$$
 
-By Cramer's rule, the coefficients of $u_A,v_A$ depend continuously on those of $f_A$. Hence $A\mapsto E_A$ is continuous. $\square$
+By Cramer's rule, the coefficients of $u_A,v_A$ depend continuously on those of $f_A$. Hence $A\mapsto E_A$ is continuous.
+___
 
-## 3. Sign Invariant
-
-> [!definition] 3.1 Associated Complex Structure
+> [!definition] Definition 3.1 (Associated Complex Structure)
 > For every $A\in\Omega_{2m}$, define
-> $$J_A=i(2E_A-I).$$
+> $$
+> J_A=i(2E_A-I).
+> $$
 > By Proposition 2.2,
 > $$J_A\in M_{2m}(\mathbb R),\quad J_A^2=-I,\quad J_{-A}=-J_A.$$
 > Moreover, $A\mapsto J_A$ is continuous.
 
-> [!lemma] 3.2
+> [!lemma] Proposition 3.2
 > If $J\in M_{2m}(\mathbb R)$ satisfies $J^2=-I$, then $J-J^t$ is an invertible skew-symmetric matrix.
 
-**Proof.**
-
+**Proof:**
 Clearly, $J-J^t$ is skew-symmetric. Since $J^2=-I$,
 $$J-J^t=J(I+JJ^t).$$
-As $I+JJ^t$ is positive definite and $J$ is invertible, $J-J^t$ is invertible. $\square$
+As $I+JJ^t$ is positive definite and $J$ is invertible, $J-J^t$ is invertible.
 
 > [!definition] 3.3 Sign Invariant
 > Define
@@ -213,6 +226,5 @@ Since $\operatorname{GL}_m(\mathbb C)$ is contained in $\operatorname{GL}_{2m}^+
 > $$\varepsilon_A:X_K\to\{\pm1\}$$
 > satisfy? Can it be interpreted in terms of quadratic forms, signatures, or the Witt ring of $K$?
 
-## References
-
+*References*
 - J. F. Adams, P. D. Lax, R. S. Phillips, *On matrices whose real linear combinations are nonsingular*, Proceedings of the American Mathematical Society 16 (1965), 318–322.
