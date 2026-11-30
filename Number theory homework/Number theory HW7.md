@@ -1,4 +1,6 @@
 ___
+*Using Chatgpt to help write markdown problem statements, provided ideas for problem 1, 2 and 3, and enhance writing conventions.*
+___
 
 Fix an algebraic closure $\overline{\mathbb{Q}}_p$ of $\mathbb{Q}_p$, and choose a compatible system of $p$-power roots $p^{1/p},p^{1/p^2},\ldots$ in $\overline{\mathbb{Q}}_p$, so that
 $$

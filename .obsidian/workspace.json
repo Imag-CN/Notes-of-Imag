@@ -27,12 +27,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Algebraic combinatorics homework/Algebraic combinatorics HW3.md",
+                "file": "Algebraic combinatorics homework/Algebraic combinatorics HW5.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Algebraic combinatorics HW3"
+              "title": "Algebraic combinatorics HW5"
             }
           },
           {
@@ -41,16 +41,16 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Number theory homework/Number theory HW7.md",
+                "file": "Number theory homework/Number theory HW8.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Number theory HW7"
+              "title": "Number theory HW8"
             }
           }
         ],
-        "currentTab": 2
+        "currentTab": 1
       }
     ],
     "direction": "vertical"
@@ -236,11 +236,21 @@
       "callout-manager:Insert Callout": false
     }
   },
-  "active": "9973da63bfd295f1",
+  "active": "2db741372f76a34e",
   "lastOpenFiles": [
-    "Number theory homework/Number theory HW5.md",
+    "Algebraic combinatorics homework/Algebraic combinatorics HW1.md",
+    "Algebraic combinatorics homework/Algebraic combinatorics HW5.md",
+    "Number theory homework/Number theory HW11.md",
+    "Number theory homework/Number theory HW1.md",
+    "Number theory homework/Number theory HW10.md",
+    "Number theory homework/Number theory HW9.md",
     "Number theory homework/Number theory HW7.md",
+    "Number theory homework/Number theory HW8.md",
+    "Number theory homework/Number theory HW2.md",
+    "Algebraic combinatorics homework/Algebraic combinatorics HW4.md",
+    "Algebraic combinatorics homework/Algebraic combinatorics HW3.md",
     "Number theory homework/Number theory HW6.md",
+    "Number theory homework/Number theory HW5.md",
     "Valuation Rings and Value Groups.md",
     "The outer measure of a Vitali Set.md",
     "The property of lp space as a subspace of lq space.md",
@@ -251,23 +261,13 @@
     "meet/The equivalence condition of sequentially compact and compact.md",
     "未命名.md",
     "未命名 1.md",
-    "Algebraic combinatorics homework/Algebraic combinatorics HW3.md",
     "Algebraic combinatorics homework/Algebraic combinatorics HW2.md",
     "Algebraic geometry homework/Algebraic geometry HW1.md",
     "Model theory homework/Model theory HW1.md",
-    "Model theory homework/Model theory HW2.md",
-    "Algebraic combinatorics homework/Algebraic combinatorics HW1.md",
-    "Number theory homework/Number theory HW1.md",
-    "Probability and statistic homework/Probability and statistic EX.md",
-    "Number theory homework/Number theory HW4.md",
-    "Number theory homework/Number theory HW3.md",
-    "Number theory homework/Number theory HW2.md",
-    "Algebraic geometry homework/Algebraic geometry HW2.md",
     "Model theory homework",
     "Algebraic combinatorics homework",
     "Algebraic geometry homework",
     "Number theory homework",
-    "度量与全序的相似, 不同与统一.md",
     "Commutative Algebra/未命名",
     "attachments/Pasted image 20260518025330.png",
     "attachments/Pasted image 20260518022658.png",
