@@ -317,7 +317,7 @@ The question is whether such a polynomial exists for $m\geq2$.
 *References*
 - J. F. Adams, P. D. Lax, R. S. Phillips, *On matrices whose real linear combinations are nonsingular*, Proceedings of the American Mathematical Society 16 (1965), 318–322.
 
-
+%%
 > 设 $A,B\in M_n(\mathbb R)$, 若对任意非零向量 $v\in\mathbb R^n$, $v,Av,Bv$ 线性无关, 则 $4\mid n$.
 
 **证明:** 题设等价于对任意 $(x,y)\neq(0,0)$, 矩阵 $xA+yB$ 无实特征值. 特别地, $n$ 为偶数, 记 $n=2m$.
@@ -334,3 +334,4 @@ $$J_M-J_M^t=J_M(I+J_MJ_M^t),$$
 定义 $\eta(M)=\operatorname{Pf}(J_M-J_M^t)$. 由 Pfaffian 的基本性质 $\operatorname{Pf}(S)^2=\det S$ 及 $\operatorname{Pf}(-S)=(-1)^m\operatorname{Pf}(S)$, 可知 $\eta$ 为处处非零的连续实值函数, 且 $\eta(-M)=(-1)^m\eta(M)$.
 
 由题设, $M(t)=A\cos t+B\sin t\in\Omega$ 对所有 $t\in[0,\pi]$ 成立. 若 $m$ 为奇数, 则 $\eta(M(0))=\eta(A)$ 与 $\eta(M(\pi))=-\eta(A)$ 异号, 由介值定理, $\eta(M(t))$ 必在某处为零, 矛盾. 故 $m$ 为偶数, 即 $4\mid n$. $\square$
+%%
