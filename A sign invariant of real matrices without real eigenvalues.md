@@ -316,3 +316,21 @@ The question is whether such a polynomial exists for $m\geq2$.
 
 *References*
 - J. F. Adams, P. D. Lax, R. S. Phillips, *On matrices whose real linear combinations are nonsingular*, Proceedings of the American Mathematical Society 16 (1965), 318–322.
+
+
+> 设 $A,B\in M_n(\mathbb R)$, 若对任意非零向量 $v\in\mathbb R^n$, $v,Av,Bv$ 线性无关, 则 $4\mid n$.
+
+**证明:** 题设等价于对任意 $(x,y)\neq(0,0)$, 矩阵 $xA+yB$ 无实特征值. 特别地, $n$ 为偶数, 记 $n=2m$.
+
+记 $\Omega$ 为所有无实特征值的 $2m$ 阶实矩阵构成的集合. 对任意 $M\in\Omega$, 将特征多项式分解为 $\chi_M=f_M\overline{f_M}$, 其中 $f_M$ 为首一多项式且其根均位于复平面上半平面. 由多项式根的连续性, $f_M$ 连续依赖于 $M$.
+
+由于 $f_M,\overline{f_M}$ 互素, 存在唯一的次数小于 $m$ 的多项式 $u_M,v_M$ 满足 $u_Mf_M+v_M\overline{f_M}=1$. 由克拉默法则, $u_M,v_M$ 连续依赖于 $M$. 令 $E_M=v_M(M)\overline{f_M}(M)$, 由 Cayley–Hamilton 定理及上述恒等式可得
+$$E_M^2=E_M,\quad\overline{E_M}=E_{-M}=I-E_M.$$
+
+令 $J_M=i(2E_M-I)$, 则 $J_M$ 为连续依赖于 $M$ 的实矩阵, 且 $J_M^2=-I,\ J_{-M}=-J_M$. 注意到
+$$J_M-J_M^t=J_M(I+J_MJ_M^t),$$
+右侧两因子均可逆, 故 $J_M-J_M^t$ 为可逆反对称矩阵.
+
+定义 $\eta(M)=\operatorname{Pf}(J_M-J_M^t)$. 由 Pfaffian 的基本性质 $\operatorname{Pf}(S)^2=\det S$ 及 $\operatorname{Pf}(-S)=(-1)^m\operatorname{Pf}(S)$, 可知 $\eta$ 为处处非零的连续实值函数, 且 $\eta(-M)=(-1)^m\eta(M)$.
+
+由题设, $M(t)=A\cos t+B\sin t\in\Omega$ 对所有 $t\in[0,\pi]$ 成立. 若 $m$ 为奇数, 则 $\eta(M(0))=\eta(A)$ 与 $\eta(M(\pi))=-\eta(A)$ 异号, 由介值定理, $\eta(M(t))$ 必在某处为零, 矛盾. 故 $m$ 为偶数, 即 $4\mid n$. $\square$
