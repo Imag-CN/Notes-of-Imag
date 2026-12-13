@@ -41,3 +41,24 @@ Moreover, every condition $P_n(x)$ or $\neg P_n(x)$ can be replaced by the corre
 If $x$ belongs to a new class and $P_n(x)$ is required, such a class exists iff $\bigwedge_i\neg P_n(y_i)$, provided the size requirements are consistent. If only finitely many class sizes are forbidden, we can always choose a sufficiently large new class.
 
 Thus all the existence conditions are quantifier-free, and the expanded theory has QE.
+___
+
+> [!problem] [MAR] 3.4.2
+> Show that $\operatorname{DAG}_{\forall}$ is the theory of torsion-free Abelian groups.
+
+**Proof:**
+Let $T$ be the theory of torsion-free Abelian groups.
+
+Since every divisible Abelian group considered in $\operatorname{DAG}$ is torsion-free and $T$ is universally axiomatizable (the torsion-free axioms are $\forall x(nx=0\rightarrow x=0)$ for $n\geq 1$), we have $\operatorname{DAG}_{\forall}\models T$.
+
+Conversely, for any $G\models T$, the natural homomorphism
+
+$$
+G\longrightarrow G\otimes_{\mathbb{Z}}\mathbb{Q},\quad g\mapsto g\otimes 1
+$$
+
+is injective since $G$ is torsion-free. Moreover, $G\otimes_{\mathbb{Z}}\mathbb{Q}$ is a $\mathbb{Q}$-vector space, hence a divisible torsion-free Abelian group.
+
+Thus every model of $T$ embeds into a model of $\operatorname{DAG}$. Since universal sentences are preserved under substructures, $T\models\operatorname{DAG}_{\forall}$.
+
+Therefore $\operatorname{DAG}_{\forall}=T$.
