@@ -33,3 +33,5 @@ ___
 
 **Proof:**
 Consider a generator $a$ of $(\mathbb{F}_{q^{n}})^{\times}$ (which is a cyclic group), it is a primitive element of any extension into $\mathbb{F}_{q^{n}}$. Let $f(x)\in\mathbb{F}_{q}[x]$ be the minimal polynomial of $a$, then $\mathbb{F}_{q^{n}}\cong \mathbb{F}_{q}[x] / (f(x))$. Thus $q^{n}=q^{\operatorname{deg}f}$, $\operatorname{deg}f=n$, so $f(x)$ is the required polynomial.
+
+怎么回事
