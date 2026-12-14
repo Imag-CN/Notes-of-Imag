@@ -1,6 +1,7 @@
 ---
 tags:
-  - topology/surfaces
+  - topology
+  - surfaces
 ---
 
 ___

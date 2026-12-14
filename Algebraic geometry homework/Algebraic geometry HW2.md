@@ -1,6 +1,7 @@
 ---
 tags:
-  - algebraic-geometry/sheaves
+  - algebraic-geometry
+  - sheaves
 ---
 
 ___

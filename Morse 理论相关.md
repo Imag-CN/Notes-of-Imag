@@ -1,6 +1,8 @@
 ---
 tags:
-  - geometry/differential-geometry/morse-theory
+  - geometry
+  - differential-geometry
+  - morse-theory
 ---
 
 ___

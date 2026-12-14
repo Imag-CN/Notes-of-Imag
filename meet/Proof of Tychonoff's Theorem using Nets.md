@@ -1,6 +1,8 @@
 ---
 tags:
-  - topology/general-topology/compactness
+  - topology
+  - general-topology
+  - compactness
 ---
 
 ___

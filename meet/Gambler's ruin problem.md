@@ -1,6 +1,7 @@
 ---
 tags:
-  - probability/random-walks
+  - probability
+  - random-walks
 ---
 
 >[!problem] Gambler's ruin problem

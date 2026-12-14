@@ -1,6 +1,7 @@
 ---
 tags:
-  - algebra/sylow-theorems
+  - algebra
+  - sylow-theorems
 ---
 
 ___

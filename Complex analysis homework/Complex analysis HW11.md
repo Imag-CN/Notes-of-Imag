@@ -1,6 +1,7 @@
 ---
 tags:
-  - complex-analysis/laurent-series
+  - complex-analysis
+  - laurent-series
 ---
 
 ___

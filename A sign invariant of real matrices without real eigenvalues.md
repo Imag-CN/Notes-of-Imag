@@ -1,6 +1,8 @@
 ---
 tags:
-  - algebra/linear-algebra/real-matrices
+  - algebra
+  - linear-algebra
+  - real-matrices
 ---
 
 ___

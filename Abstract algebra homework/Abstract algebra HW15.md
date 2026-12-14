@@ -1,6 +1,7 @@
 ---
 tags:
-  - algebra/group-presentations
+  - algebra
+  - group-presentations
 ---
 
 ___

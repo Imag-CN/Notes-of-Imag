@@ -1,6 +1,7 @@
 ---
 tags:
-  - algebra/quadratic-fields
+  - algebra
+  - quadratic-fields
 ---
 
 ___

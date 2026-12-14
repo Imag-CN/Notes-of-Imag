@@ -1,6 +1,8 @@
 ---
 tags:
-  - analysis/functional-analysis/lp-spaces
+  - analysis
+  - functional-analysis
+  - lp-spaces
 ---
 
 ___

@@ -1,6 +1,7 @@
 ---
 tags:
-  - algebra/finite-groups
+  - algebra
+  - finite-groups
 ---
 
 ___

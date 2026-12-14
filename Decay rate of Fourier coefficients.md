@@ -1,6 +1,7 @@
 ---
 tags:
-  - analysis/fourier-analysis
+  - analysis
+  - fourier-analysis
 ---
 ___
 

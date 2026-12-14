@@ -1,6 +1,8 @@
 ---
 tags:
-  - topology/algebraic-topology/covering-spaces
+  - topology
+  - algebraic-topology
+  - covering-spaces
 ---
 
 ___

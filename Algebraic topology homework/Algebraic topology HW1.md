@@ -1,6 +1,8 @@
 ---
 tags:
-  - topology/algebraic-topology/fundamental-group
+  - topology
+  - algebraic-topology
+  - fundamental-group
 ---
 
 ___

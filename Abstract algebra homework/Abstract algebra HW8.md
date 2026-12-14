@@ -1,6 +1,7 @@
 ---
 tags:
-  - algebra/group-theory
+  - algebra
+  - group-theory
 ---
 
 ___

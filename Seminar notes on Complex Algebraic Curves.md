@@ -1,6 +1,7 @@
 ---
 tags:
-  - algebraic-geometry/curves
+  - algebraic-geometry
+  - curves
 ---
 
 <center>

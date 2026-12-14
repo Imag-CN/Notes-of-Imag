@@ -1,6 +1,7 @@
 ---
 tags:
-  - statistics/maximum-likelihood
+  - statistics
+  - maximum-likelihood
 ---
 
 ___

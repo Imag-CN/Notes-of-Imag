@@ -1,6 +1,7 @@
 ---
 tags:
-  - complex-analysis/complex-differentiability
+  - complex-analysis
+  - complex-differentiability
 ---
 
 ### [GAM01] II.2.5

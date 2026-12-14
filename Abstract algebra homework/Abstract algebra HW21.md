@@ -1,6 +1,8 @@
 ---
 tags:
-  - algebra/polynomials/discriminant
+  - algebra
+  - polynomials
+  - discriminant
 ---
 ___
 

@@ -5,7 +5,9 @@ tags:
   - 单扩张
   - 可分扩张
   - 正规扩张
-  - algebra/field-theory/primitive-elements
+  - algebra
+  - field-theory
+  - primitive-elements
 ---
 
 >[!problem] Primitive Element Theorem

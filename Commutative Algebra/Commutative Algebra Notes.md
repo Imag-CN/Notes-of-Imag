@@ -1,6 +1,8 @@
 ---
 tags:
-  - algebra/commutative-algebra/rings
+  - algebra
+  - commutative-algebra
+  - rings
 ---
 
 **Proposition 1.10.** i) If $\alpha_i, \alpha_j$ are coprime whenever $i \neq j$, then $\prod \alpha_i = \bigcap \alpha_i$. ii) $\phi$ is surjective $\Leftrightarrow \alpha_i, \alpha_j$ are coprime whenever $i \neq j$. iii) $\phi$ is injective $\Leftrightarrow \bigcap \alpha_i = (0)$.

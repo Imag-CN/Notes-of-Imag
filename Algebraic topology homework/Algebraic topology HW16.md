@@ -1,6 +1,8 @@
 ---
 tags:
-  - topology/algebraic-topology/poincare-duality
+  - topology
+  - algebraic-topology
+  - poincare-duality
 ---
 
 ___

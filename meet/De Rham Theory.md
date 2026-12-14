@@ -1,6 +1,8 @@
 ---
 tags:
-  - geometry/differential-geometry/de-rham-cohomology
+  - geometry
+  - differential-geometry
+  - de-rham-cohomology
 ---
 
 ___

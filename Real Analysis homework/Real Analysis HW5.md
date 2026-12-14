@@ -1,6 +1,8 @@
 ---
 tags:
-  - analysis/measure-theory/lebesgue-measure
+  - analysis
+  - measure-theory
+  - lebesgue-measure
 ---
 
 ___

@@ -1,6 +1,8 @@
 ---
 tags:
-  - algebra/group-theory/commutators
+  - algebra
+  - group-theory
+  - commutators
 ---
 
 ___

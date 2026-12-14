@@ -1,6 +1,8 @@
 ---
 tags:
-  - analysis/measure-theory/measures
+  - analysis
+  - measure-theory
+  - measures
 ---
 
 ___

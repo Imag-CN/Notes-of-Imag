@@ -1,6 +1,7 @@
 ---
 tags:
-  - complex-analysis/holomorphic-functions
+  - complex-analysis
+  - holomorphic-functions
 ---
 
 ___

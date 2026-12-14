@@ -1,6 +1,7 @@
 ---
 tags:
-  - probability/distributions
+  - probability
+  - distributions
 ---
 
 >[!problem] Problem 1

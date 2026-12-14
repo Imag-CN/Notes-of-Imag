@@ -1,6 +1,7 @@
 ---
 tags:
-  - algebra/valuation-theory
+  - algebra
+  - valuation-theory
 ---
 
 ___

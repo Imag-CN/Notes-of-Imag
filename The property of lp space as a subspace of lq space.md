@@ -1,6 +1,8 @@
 ---
 tags:
-  - analysis/functional-analysis/sequence-spaces
+  - analysis
+  - functional-analysis
+  - sequence-spaces
 ---
 
 ___

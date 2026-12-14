@@ -1,6 +1,7 @@
 ---
 tags:
-  - number-theory/local-fields
+  - number-theory
+  - local-fields
 ---
 
 ___

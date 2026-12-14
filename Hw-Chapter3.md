@@ -1,6 +1,8 @@
 ---
 tags:
-  - algebra/commutative-algebra/localization
+  - algebra
+  - commutative-algebra
+  - localization
 ---
 
 Ex-3-3,4,5,9,10,12,13,14,15,19,20.

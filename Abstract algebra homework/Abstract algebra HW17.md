@@ -1,6 +1,7 @@
 ---
 tags:
-  - algebra/ideals
+  - algebra
+  - ideals
 ---
 
 ___

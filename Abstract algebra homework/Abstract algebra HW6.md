@@ -1,6 +1,7 @@
 ---
 tags:
-  - algebra/bilinear-forms
+  - algebra
+  - bilinear-forms
 ---
 
 ___

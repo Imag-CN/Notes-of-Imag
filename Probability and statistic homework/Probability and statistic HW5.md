@@ -1,6 +1,7 @@
 ---
 tags:
-  - probability/concentration-inequalities
+  - probability
+  - concentration-inequalities
 ---
 
 ___

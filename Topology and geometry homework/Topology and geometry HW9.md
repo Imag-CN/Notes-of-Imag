@@ -1,6 +1,8 @@
 ---
 tags:
-  - geometry/differential-geometry/curves
+  - geometry
+  - differential-geometry
+  - curves
 ---
 
 ___

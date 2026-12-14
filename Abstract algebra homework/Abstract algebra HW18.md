@@ -1,6 +1,7 @@
 ---
 tags:
-  - algebra/factorization
+  - algebra
+  - factorization
 ---
 
 ___

@@ -1,6 +1,8 @@
 ---
 tags:
-  - algebra/commutative-algebra/integral-extensions
+  - algebra
+  - commutative-algebra
+  - integral-extensions
 ---
 
 ___

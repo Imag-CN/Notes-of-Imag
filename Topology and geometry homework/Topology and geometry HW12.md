@@ -1,6 +1,8 @@
 ---
 tags:
-  - geometry/differential-geometry/surfaces
+  - geometry
+  - differential-geometry
+  - surfaces
 ---
 
 ___

@@ -5,8 +5,10 @@ tags:
   - 度量
   - 第二可数
   - 拓扑
-  - topology/general-topology/first-countability
-  - topology/general-topology/product-spaces
+  - topology
+  - general-topology
+  - first-countability
+  - product-spaces
 ---
 
 >[!example] Hausdorff space with no metric

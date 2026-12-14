@@ -1,6 +1,7 @@
 ---
 tags:
-  - algebra/associative-algebras
+  - algebra
+  - associative-algebras
 ---
 
 ___

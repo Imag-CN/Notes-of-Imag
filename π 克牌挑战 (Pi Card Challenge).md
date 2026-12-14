@@ -1,6 +1,7 @@
 ---
 tags:
-  - recreational-mathematics/card-games
+  - recreational-mathematics
+  - card-games
 ---
 
 **流程**: 

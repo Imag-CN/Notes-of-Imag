@@ -1,6 +1,8 @@
 ---
 tags:
-  - algebra/commutative-algebra/ideals
+  - algebra
+  - commutative-algebra
+  - ideals
 ---
 
 ___

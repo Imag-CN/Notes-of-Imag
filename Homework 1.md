@@ -1,6 +1,8 @@
 ---
 tags:
-  - algebra/commutative-algebra/ideals
+  - algebra
+  - commutative-algebra
+  - ideals
 ---
 
 All "$\subset$" here are actually $\subsetneq$. $\mathfrak{R}$ is used for nilradical instead of Jacobson radical.

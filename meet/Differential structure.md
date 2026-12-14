@@ -1,6 +1,8 @@
 ---
 tags:
-  - geometry/differential-geometry/smooth-manifolds
+  - geometry
+  - differential-geometry
+  - smooth-manifolds
 ---
 
 ___

@@ -1,6 +1,7 @@
 ---
 tags:
-  - complex-analysis/argument-principle
+  - complex-analysis
+  - argument-principle
 ---
 
 ___

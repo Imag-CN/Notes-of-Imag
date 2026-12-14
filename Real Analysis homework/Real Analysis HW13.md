@@ -1,6 +1,7 @@
 ---
 tags:
-  - analysis/functional-analysis
+  - analysis
+  - functional-analysis
 ---
 
 ___

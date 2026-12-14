@@ -1,6 +1,8 @@
 ---
 tags:
-  - algebra/commutative-algebra/localization
+  - algebra
+  - commutative-algebra
+  - localization
 ---
 
 ___

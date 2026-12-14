@@ -1,6 +1,7 @@
 ---
 tags:
-  - algebra/field-theory
+  - algebra
+  - field-theory
 ---
 
 ___

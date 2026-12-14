@@ -1,6 +1,8 @@
 ---
 tags:
-  - algebra/polynomials/irreducibility
+  - algebra
+  - polynomials
+  - irreducibility
 ---
 
 ___

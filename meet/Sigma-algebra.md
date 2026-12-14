@@ -1,6 +1,8 @@
 ---
 tags:
-  - probability/measure-theory/sigma-algebras
+  - probability
+  - measure-theory
+  - sigma-algebras
 ---
 
 ___

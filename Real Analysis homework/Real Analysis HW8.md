@@ -1,6 +1,8 @@
 ---
 tags:
-  - analysis/measure-theory/integration
+  - analysis
+  - measure-theory
+  - integration
 ---
 
 ___

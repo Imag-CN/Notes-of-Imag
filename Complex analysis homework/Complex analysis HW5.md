@@ -1,6 +1,7 @@
 ---
 tags:
-  - complex-analysis/contour-integration
+  - complex-analysis
+  - contour-integration
 ---
 
 ___

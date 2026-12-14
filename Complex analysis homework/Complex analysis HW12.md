@@ -1,6 +1,7 @@
 ---
 tags:
-  - complex-analysis/singularities
+  - complex-analysis
+  - singularities
 ---
 
 ___

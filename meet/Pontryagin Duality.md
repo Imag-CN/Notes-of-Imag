@@ -1,6 +1,7 @@
 ---
 tags:
-  - topology/topological-groups
+  - topology
+  - topological-groups
 ---
 
 ___

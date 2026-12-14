@@ -1,6 +1,7 @@
 ---
 tags:
-  - algebra/ring-theory
+  - algebra
+  - ring-theory
 ---
 
 ___

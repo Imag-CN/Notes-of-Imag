@@ -1,6 +1,7 @@
 ---
 tags:
-  - geometry/convex-geometry
+  - geometry
+  - convex-geometry
 ---
 ___
 

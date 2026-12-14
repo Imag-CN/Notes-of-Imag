@@ -1,6 +1,7 @@
 ---
 tags:
-  - statistics/estimation
+  - statistics
+  - estimation
 ---
 
 ___

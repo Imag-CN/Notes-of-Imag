@@ -1,6 +1,7 @@
 ---
 tags:
-  - complex-analysis/residues
+  - complex-analysis
+  - residues
 ---
 
 ___

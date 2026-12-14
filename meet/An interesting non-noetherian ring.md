@@ -1,6 +1,8 @@
 ---
 tags:
-  - algebra/commutative-algebra/modules
+  - algebra
+  - commutative-algebra
+  - modules
 ---
 
 ___

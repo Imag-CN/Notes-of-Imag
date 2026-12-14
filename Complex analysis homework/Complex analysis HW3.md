@@ -1,6 +1,7 @@
 ---
 tags:
-  - complex-analysis/holomorphic-functions
+  - complex-analysis
+  - holomorphic-functions
 ---
 
 ### [GAM01] II.1.11

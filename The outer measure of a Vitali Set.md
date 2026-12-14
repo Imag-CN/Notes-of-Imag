@@ -1,6 +1,8 @@
 ---
 tags:
-  - analysis/measure-theory/vitali-sets
+  - analysis
+  - measure-theory
+  - vitali-sets
 ---
 
 ___

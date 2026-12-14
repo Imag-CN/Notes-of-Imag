@@ -1,6 +1,8 @@
 ---
 tags:
-  - topology/general-topology/connectedness
+  - topology
+  - general-topology
+  - connectedness
 ---
 
 >[!problem] Topologist's sine curve

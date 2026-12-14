@@ -1,6 +1,8 @@
 ---
 tags:
-  - analysis/measure-theory/measurable-functions
+  - analysis
+  - measure-theory
+  - measurable-functions
 ---
 
 ___

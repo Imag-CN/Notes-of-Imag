@@ -1,6 +1,7 @@
 ---
 tags:
-  - analysis/real-analysis
+  - analysis
+  - real-analysis
 ---
 
 ___

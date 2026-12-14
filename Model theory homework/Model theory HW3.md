@@ -1,6 +1,7 @@
 ---
 tags:
-  - logic/model-theory
+  - logic
+  - model-theory
 ---
 
 ___

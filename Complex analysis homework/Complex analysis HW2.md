@@ -1,6 +1,7 @@
 ---
 tags:
-  - complex-analysis/elementary-functions
+  - complex-analysis
+  - elementary-functions
 ---
 
 ### [GAM01]I.3.1

@@ -1,6 +1,8 @@
 ---
 tags:
-  - analysis/measure-theory/measurability
+  - analysis
+  - measure-theory
+  - measurability
 ---
 
 ___

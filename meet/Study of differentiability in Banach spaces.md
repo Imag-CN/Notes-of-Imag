@@ -1,6 +1,8 @@
 ---
 tags:
-  - analysis/functional-analysis/differentiability
+  - analysis
+  - functional-analysis
+  - differentiability
 ---
 
 ___

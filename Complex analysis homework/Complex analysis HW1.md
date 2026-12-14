@@ -1,6 +1,7 @@
 ---
 tags:
-  - complex-analysis/complex-numbers
+  - complex-analysis
+  - complex-numbers
 ---
 
 ### [Gam01]I.1.1

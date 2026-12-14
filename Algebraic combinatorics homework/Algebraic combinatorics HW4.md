@@ -1,6 +1,7 @@
 ---
 tags:
-  - combinatorics/algebraic-combinatorics
+  - combinatorics
+  - algebraic-combinatorics
 ---
 
 ___

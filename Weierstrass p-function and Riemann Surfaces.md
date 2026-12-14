@@ -1,6 +1,7 @@
 ---
 tags:
-  - complex-analysis/elliptic-functions
+  - complex-analysis
+  - elliptic-functions
 ---
 
 ___

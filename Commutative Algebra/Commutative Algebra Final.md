@@ -1,6 +1,8 @@
 ---
 tags:
-  - algebra/commutative-algebra/local-rings
+  - algebra
+  - commutative-algebra
+  - local-rings
 ---
 
 ___

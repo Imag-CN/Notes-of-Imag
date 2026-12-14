@@ -1,6 +1,8 @@
 ---
 tags:
-  - analysis/measure-theory/density
+  - analysis
+  - measure-theory
+  - density
 ---
 
 ___

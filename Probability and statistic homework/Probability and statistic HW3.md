@@ -1,6 +1,7 @@
 ---
 tags:
-  - probability/joint-distributions
+  - probability
+  - joint-distributions
 ---
 
 >[!problem] Problem 1

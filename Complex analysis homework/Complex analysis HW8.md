@@ -1,6 +1,7 @@
 ---
 tags:
-  - complex-analysis/series
+  - complex-analysis
+  - series
 ---
 
 ___

@@ -1,6 +1,7 @@
 ---
 tags:
-  - probability/geometric-probability
+  - probability
+  - geometric-probability
 ---
 
 >[!problem]

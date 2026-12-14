@@ -1,6 +1,7 @@
 ---
 tags:
-  - topology/general-topology
+  - topology
+  - general-topology
 ---
 
 ___

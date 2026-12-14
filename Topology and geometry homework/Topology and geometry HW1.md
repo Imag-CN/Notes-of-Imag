@@ -1,6 +1,7 @@
 ---
 tags:
-  - topology/metric-spaces
+  - topology
+  - metric-spaces
 ---
 
 ### 1. Problem 1

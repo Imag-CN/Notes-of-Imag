@@ -1,6 +1,7 @@
 ---
 tags:
-  - algebra/group-actions
+  - algebra
+  - group-actions
 ---
 
 ___

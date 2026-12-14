@@ -1,6 +1,7 @@
 ---
 tags:
-  - algebra/linear-algebra
+  - algebra
+  - linear-algebra
 ---
 
 ___

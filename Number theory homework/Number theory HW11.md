@@ -1,6 +1,7 @@
 ---
 tags:
-  - number-theory/algebraic-number-theory
+  - number-theory
+  - algebraic-number-theory
 ---
 
 ___

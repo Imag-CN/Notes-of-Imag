@@ -1,6 +1,7 @@
 ---
 tags:
-  - algebra/galois-theory
+  - algebra
+  - galois-theory
 ---
 
 ___

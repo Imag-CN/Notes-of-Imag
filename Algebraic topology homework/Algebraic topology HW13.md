@@ -1,6 +1,8 @@
 ---
 tags:
-  - topology/algebraic-topology/homology
+  - topology
+  - algebraic-topology
+  - homology
 ---
 
 ___

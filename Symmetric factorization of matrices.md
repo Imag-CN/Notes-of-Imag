@@ -1,6 +1,8 @@
 ---
 tags:
-  - algebra/linear-algebra/matrix-factorization
+  - algebra
+  - linear-algebra
+  - matrix-factorization
 ---
 
 ___

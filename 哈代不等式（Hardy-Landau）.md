@@ -5,7 +5,9 @@ tags:
   - 估计
   - Young不等式
   - Holder不等式
-  - analysis/inequalities/hardy
+  - analysis
+  - inequalities
+  - hardy
 ---
 > [!problem] 哈代不等式
 > 设$a_j\geq 0$, $j=1,2,\cdots$, 定义$$A_n=\frac{1}{n}\sum\limits_{k=1}^{n}a_k,\quad n=1,2,\cdots.$$

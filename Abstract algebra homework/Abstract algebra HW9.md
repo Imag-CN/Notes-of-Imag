@@ -1,6 +1,7 @@
 ---
 tags:
-  - algebra/dihedral-groups
+  - algebra
+  - dihedral-groups
 ---
 
 ___

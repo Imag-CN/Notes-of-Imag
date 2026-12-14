@@ -1,6 +1,8 @@
 ---
 tags:
-  - topology/algebraic-topology/cohomology
+  - topology
+  - algebraic-topology
+  - cohomology
 ---
 
 ___

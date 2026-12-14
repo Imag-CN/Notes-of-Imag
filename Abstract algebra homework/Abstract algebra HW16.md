@@ -1,6 +1,7 @@
 ---
 tags:
-  - algebra/rings
+  - algebra
+  - rings
 ---
 
 ___

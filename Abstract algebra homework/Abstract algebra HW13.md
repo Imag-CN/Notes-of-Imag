@@ -1,6 +1,7 @@
 ---
 tags:
-  - algebra/finite-fields
+  - algebra
+  - finite-fields
 ---
 
 ___

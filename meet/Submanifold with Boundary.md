@@ -1,6 +1,8 @@
 ---
 tags:
-  - geometry/differential-geometry/submanifolds
+  - geometry
+  - differential-geometry
+  - submanifolds
 ---
 
 ___
