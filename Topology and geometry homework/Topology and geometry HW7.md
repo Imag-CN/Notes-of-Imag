@@ -126,5 +126,5 @@ ___
 **Proof:**
 Let $A,B$ be disjoint closed sets in $Y$. Then $p^{-1}(A)$ and $p^{-1}(B)$ are disjoint closed sets in $X$. By normality, there exist disjoint open sets $U,V$ in $X$ such that $p^{-1}(A)\subset U$ and $p^{-1}(B)\subset V$. Let $U_1=Y\setminus p(X\setminus U)$ and $V_1=Y\setminus p(X\setminus V)$. Since $p$ is closed, $U_1,V_1$ are open in $Y$. We have $A\subset U_1$, $B\subset V_1$, and $U_1\cap V_1=\varnothing$.
 
-> [!note] Remark
+> [!tip] Remark
 >First-countability cannot be inferred from Hausdorffness. See [[Hausdorff space with no metric]].

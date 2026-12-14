@@ -25,5 +25,5 @@ Use the first factor for the $L$-algebra structure. The condition is that every 
 
 Indeed, any $K$-embedding $\sigma:L\to\bar L$ gives $a\otimes b\mapsto a\sigma(b)$ with image $L\sigma(L)$. Conversely, embed any such residue field into $\bar L$ over $L$. Restriction to the second factor gives just such a $\sigma$. Thus the condition says exactly that $\sigma(L)=L$ for all $\sigma$.
 
-> [!note] Remark
+> [!tip] Remark
 >One variable need not suffice. In the last example of [[Primitive element theorem and counterexample]], $E\otimes_F E\simeq E[s,t]/(s^p,t^p)$, where $s,t$ are the differences of the two copies of the generators. The maximal ideal modulo its square has dimension $2$.

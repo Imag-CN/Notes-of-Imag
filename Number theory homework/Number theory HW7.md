@@ -61,7 +61,7 @@ The valuation rings of the completions are obtained by taking closures.
 > are not isomorphic over $\mathbb{Q}_p$.
 >
 
-> [!note] Remark
+> [!tip] Remark
 > Nonisomorphic perfectoid fields can have isomorphic tilts. The fields $\widehat{\mathbb{Q}_p(p^{1/p^\infty})}$ and $\widehat{\mathbb{Q}_p(\zeta_{p^\infty})}$ are different untilts of $\widehat{\mathbb{F}_p((t^{1/p^\infty}))}$.
 
 **Proof:**
@@ -147,7 +147,7 @@ ___
 > such that $\theta([x])=x^\sharp$ for every $x\in A^\flat$.
 >
 
-> [!note] Remark
+> [!tip] Remark
 > It is not hard to see how to define $\theta$ uniquely; the main problem is to check the homomorphism property.
 >
 > (3) Show that $\theta$ is surjective.

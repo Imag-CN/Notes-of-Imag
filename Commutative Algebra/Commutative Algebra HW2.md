@@ -59,7 +59,7 @@ Suppose $a\in A$ is a non-zero nilpotent element. Let $\mathfrak{m}$ be a maxima
 
 Consider $A=\mathbb{F}_{2}\times \mathbb{F}_{2}$, then it has only two prime ideals, $\{ 0 \}\times \mathbb{F}_{2}$ and $\mathbb{F}_{2}\times\{0  \}$. Thus $A_{\mathfrak{p}} \cong \mathbb{F}_{2}$, which is an integral domain. But $A$ is not integral domain because $(0,1)\cdot(1,0)=(0,0)$.
 
-> [!note] Remark
+> [!tip] Remark
 > The statement can be strengthen by substituting prime ideal into maximal ideal.
 
 ___

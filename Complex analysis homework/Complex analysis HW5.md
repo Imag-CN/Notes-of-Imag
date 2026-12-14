@@ -277,7 +277,7 @@ $$\int_{-\infty}^{\infty} e^{-x^2/2}dx = \sqrt{2\pi}$$
 Therefore:
 $$e^{t^2/2}\int_{-\infty}^{\infty} e^{-x^2/2}e^{-itx}dx = \sqrt{2\pi}$$
 $$\Rightarrow \frac{1}{\sqrt{2\pi}}\int_{-\infty}^{\infty} e^{-x^2/2}e^{-itx}dx = e^{-t^2/2}$$
-> [!note] Remark
+> [!tip] Remark
 >This shows that $e^{-x^{2}/2}$ is an eigenfunction of the Fourier transform with eigenvalue $1$.
 
 ___

@@ -344,5 +344,5 @@ f'(z)=\dfrac{1}{2}\left(\dfrac{\partial u}{\partial x}+\dfrac{\partial v}{\parti
 $$
 Therefore, the complex derivative of $f$ is given by $\dfrac{\partial f}{\partial z}$.
 
-> [!note] Remark
+> [!tip] Remark
 >For a pointwise counterexample when real differentiability is dropped, see [[满足柯西-黎曼方程但不复可微的例子]].

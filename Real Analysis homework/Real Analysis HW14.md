@@ -230,5 +230,5 @@ $(\Rightarrow)$ Assume $\overline{U} = \overline{W}$. Since $U^\perp = (\overlin
 
 $(\Leftarrow)$ Assume $U^\perp = W^\perp$. Taking orthogonal complements, we obtain $(U^\perp)^\perp = (W^\perp)^\perp$. For any subspace $S$ of a Hilbert space, $(S^\perp)^\perp = \overline{S}$. Hence $\overline{U} = (U^\perp)^\perp = (W^\perp)^\perp = \overline{W}$.
 
-> [!note] Remark
+> [!tip] Remark
 >Compare [[The property of lp space as a subspace of lq space|sequence spaces]]. On $[0,1]$ the inclusion for $p<q$ goes in the opposite direction by Hölder’s inequality.

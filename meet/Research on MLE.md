@@ -79,7 +79,7 @@ Furthermore, $\mathbb{E}_{\theta_0}[\log f(X|\theta_0)] > -\infty$.
 $$
 \sup_{\theta \in \Theta} |M_n(\theta) - M(\theta)| \xrightarrow{a.s.} 0.
 $$
-> [!note] Remark
+> [!tip] Remark
 >Under (A1), (A3), and (A4), a uniform law of large numbers (e.g., via the theory of Glivenko–Cantelli classes) guarantees (A5).
 
 ---
@@ -129,7 +129,7 @@ M(\theta_0) - M(\hat{\theta}_n) \le 2\eta \xrightarrow{a.s.} 0.
  $$
 By (A3), (A4) and reverse Fatou, $M$ is upper semicontinuous. Work on a sample path where (A5) holds. If $\hat{\theta}_n$ did not converge to $\theta_0$, compactness would give a subsequence $\hat{\theta}_{n_k} \to \theta^* \neq \theta_0$. By upper semicontinuity, $\limsup M(\hat{\theta}_{n_k}) \le M(\theta^*)$. But from above, $M(\hat{\theta}_{n_k}) \to M(\theta_0)$, so $M(\theta^*) \ge M(\theta_0)$, contradicting Lemma 1. Hence $\hat{\theta}_n \xrightarrow{a.s.} \theta_0$.
 
-> [!note] Remark
+> [!tip] Remark
 >Consistency of the MLE does not require differentiability. It only requires a compact parameter space, identifiability, some continuity (upper semicontinuity) of the log-likelihood, and an integrable envelope to guarantee uniform convergence of the sample average log-likelihood to its expectation. Once uniform convergence holds, the Kullback–Leibler inequality ensures $\theta_0$ is the unique maximizer, and the MLE naturally converges to it.
 
 ___
@@ -277,7 +277,7 @@ $$
 \tilde{\Sigma}(\theta_0) \ge I(\theta_0)^{-1}.
 $$
 Since the MLE achieves $I(\theta_0)^{-1}$, it is efficient.
-> [!note] Remark
+> [!tip] Remark
 >Consistency conditions (compact parameter space, identifiability, upper semicontinuity) are **global and topological**, ensuring existence and convergence of the extremum. Asymptotic normality/efficiency conditions (interior point, second/third-order differentiability, positive definite information matrix) are **local and smooth**, enabling a local quadratic expansion.
 >
 >Consistency allows the parameter to be on the boundary. Asymptotic normality **requires an interior point**; otherwise, the Taylor expansion fails and the limiting distribution is non-standard.

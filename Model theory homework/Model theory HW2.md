@@ -25,7 +25,7 @@ $$
 $$
 for every positive integer $m$. Thus $K$ is non-Archimedean.
 
-> [!note] Remark
+> [!tip] Remark
 > If we take the elementary diagram of $\mathbb{R}$, we can actually make $K$ an extension of $\mathbb{R}$.
 
 ___

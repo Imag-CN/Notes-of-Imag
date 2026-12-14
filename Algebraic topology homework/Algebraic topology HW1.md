@@ -94,5 +94,5 @@ $$[f_1 \circ \gamma] = [\alpha]^{-1} \cdot [f_0 \circ \gamma] \cdot [\alpha].$$
 Since $f_0 = f_1 = \operatorname{id}_X$, we get $[\gamma] = [\alpha]^{-1} \cdot [\gamma] \cdot [\alpha]$, i.e., $[\alpha] \cdot [\gamma] = [\gamma] \cdot [\alpha]$.
 Thus $[\alpha]$ is central in $\pi_1(X, x_0)$.
 
-> [!note] Remark
+> [!tip] Remark
 >For the topology on the space of loops, see [[The Topology on Loop Spaces and Fundamental Groups]].

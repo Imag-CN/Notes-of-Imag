@@ -17,5 +17,5 @@ If $p$ has a multiple root, then two roots coincide, say $r_1=r_2$. Then $r_1-r_
 
 Conversely, if $\Delta=0$, then $\prod_{i<j}(r_i-r_j)^2=0$, so $r_i=r_j$ for some $i<j$. Hence $p$ has a multiple root.
 
-> [!note] Remark
+> [!tip] Remark
 >Equivalently, $p$ and $p'$ have a common root. For the action of the Galois group on $\prod_{i<j}(r_i-r_j)$, see [[Abstract algebra HW23]].

@@ -42,7 +42,7 @@ $$
 $$
 所以这个极限与 $2\ln(\pi/\delta)$ 等价.
 
-> [!note] Remark
+> [!tip] Remark
 >当 $\delta=0$ 时, 对任意 $0<a<\pi$, 原积分都不小于从 $a$ 到 $\pi$ 的积分. 先令 $n\to\infty$, 再令 $a\to0^+$ 即得极限为 $+\infty$. 由 $t\mapsto 2\pi-t$ 的对称性, $\delta=2\pi$ 时极限为 $-\infty$.
 >
 >取 $g(t)=\cos t$ 或 $\sin t$ 就回到[[Decay rate of Fourier coefficients|傅里叶系数的衰减]].

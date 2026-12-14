@@ -29,5 +29,5 @@ So far $X$ meets each class at most once. Choose one point in $[0,1]$ from every
 
 The same construction on $[0,a]$ gives outer measure $a$ for any $a>0$. If the representatives must lie in $[0,1]$, the possible values are exactly $(0,1]$.
 
-> [!note] Remark
+> [!tip] Remark
 >A similar choice of representatives gives a nonmeasurable subset of a positive-measure Cantor image. See [[A Continuous but Non-Lebesgue-Lebesgue Function|the inverse Cantor map example]].

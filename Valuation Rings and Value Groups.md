@@ -220,7 +220,7 @@ is a nontrivial proper convex subgroup.
 
 Conversely, if $\Delta\subsetneq\Gamma$ is a nontrivial convex subgroup, choose $0<\gamma\in\Delta$ and $0<\delta\notin\Delta$. Then $n\gamma<\delta$ for every $n$, so $\Gamma$ is not Archimedean.
 
-> [!note] Remark 5.4
+> [!tip] Remark 5.4
 > If $\Gamma$ has finite rank with convex filtration  
 > $$  
 > 0=\Gamma_0\subsetneq\Gamma_1\subsetneq\cdots\subsetneq\Gamma_r=\Gamma,  
@@ -371,8 +371,8 @@ $$
 
 In particular, although $C_p$ is complete, its value group is still $\mathbb Q$, not $\mathbb R$. Completeness concerns the topology of the field, not the order completeness of its value group.
 
-> [!note] Remark
+> [!tip] Remark
 >For the metric associated with the $2$-adic valuation on $\mathbb Q$, see [[Topology and geometry HW1]], Problem 7.
 
-> [!note] Remark
+> [!tip] Remark
 >For the existence question, see [[Existence of proper valuation rings]].

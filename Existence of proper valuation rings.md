@@ -28,7 +28,7 @@ ___
 **Proof:**
 The only subring of $\mathbb{F}_{p}$ is itself because $1$ generates the whole $\mathbb{F}_{p}$ by addition.
 
-> [!note] Remark · Finite fields
+> [!tip] Remark · Finite fields
 >For a finite field $K$, the only valuation ring with fraction field $K$ is $K$ itself. This is because $K^\times$ is a cyclic group, and if $x$ is a generator of $K^{\times}$, then $x^{-1}$ is also a generator. Either $x$ or $x^{-1}$ is in $B$, thus $B = K$.  
 >
 >In fact, this is a special case of the following result.
@@ -45,7 +45,7 @@ Let $B$ be a valuation ring of $K$. Since $1$ generates the whole $\mathbb{F}_{p
 **Proof:**
 Let $B\subsetneq Q$ is a valuation ring of $\mathbb{Q}$. Then there exists a prime number $p$ such that $\dfrac{1}{p} \not\in B$ (if not, then $\dfrac{1}{m} \in B$ for any $m\in \mathbb{Z}$, and $B$ becomes $\mathbb{Q}$). For any prime number $p'\neq p$, by Bezout's theorem there exist $k,k'\in \mathbb{Z}$ such that $kp+k'p'=1$. Then $k+k'\dfrac{p'}{p}=\dfrac{1}{p}$, so $\dfrac{p'}{p}$ is not in $B$. Since $B$ is a valuation ring, $\dfrac{p}{p'}$ is in $B$. And since $k \dfrac{p}{p'}+k'=\dfrac{1}{p'}$, we have $\dfrac{1}{p'}$ is in $B$. Therefore, for any $m\in \mathbb{Z}$ with $p \not\mid m$, we have $\dfrac{1}{m}\in B$. This is to say $B=\mathbb{Z}_{p}$.
 
-> [!note] Remark · Local rings in $\mathbb{Q}$
+> [!tip] Remark · Local rings in $\mathbb{Q}$
 >In fact, every local ring in $\mathbb{Q}$ has the form $\mathbb{Z}_{s}:=(\mathbb{Z}\setminus s\mathbb{Z})^{-1}\mathbb{Z}$ for some $s\in \mathbb{Z}$.
 
 ___
@@ -56,7 +56,7 @@ ___
 **Proof:**
 Every element $\alpha$ in $F(t)$ has the form $t^{k}\dfrac{p(t)}{q(t)}$ with $p(t),q(t)\in F[t]$ and $t \not\mid p(t),q(t)$. Since $F[t]$ is a UFD, $k$, the power of $t$, is uniquely determined by $\alpha$. We define $v(\alpha)=k$. Then it is easy to check $B:=\{ \alpha \in F(t) : v(\alpha)\geq 0\}$ is a valuation ring of $F(t)$ and $B\neq F(t)$.
 
-> [!note] Remark
+> [!tip] Remark
 >We can see $v$ is actually a valuation of $F(t)$.
 
 ___
@@ -70,7 +70,7 @@ ___
 **Proof:**
 Let $\Omega$ be the algebraic closure of $R/\mathfrak{m}$. Let $f$ be the composition of the quotient map from $R$ to $R / \mathfrak{m}$ and the inclusion map from $R / \mathfrak{m}$ into $\Omega$. Then $\operatorname{ker} f=\mathfrak{m}$. By Theorem 5.21 in *Introduction To Commutative Algebra, Atiyah*, let $(B,g)$ be a maximal element with $(B,g)\supset(R,f)$, then $B$ is a valuation ring and $\mathfrak{m}_{B}=\operatorname{ker}g$. So $\operatorname{ker}g \cap R=\operatorname{ker}f=\mathfrak{m}$.
 
-> [!note] Remark
+> [!tip] Remark
 >This theorem is equivalent to saying that any valuation of a subfield can always be extended to the whole field. In particular, $p$-adic valuation can be extended to $\mathbb{R}$, though we might have no explicit construction.
 
 It's obvious that if $B$ is a valuation ring of $K$, then $B$ is proper if and only if $B$ is not a field.

@@ -37,7 +37,7 @@ By bilinearity, the answers are $\sigma^2$ and $\sigma^2-\sigma^2=0$.
 
 Almost surely $Z=|X|\operatorname{sgn}Y$. Its sign is fair and independent of $|X|$, so $Z\sim\mathcal N(0,1)$. But $ZY>0$ a.s. A nonsingular bivariate normal has positive density in every quadrant, while a singular one here would require $Z=\pm Y$ a.s., also impossible.
 
-> [!note] Remark
+> [!tip] Remark
 >Compare [[Uncorrelation and independence of normal distribution]]. Normal marginals alone do not imply joint normality.
 
 ---

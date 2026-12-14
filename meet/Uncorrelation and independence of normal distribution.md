@@ -60,7 +60,7 @@ Since $X$ and $Z$ are independent, $X^2$ and $Z$ are also independent, so we hav
 Since $X,Y\sim N(0,1)$, we have $P(X>1)=P(Y>1)=1-\Phi(1)\approx 0.1587$. However, $P(X>1,Y>1)=P(X>1,Z=1)=P(X>1)\cdot P(Z=1)=\dfrac{1}{2}(1-\Phi(1))$, which implies $P(X>1)\cdot P(Y>1)\neq P(X>1,Y>1)$. Therefore, $X$ and $Y$ are not independent.
 ___
 
-> [!note] Remark
+> [!tip] Remark
 >The random vector $(X, Y)$ follows a bivariate normal distribution, if and only if any real linear combination of $X$ and $Y$ follows a normal distribution.
 
 **Proof:** 
@@ -81,5 +81,5 @@ Thus the joint MGF of $(X,Y)$ is:
 $$M_{X,Y}(s, t) = E[e^{sX + tY}] =E[e^{ Z }]= \exp\left( s\mu_X + t\mu_Y + \frac{1}{2}(s^2 \sigma_X^2 + 2st \sigma_{XY} + t^2 \sigma_Y^2) \right),$$
 This is the MGF of a bivariate normal distribution, therefore the random vector follows a bivariate normal distribution.
 
-> [!note] Remark
+> [!tip] Remark
 >For a pair with normal marginals that is not jointly normal, see [[Probability and statistic EX|the third exercise]].

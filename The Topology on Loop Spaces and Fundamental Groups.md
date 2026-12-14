@@ -43,7 +43,7 @@ q_X \downarrow & & \downarrow q_Y \\
 $$
 where $q_X$ and $q_Y$ are the quotient maps. Since $\hat{f}$ is continuous and $q_X$ is a quotient map and $q_Y$ is continuous, the map $f_*$ is continuous. (If $h \circ q$ is continuous and $q$ is a quotient map, then $h$ is continuous; apply this with $h = f_*$ and $q = q_X$, noting that $f_* \circ q_X = q_Y \circ \hat{f}$).
 
-> [!note] Remark
+> [!tip] Remark
 >This gives a functor to quasitopological groups. Inversion and translations descend from continuous maps on loops. Joint continuity of multiplication is a separate question.
 
 ___
@@ -73,7 +73,7 @@ ___
 >
 >For the other direction, $\psi\circ(q_X\times q_Y)=q_{X\times Y}\circ\Psi$ is continuous, but $q_X\times q_Y$ need not be a quotient map.
 
-> [!note] Remark
+> [!tip] Remark
 >Take $X=Y$ to be the Hawaiian earring, with base point the common point of the circles. By [Fabel’s example](https://arxiv.org/abs/0909.3086), $q_X\times q_X$ is not a quotient map. Since $q_{X\times X}\circ\Psi$ is quotient, $\psi$ cannot be a homeomorphism.
 >
 >The countable CW wedge of circles is different. Its fundamental group with the quotient topology is discrete, so it does not give this counterexample.

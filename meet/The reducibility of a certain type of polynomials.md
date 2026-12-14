@@ -31,7 +31,7 @@ ___
 $$c(x^k+bx^{m-k})=a(x^n+bx^{m-n}).$$
 The right side is nonzero, so $p=f$ or $p=bf^*$, a contradiction.
 
-> [!note] Remark
+> [!tip] Remark
 >The reciprocal case is $m=2n,b=1$. Here $x^{2n}+x^n+1$ is irreducible iff $n$ is a power of $3$, and $x^{2n}-x^n+1$ iff $n=2^i3^j$ with $i,j\ge0$.
 >
 >Indeed these are $\Phi_d(x^n)$ for $d=3,6$ respectively. They contain $\Phi_{dn}(x)$ as a factor, and $\varphi(dn)=2n$ exactly when every prime divisor of $n$ divides $d$.

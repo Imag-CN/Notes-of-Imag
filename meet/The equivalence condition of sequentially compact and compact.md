@@ -23,7 +23,7 @@ These are decreasing nonempty closed sets. By (3) their intersection contains so
 
 Take a decreasing countable neighborhood basis $\{U_k\}$ at $p$. Since each $U_k$ meets every tail, choose $n_k>n_{k-1}$ with $x_{n_k}\in U_k$, starting with $n_0=0$. Then $x_{n_k}\to p$.
 
-> [!note] Remark
+> [!tip] Remark
 >Using tails also handles constant sequences. No $T_1$ assumption is needed.
 >
 >Without first-countability, consider $[0,1]^{\mathcal P(\mathbb N)}$, compact by [[Proof of Tychonoff's Theorem using Nets|Tychonoff’s theorem]]. Put $x_n(A)=\mathbf 1_A(n)$. Given any subsequence, the coordinate $A=\{n_2,n_4,\dots\}$ alternates between $0$ and $1$, so the subsequence cannot converge.
@@ -40,7 +40,7 @@ Let $J=\{n_x:x\in X\}$, then $J$ is at most countable.
 For all $k\in J$, choose an $x_k\in X$ with $n_{x_k}=k$.
 Then $\mathcal{U'}=\{U_{\alpha_{x_k}}\}_{k\in J}$ is a countable (or finite) subcover of $\mathcal{U}$.
 Therefore, $X$ is Lindelöf.
-> [!note] Remark
+> [!tip] Remark
 >With first-countability alone, (2) $\nRightarrow$ (1). According to the proof, we need to add Lindelöf, and second-countable is not necessary. In fact, first-countable Lindelöf space is not necessarily second-countable (see [Lower limit topology - Wikipedia](https://en.wikipedia.org/wiki/Lower_limit_topology)).
 >
 >The space $[0,\omega_1)$ (the set of countable ordinals with the order topology) is:

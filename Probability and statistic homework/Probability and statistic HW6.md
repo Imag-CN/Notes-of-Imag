@@ -175,5 +175,5 @@ M_{W}(t)=(1-2t)^{-1 /2},M_{W+V}(t)=(1-2t)^{-n /2}.
 $$
 Since $U$ and $V$ are independent, $W$ and $V$ are independent too. Hence, we have $M_{W+V}(t)=M_{W}(t)\cdot M_{V}(t)$, so the mgf of $V$ is $M_{V}(t)=(1-2t)^{-(n-1) /2}$. Therefore, we have $V\sim\chi^{2}(n-1)$.
 
-> [!note] Remark
+> [!tip] Remark
 >For the assumptions behind maximum likelihood estimation, see [[Research on MLE]].

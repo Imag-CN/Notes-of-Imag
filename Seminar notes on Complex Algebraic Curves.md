@@ -217,7 +217,7 @@ $$
  
 ---
 
-> [!note] Remark 4.5
+> [!tip] Remark 4.5
 >Take$$F(x,y,z)=y^2z^{(d-2)}-x^d,$$Then F only has one singular point at $[x,y,z]=[0,0,1]$.
 
 ---
@@ -248,7 +248,7 @@ Let C be a nonsingular projective curve in $P_{2}$ defined by a homogeneous poly
 >The ramification index $\nu_{\phi}[a, b, c]$ of $\phi$ at a point $[a, b, c]\in C$ is the order of the zero of the polynomial $P(a, y, c)$ in y at $y=b$. The point $[a, b, c]$ is called a ramification point of $\phi$ if $\nu_{\phi}[a, b, c]>1$.
 
 ---
-> [!note] Remark 4.4
+> [!tip] Remark 4.4
 >(i) $\nu_{\phi}[a, b, c]>0$ if and only if $[a, b, c]\in C$.
 >(ii) $\nu_{\phi}[a, b, c]>1$ if and only if
 >$$

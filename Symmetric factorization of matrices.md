@@ -88,7 +88,7 @@ A=(PHP^t)(P^{-t}H^{-1}CP^{-1})
 $$
 is the desired symmetric factorization.
 
-> [!note] Remark
+> [!tip] Remark
 > The construction is independent of the characteristic, perfectness, or algebraic closedness of $K$. In particular, it remains valid in characteristic $2$.
 >
 > The underlying algebraic fact is that $K[x]/(f)$ is a commutative Frobenius algebra.

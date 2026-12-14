@@ -65,7 +65,7 @@ $$
 so the norm $\|\cdot\|$ is not Fréchet differentiable at $x=\{\xi_n\}$.
 ___
 
-> [!note] Remark
+> [!tip] Remark
 >Gâteaux differentiability only controls each fixed direction. Even in $\mathbb R^2$, take
 >$$f(x,y)=\frac{x^3y}{x^4+y^2},\qquad f(0,0)=0$$
 >with the fraction used off the origin. Since $|f(x,y)|\leq |x|/2$, $f$ is continuous at $0$. For each fixed $h$, $f(th)/t\to0$, yet $f(x,x^2)=x/2$. Thus $D_G f(0)=0$ but $D_F f(0)$ does not exist.

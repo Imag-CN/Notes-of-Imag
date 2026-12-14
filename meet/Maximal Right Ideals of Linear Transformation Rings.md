@@ -30,7 +30,7 @@ Since every short exact sequence of vector spaces splits, there exists $s:\opera
 
 Therefore, $f\cdot \operatorname{Hom}(X,Y)=\operatorname{Hom}(X,\operatorname{Im}f)$.
 
-> [!note] Remark
+> [!tip] Remark
 >The proof can also be given by taking a basis. This lemma is dependent on Axiom of Choice for infinite-dimensional vector spaces. In the proof above, the conclusion that "every short exact sequence of vector spaces splits" is dependent on Axiom of Choice.
 
 **(ii)** The inclusion $\sum_i \operatorname{Hom}(X,X_i)\subseteq \operatorname{Hom}\!\left(X,\sum_i X_i\right)$ is obvious.

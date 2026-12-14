@@ -77,5 +77,5 @@ BPI is a proposition weaker then AC, and it's equivalent to that a space is comp
 
 AC is equivalent to the general form of Tychonoff's Theorem.
 
-> [!note] Remark
+> [!tip] Remark
 >For an application to sequential compactness, see [[The equivalence condition of sequentially compact and compact|the product indexed by the subsets of the integers]].

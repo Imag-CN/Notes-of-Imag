@@ -59,7 +59,7 @@ $$\mathbb{E}[f]=\frac{1}{12}\text{, if }K\text{ is a triangle with unit area.}$$
 
 See [Square Triangle Picking -- from Wolfram MathWorld](https://mathworld.wolfram.com/SquareTrianglePicking.html), [Disk Triangle Picking -- from Wolfram MathWorld](https://mathworld.wolfram.com/DiskTrianglePicking.html) , and [Triangle Triangle Picking -- from Wolfram MathWorld](https://mathworld.wolfram.com/TriangleTrianglePicking.html).
 
-> [!note] Remark · [[Dirichlet 核的积分的极限]]
+> [!tip] Remark · [[Dirichlet 核的积分的极限]]
 >$$
 >\lim_{ n \to \infty } \int_{\delta}^{\pi} \left| \dfrac{\sin{\dfrac{2n+1}{2}t}}{\sin{\dfrac{1}{2}t}} \right| \mathrm{d}t
 >$$

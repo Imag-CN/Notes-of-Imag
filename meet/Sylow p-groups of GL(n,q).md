@@ -24,7 +24,7 @@ because $q^{n-i}-1$ is coprime to $p$ for $0\le i<n$.
 Let $U$ be the set of upper unitriangular matrices (diagonal entries $1$, strictly upper triangular part arbitrary). $U$ is a subgroup, and $|U| = q^{n(n-1)/2}$. Hence $|U|$ equals the $p$-part of $|G|$, so $U$ is a Sylow $p$-subgroup of $G$.
 ___
 
-> [!note] Remark
+> [!tip] Remark
 >To find the number $n_{p}$ of Sylow $p$-groups of $G$, we can compute the normalizer $N_{G}(U)$ of $U$. Then $n_{p}=\lvert G \rvert / \lvert N_{G}(U) \rvert$ due to the counting formula. 
 
 **Claim:** $N_G(U) = B$, where $G = \operatorname{GL}(n,q)$ and $B$ is the Borel subgroup (invertible upper-triangular matrices).
@@ -38,5 +38,5 @@ Any $g\in N_G(U)$ preserves $V_0$, hence successively each $V_{i+1}$ by the fixe
 
 Thus $N_G(U) = B$. Then $\lvert B \rvert=(q-1)^{n}\cdot q^{n(n-1)/2}$, and $|G| / |B|$ gives the number of Sylow $p$-groups of $G$.
 
-> [!note] Remark
+> [!tip] Remark
 >For $q=p$, see [[Abstract algebra HW14]], Problem 1.

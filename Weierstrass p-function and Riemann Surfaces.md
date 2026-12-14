@@ -57,5 +57,5 @@ ___
 >[!definition]
  >A continuous map $f: S \to T$ between Riemann surfaces is **holomorphic** if for every pair of charts $\phi_\alpha$ on $S$ and $\psi_\beta$ on $T$, the map $\psi_\beta \circ f \circ \phi_\alpha^{-1}$ is holomorphic on its domain.
 
-> [!note] Remark
+> [!tip] Remark
 >For the decomposition into even and odd parts, see [[关于双周期函数的一些问题|elliptic functions in terms of $\wp$ and $\wp\prime$]].

@@ -51,5 +51,5 @@ S_{2^{p^3-1}} \ge \frac{1}{p^2} \sigma_{2^{p^3-1},2^{p^3-1}} \ge \frac{1}{2p^2} 
 $$
 as $p\to \infty$. Hence $S_{n}$ diverges as $n\to \infty$, the conclusion holds.
 
-> [!note] Remark
+> [!tip] Remark
 >Compare [[Decay rate of Fourier coefficients]]. Here the coefficients tend to zero even though the Fourier series diverges at a point.

@@ -35,7 +35,7 @@ By Krasner's lemma, $x_1\in K(y_1)$. Hence $K(x_1)\subseteq K(y_1)$. $K(x_{1})$ 
 
 Therefore,  since $K[X]/(f(X))\cong L\cong K(x_{1}) = K(y_{1})\cong L_{h}\cong  K[X]/(h(X))$, we have $h$ is irreducible and $L_h\cong L$.
 
-> [!note] Remark
+> [!tip] Remark
 >Similarly we have $K(x_i)=K(y_i)\quad(i\geq2)$, so $K(y_{1},\dots, y_{n}) = K(x_{1},\dots ,x_{n})$. Therefore we have $h$ is separable and has the same splitting field as $f$'s.
 >
 >It is worth noting that $L_h$ and $L$ are not necessarily the same subfield of a fixed algebraic closure $\overline K$ of $K$ since $L$ or $L_{n}$ can be realized by add any roots of $f$ and $h$, not necessarily the corresponding ones. While their splitting fields are the same subfield of $\overline K$ because they contain all roots of $f$ or $h$.
@@ -133,7 +133,7 @@ is a strictly increasing sequence of finite extensions and each $K_{n}$ is conta
 
 Therefore, $L$ is not complete.
 
-> [!note] Remark
+> [!tip] Remark
 >The separability condition is necessary.
 >
 >Consider $K=\mathbb{F}_{p}(x_{1},x_{2},\dots)((t))$, and $L=\mathbb{F}_{p}(x_{1}^{1/p},x_{2}^{1/p},\dots)((t^{1/p}))$ with $t$-adic valuation. It is obvious that $L/K$ is an infinite algebraic but not separable extension. Completeness of $K$ follows from the property of Laurent series. The Frobenius map $x\mapsto x^{p}$ is an isomorphism from $L$ to $K$. So the valuation on $L$ prolonging $\|\cdot\|_{K}$ is defined by $\|x\|_{L}=\|x^{p}\|_{K}^{1/p}$, thus $L$ is complete.

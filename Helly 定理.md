@@ -21,7 +21,7 @@ $$x=\sum_{\lambda_i>0}\frac{\lambda_i}{s}x_i
 =\sum_{\lambda_i<0}\frac{-\lambda_i}{s}x_i.$$
 对每个 $j$, 两个凸组合中至少有一个没用到 $x_j$, 故 $x\in F_j$, 矛盾.
 
-> [!note] Remark · 无限族
+> [!tip] Remark · 无限族
 >即使在 $\mathbb R$ 中, 取 $F_n=(0,1/n)$, 任意有限交都非空, 闭包的交也有 $0$, 但全体的交为空.
 
 若各 $F$ 都闭且其中有一个紧集 $K$, 则有限交性质就够了. 考虑 $K$ 中的闭集族 $\{K\cap F:F\in\mathcal F\}$ 即可. 参见[[度量与全序的相似, 不同与统一|紧性]].

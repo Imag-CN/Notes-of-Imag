@@ -84,5 +84,5 @@ $$
 Thus $B_1(x,y)=B_2(Tx,Ty)$ for all $x,y\in V$.
 ___
 
-> [!note] Remark
+> [!tip] Remark
 > Note that the field $k$ in Question 3 can be arbitrary. It can be $\mathbb{Q}$, which does not have square roots in general. It can even be $\mathbb{F}_{2}$. This shows that symplectic forms are not sensitive to the base field, while quadratic forms are, as shown in Question 1.

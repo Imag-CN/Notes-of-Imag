@@ -93,5 +93,5 @@ is $C^1$ by construction. Similarly, $F^{-1}$ is $C^1$ in local coordinates.
 
 Hence, all $C^1$ structures on $\mathbb{R}$ are $C^1$-diffeomorphic.
 
-> [!note] Remark
+> [!tip] Remark
 >For the local models at boundary points, see [[Submanifold with Boundary]].

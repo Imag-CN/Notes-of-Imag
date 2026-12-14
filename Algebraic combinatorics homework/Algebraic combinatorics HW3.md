@@ -56,7 +56,7 @@ s_\lambda(\mathbf{x})
 =
 \det(M).
 $$
-> [!note] Remark
+> [!tip] Remark
 >Applying $\omega$ to the identity gives $\omega(s_{\lambda})=s_{\lambda'}$.
 
 ___

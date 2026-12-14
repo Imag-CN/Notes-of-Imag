@@ -46,5 +46,5 @@ Clearly $f(l^{p})\subset S=c_0$. Also $S$ is closed since a uniform limit of seq
 
 Conversely, take any $(a_{i})\in S$, we take the same sequence $(a_{i}^{(m)})$ as we defined in Case 1. Then $(a^{(m)}_{i})\in f(l^{p})$ and $(a^{(m)}_{i})\to (a_{i})$ as $m\to \infty$. So the closure of $f(l^{p})$ is $S$.
 
-> [!note] Remark
+> [!tip] Remark
 >For the norm on $l^1$, see [[Study of differentiability in Banach spaces]].

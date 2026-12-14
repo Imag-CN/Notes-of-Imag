@@ -60,5 +60,5 @@ Second, an example where $D_U$ is not surjective: take $U=\mathbb{C}\setminus\{0
 
 Third, $D_U$ is surjective iff $U$ is simply connected. Indeed, a holomorphic function on a simply connected domain has a primitive (antiderivative) by Cauchy's theorem. Conversely, if $U$ is not simply connected, there exists a closed curve $\gamma$ in $U$ that is not null-homotopic; then $g(z)=1/(z-a)$ for some $a$ in a "hole" provides a counterexample, as above.
 
-> [!note] Remark
+> [!tip] Remark
 >For inverse images of sheaves and the adjunction, see [[Algebraic geometry HW2]].

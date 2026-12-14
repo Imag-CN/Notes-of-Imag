@@ -31,7 +31,7 @@ Conditioning on the first step gives $F=s(1-p+pF^2)$. Since $F(0)=0$, for $0<p<1
 $$F(s)=\frac{1-\sqrt{1-4p(1-p)s^2}}{2ps}.$$
 Letting $s\uparrow1$ gives $p_n=F(1)^n$ as above.
 
-> [!note] Remark
+> [!tip] Remark
 >For $2n$ initial coins, the probability of first hitting $0$ at step $2n+2m$ is
 >$$[s^{2n+2m}]F(s)^{2n}=\frac{2n}{2n+2m}\binom{2n+2m}{m}p^m(1-p)^{2n+m},\qquad m\ge0,$$
 >by Lagrange inversion. All other hitting times have probability zero.

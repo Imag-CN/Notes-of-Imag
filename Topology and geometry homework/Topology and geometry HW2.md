@@ -177,5 +177,5 @@ For any $y \in K$, there is a sequence $y_n \in K_n$ with $y_n \to y$.
 For large $m$, $d(y_n, K_m)$ is small, and taking limits gives $d(y, K_m) \le \varepsilon$, so $\sup_{y \in K} d(y, K_m) \le \varepsilon$.
 Thus $d_{\mathcal{K}}(K_m, K) \le \varepsilon$ for $m \ge N$. Hence $K_m \to K$.
 
-> [!note] Remark
+> [!tip] Remark
 >The finite intersection property also gives the compact case of [[Helly 定理|Helly’s theorem]] once the finite case is known.

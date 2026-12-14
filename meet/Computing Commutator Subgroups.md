@@ -17,7 +17,7 @@ E_{ij}(1)=[I+E_{ik},I+E_{kj}+E_{jk}+E_{jj}]
 $$
 for distinct $i,j,k\in \{ 1,\dots,n \}$. All generators are in $[SL(n,k),SL(n,k)]$, hence $[SL(n,k),SL(n,k)]=SL(n,k)$.
 
-> [!note] Remark · Cartan–Dickson Theorem
+> [!tip] Remark · Cartan–Dickson Theorem
 >The group $PSL(n, F_{q})$ is simple except for the two small exceptions:
 >$$
 >PSL(2, F_{2})\simeq S_{3} \quad \text{and} \quad PSL(2, F_{3})\simeq A_{4}.
