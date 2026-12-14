@@ -1,3 +1,8 @@
+---
+tags:
+  - geometry/differential-geometry/surfaces
+---
+
 ___
 
 > [!problem] Problem 1
@@ -42,10 +47,10 @@ ___
 > Use the stereographic projection
 >$$
 >\pi^{-1}(u,v) =\begin{cases}
-x = \dfrac{4u}{u^2 + v^2 + 4}, \\[6pt]
-y = \dfrac{4v}{u^2 + v^2 + 4}, \\[6pt]
-z = \dfrac{2(u^2 + v^2)}{u^2 + v^2 + 4}.
-\end{cases}
+>x = \dfrac{4u}{u^2 + v^2 + 4}, \\[6pt]
+>y = \dfrac{4v}{u^2 + v^2 + 4}, \\[6pt]
+>z = \dfrac{2(u^2 + v^2)}{u^2 + v^2 + 4}.
+>\end{cases}
 >$$
 >to show that the sphere is locally conformal to a plane.
 

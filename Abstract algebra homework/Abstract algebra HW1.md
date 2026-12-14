@@ -1,3 +1,8 @@
+---
+tags:
+  - algebra/linear-algebra
+---
+
 ___
 
 > [!problem] Problem 1

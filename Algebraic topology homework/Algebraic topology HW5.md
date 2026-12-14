@@ -1,3 +1,8 @@
+---
+tags:
+  - topology/algebraic-topology/covering-spaces
+---
+
 ___
 
 > [!problem] [HAT] 1.3.1

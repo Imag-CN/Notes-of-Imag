@@ -1,3 +1,8 @@
+---
+tags:
+  - geometry/differential-geometry/surfaces
+---
+
 ___
 
 >[!problem] Problem 1
@@ -99,21 +104,21 @@ ___
 >Obtain the first fundamental form of the sphere in the parametrization given by stereographic projection:
 >$$
 >\pi^{-1} \left\{
-\begin{aligned}
-x &= \frac{4u}{u^2+v^2+4}, \\
-y &= \frac{4v}{u^2+v^2+4}, \\
-z &= \frac{2(u^2+v^2)}{u^2+v^2+4}.
-\end{aligned}
-\right.
+>\begin{aligned}
+>x &= \frac{4u}{u^2+v^2+4}, \\
+>y &= \frac{4v}{u^2+v^2+4}, \\
+>z &= \frac{2(u^2+v^2)}{u^2+v^2+4}.
+>\end{aligned}
+>\right.
 >$$
 
 **Proof:**
 Let $\rho^2 = u^2+v^2$, $D = \rho^2+4$, then:
 $$
-\mathbf{x}_u = \left( \frac{4(D-2u^2)}{D^2}, \; \frac{-8uv}{D^2}, \; \frac{8u}{D^2} \right),
+\mathbf{x}_u = \left( \frac{4(D-2u^2)}{D^2}, \; \frac{-8uv}{D^2}, \; \frac{16u}{D^2} \right),
 $$
 $$
-\mathbf{x}_v = \left( \frac{-8uv}{D^2}, \; \frac{4(D-2v^2)}{D^2}, \; \frac{8v}{D^2} \right).
+\mathbf{x}_v = \left( \frac{-8uv}{D^2}, \; \frac{4(D-2v^2)}{D^2}, \; \frac{16v}{D^2} \right).
 $$
 First fundamental form coefficients:
 $$

@@ -1,3 +1,8 @@
+---
+tags:
+  - topology/general-topology
+---
+
 ___
 
 >[!problem] Problem 1
@@ -138,7 +143,7 @@ ___
 
 **Proof**:
 ($\Rightarrow$): For any $(x,y)\in X\times X\setminus\Delta$, $x\neq y$, since Hausdorff, there exist $U,V\subseteq X$ such that $x\in U,y\in V,U\cap V=\varnothing$. Then $(x,y)\in U\times V\subseteq X\times X\setminus\Delta$. Since $U\times V$ is open, $X\times X\setminus\Delta$ is open in $X\times X$. Thus $\Delta$ is closed in $X\times X$.
-($\Leftarrow$): For any $x,y\in X,x\neq y$, since $(x,y)\in X\times X\setminus\Delta$, which is an open set, there exsits a basis element $U\times V\ni(x,y)$ satisfying $U\times V\subseteq X\times X\setminus\Delta$. $U\times V\subseteq X\times X\setminus\Delta$ implies $U\cap V=\varnothing$, and $(x,y)\in U\times V$ implies $x \in U$ and $y\in V$, thus $X\times X$ is Hausdorff.
+($\Leftarrow$): For any $x,y\in X,x\neq y$, since $(x,y)\in X\times X\setminus\Delta$, which is an open set, there exists a basis element $U\times V\ni(x,y)$ satisfying $U\times V\subseteq X\times X\setminus\Delta$. $U\times V\subseteq X\times X\setminus\Delta$ implies $U\cap V=\varnothing$, and $(x,y)\in U\times V$ implies $x \in U$ and $y\in V$, thus $X\times X$ is Hausdorff.
 ___
 
 >[!problem] Problem 8
@@ -150,7 +155,7 @@ Suppose $g_{1}, g_{2}: \overline{A} \to Y$ are two continuous extensions of $f$.
 ___
 
 >[!problem] Problem 9
->Suppose $f:\mathbb{R}\to\mathbb{R}$ is continuous from the right, $i.e. \lim_{x\to a^{+}}f(x)=f(a)$ for all $a\in\mathbb{R}$. Show that $f$ is continous when viewed as a map from $\mathbb{R}_{\ell}$ to $\mathbb{R}$.
+>Suppose $f:\mathbb{R}\to\mathbb{R}$ is continuous from the right, $i.e. \lim_{x\to a^{+}}f(x)=f(a)$ for all $a\in\mathbb{R}$. Show that $f$ is continuous when viewed as a map from $\mathbb{R}_{\ell}$ to $\mathbb{R}$.
 
 **Proof**:
 To show $f$ is continuous, it's enough to show the preimage of any basis element $(c,d)$ in $\mathbb{R}$ is open in $\mathbb{R}_{\ell}$.

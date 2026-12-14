@@ -1,3 +1,8 @@
+---
+tags:
+  - analysis/measure-theory/integration
+---
+
 ___
 
 > [!problem] [SHE] 3A.15

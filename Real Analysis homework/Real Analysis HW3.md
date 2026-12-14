@@ -1,3 +1,8 @@
+---
+tags:
+  - analysis/measure-theory/measures
+---
+
 ___
 
 >[!problem] [SHE] 2C.4

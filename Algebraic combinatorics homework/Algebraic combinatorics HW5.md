@@ -1,3 +1,8 @@
+---
+tags:
+  - combinatorics/algebraic-combinatorics
+---
+
 ___
 
 > [!problem] 17.1

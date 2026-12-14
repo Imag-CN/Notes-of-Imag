@@ -1,3 +1,8 @@
+---
+tags:
+  - complex-analysis/holomorphic-functions
+---
+
 ___
 
 > [!problem] [GAM] III.5.5

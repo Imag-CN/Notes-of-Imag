@@ -1,3 +1,8 @@
+---
+tags:
+  - algebra/group-theory
+---
+
 ___
 
 > [!problem] Problem 1

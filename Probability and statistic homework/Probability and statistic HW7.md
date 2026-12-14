@@ -1,3 +1,8 @@
+---
+tags:
+  - statistics/estimation
+---
+
 ___
 
 >[!problem] Problem 1

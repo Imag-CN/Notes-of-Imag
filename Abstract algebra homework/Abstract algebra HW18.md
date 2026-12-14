@@ -1,3 +1,8 @@
+---
+tags:
+  - algebra/factorization
+---
+
 ___
 
 >[!problem] Problem 1
@@ -31,8 +36,7 @@ Indeed, $2 \mid 6 = (1+\sqrt{-5})(1-\sqrt{-5})$ but $2$ divides neither factor.
 ___
 
 >[!problem] Problem 3
->Let $D$ be an integer such that $D \equiv 1 \pmod{4}$ and $D 
-eq m^2$ for any $m \in \mathbb{Z}$.
+>Let $D$ be an integer such that $D \equiv 1 \pmod{4}$ and $D \neq m^2$ for any $m \in \mathbb{Z}$.
 >(i) Prove that $\mathbb{Z}[\sqrt{D}]$ is not a UFD.
 >(ii) Find all elements of $\mathbb{Z}\left[\frac{1+\sqrt{D}}{2}\right]$.
 >(iii) Prove that no prime number is a unit in $\mathbb{Z}\left[\frac{1+\sqrt{D}}{2}\right]$.
@@ -42,7 +46,7 @@ eq m^2$ for any $m \in \mathbb{Z}$.
 $$
 4(x^{2}-x-k)=(2x-1+\sqrt{ D })(2x-1-\sqrt{ D }),
 $$
-where LHS is not primitive but RHS is the product of two primitive polynomial. This contradicts to Gauss's Lemma.
+where LHS is not primitive but RHS is the product of two primitive polynomials. This contradicts Gauss's Lemma.
 **(ii)** All elements are of the form  
 $$
 a + b\cdot\frac{1+\sqrt{D}}{2}, \quad a,b\in\mathbb{Z}.

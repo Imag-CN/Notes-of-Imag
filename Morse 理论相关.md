@@ -1,3 +1,8 @@
+---
+tags:
+  - geometry/differential-geometry/morse-theory
+---
+
 ___
 
 >[!problem] 问题

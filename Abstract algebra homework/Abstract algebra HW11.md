@@ -1,3 +1,8 @@
+---
+tags:
+  - algebra/group-actions
+---
+
 ___
 
 >[!problem] Problem 1
@@ -80,7 +85,7 @@ $$
 ___
 
 >[!problem] Problem 4
->The counting formula expresses the relation between the group, the orbit and the stabilizer in terms of their cardinalities. For continuous groups with infinitely elements, try to find a similar formular involving dimensions instead of cardinalities. Check the formula using the above problem, in which the group $GL_n(\mathbb{C})$ acts on itself via conjugation, and you have already computed the dimension of the orbits.
+>The counting formula expresses the relation between the group, the orbit and the stabilizer in terms of their cardinalities. For continuous groups with infinitely many elements, try to find a similar formula involving dimensions instead of cardinalities. Check the formula using the above problem, in which the group $GL_n(\mathbb{C})$ acts on itself via conjugation, and you have already computed the dimension of the orbits.
 
 **Proof:**
 For a Lie group $G$ acting smoothly on a manifold $M$, the dimension version of the orbit-stabilizer theorem holds:

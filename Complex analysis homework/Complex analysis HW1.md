@@ -1,14 +1,19 @@
+---
+tags:
+  - complex-analysis/complex-numbers
+---
+
 ### [Gam01]I.1.1
 
 
 >[!problem]
-Identify and sketch the set of points satisfying:
-(a) $|z-1-i|=1$,
-(b) $1<|2z-6|<2$,
-(c) $|z-1|^{2}+|z+1|^{2}<8$,
-(d) $|z-1|+|z+1|\leq2$,
-(e) $|z-1|<|z|$,
-(i) $\operatorname{Re}(iz+2)>0$.
+>Identify and sketch the set of points satisfying:
+>(a) $|z-1-i|=1$,
+>(b) $1<|2z-6|<2$,
+>(c) $|z-1|^{2}+|z+1|^{2}<8$,
+>(d) $|z-1|+|z+1|\leq2$,
+>(e) $|z-1|<|z|$,
+>(i) $\operatorname{Re}(iz+2)>0$.
 
 <div style="page-break-after: always;"></div>
 #### (a)
@@ -44,7 +49,7 @@ $$\begin{align}
 Thus the equation is equivalent to $|z-a|=\rho$, which represents a circle centered at a with radius $\rho$.
 ### [Gam01]I.1.6
 >[!problem]
- For fixed $a\in \mathbb{C}$, show that $\frac{|z-a|}{|1-\bar{a}z|} = 1$ if $|z| = 1$ and $1-\bar{a}z \neq 0$.
+>For fixed $a\in \mathbb{C}$, show that $\frac{|z-a|}{|1-\bar{a}z|} = 1$ if $|z| = 1$ and $1-\bar{a}z \neq 0$.
 
 $$\begin{align}
 |z|=1 &\Rightarrow \bar{z}z = 1\\
@@ -56,14 +61,15 @@ $$\begin{align}
 \end{align}$$
 >[!tip]
 >The inverse doesn't hold, $\frac{|z-a|}{|1-\bar{a}z|} = 1$ only derives $|z| = 1$ or $|a| = 1$.
+
 ### [Gam01]I.2.1
 >[!problem] 
 >Express all values of the following expressions in both polar and cartesian coordinates, and plot them.
-(b) $\sqrt{i-1}$
-(c) $\sqrt[4]{-1}$
-(e) $(-8)^{1/3}$
-(f) $(3-4i)^{1/8}$
-(h) $\left(\frac{1+i}{\sqrt{2}}\right)^{25}$
+>(b) $\sqrt{i-1}$
+>(c) $\sqrt[4]{-1}$
+>(e) $(-8)^{1/3}$
+>(f) $(3-4i)^{1/8}$
+>(h) $\left(\frac{1+i}{\sqrt{2}}\right)^{25}$
 
 #### (b)
  $i = \sqrt{2}e^{i(3\pi/4+2k\pi)}\Rightarrow \sqrt{i-1} = \sqrt[4]{2}e^{i(3\pi/8 + k\pi)},k=0,1$.
@@ -87,7 +93,7 @@ $-8 = 8e^{i(\pi + 2k\pi)}\Rightarrow (-8)^{1/3} = 2e^{i(\pi/3 + 2k\pi/3)},k=0,1,
 $\left( \dfrac{1+i}{\sqrt{2}} \right)^{25}=\left(e^{i\pi/4}\right)^{25} = e^{i25\pi/4} = e^{i(6\pi + \pi/4)} = e^{i\pi/4} = \dfrac{1+i}{\sqrt{2}}$.![[Pasted image 20250921222052.png]]
 ### [Gam01]I.2.1
 >[!problem]
-For a fixed complex number $b$, sketch the curve $\left\{e^{i\theta}+be^{-i\theta}:0\le\theta\le 2\pi\right\}$. Differentiate between the cases $|b|<1$, $|b|=1$ and $|b|>1$.
+>For a fixed complex number $b$, sketch the curve $\left\{e^{i\theta}+be^{-i\theta}:0\le\theta\le 2\pi\right\}$. Differentiate between the cases $|b|<1$, $|b|=1$ and $|b|>1$.
 
 Let $z=e^{i\theta}+be^{-i\theta}, b=re^{i\rho},\theta ' = \theta -\rho / 2,z'=e^{i\theta'}+re^{-i\theta'}$.
 Then $z=e^{\frac{i\rho}{2}}(e^{i\theta'}+re^{-i\theta'})=e^{\frac{i\rho}{2}}z'$, which means $z$ is obtained by rotating $\frac{\rho}{2}$ about the origin to get $z'$.
@@ -100,9 +106,10 @@ Specifically, $|b|=0$ gives a circle. And in other cases we have
 ![[Pasted image 20250926114909.png]]
 ### [Gam01] I.2.5
  >[!problem]
- For $n\ge1$, show that
-(a) $1+z+z^{2}+\cdots+z^{n}=\left(1-z^{n+1}\right)/\left(1-z\right)$, $z\neq1$,
-(b) $1+\cos\theta+\cos 2\theta+\cdots+\cos n\theta=\frac{1}{2}+\frac{\sin\left(n+\frac{1}{2}\right)\theta}{2\sin\theta/2}$.
+>For $n\ge1$, show that
+>(a) $1+z+z^{2}+\cdots+z^{n}=\left(1-z^{n+1}\right)/\left(1-z\right)$, $z\neq1$,
+>(b) $1+\cos\theta+\cos 2\theta+\cdots+\cos n\theta=\frac{1}{2}+\frac{\sin\left(n+\frac{1}{2}\right)\theta}{2\sin\theta/2}$.
+
 #### (a)
 Let $S=1+z+z^{2}+\cdots+z^{n}$, then$$\begin{align}
 zS&=z+z^{2}+z^{3}+\cdots+z^{n+1}\\
@@ -122,10 +129,11 @@ $\dfrac{(1)+(2)}{2}$ yields $A=\frac{1}{2}+\frac{\sin\left(n+\frac{1}{2}\right)\
 ### [Gam01] I.2.6
 >[!problem] 
 >Fix $n\ge1$. Show that the $n$th roots of unity $\omega_{0},\ldots,\omega_{n-1}$ satisfy:
-(a) $(z-\omega_{0})(z-\omega_{1})\cdots(z-\omega_{n-1})=z^{n}-1$,
-(b) $\omega_{0}+\cdots+\omega_{n-1}=0$ if $n\ge2$,
-(c) $\omega_{0}\cdots\omega_{n-1}=(-1)^{n-1}$,
-(d) $\sum_{j=0}^{n-1}\omega_{j}^{k}=\begin{cases}0, & 1\le k\le n-1, \\ n, & k=n. \end{cases}$
+>(a) $(z-\omega_{0})(z-\omega_{1})\cdots(z-\omega_{n-1})=z^{n}-1$,
+>(b) $\omega_{0}+\cdots+\omega_{n-1}=0$ if $n\ge2$,
+>(c) $\omega_{0}\cdots\omega_{n-1}=(-1)^{n-1}$,
+>(d) $\sum_{j=0}^{n-1}\omega_{j}^{k}=\begin{cases}0, & 1\le k\le n-1, \\ n, & k=n. \end{cases}$
+
 #### (a)
 $\omega_j（1\leq j\leq n-1$） is a root of $z^n-1$，thus $z-\omega_j\mid z^n-1$.
 $\omega_j\ne\omega_l,j\ne l$, thus $(z-\omega_{0})(z-\omega_{1})\cdots(z-\omega_{n-1})\mid z^{n}-1$,
@@ -146,11 +154,11 @@ If $1\leq k \leq n$, we have $e^{\frac{2k\pi i}{n}}\ne1$,and $$
 So in this case,  $\sum_{j=0}^{n-1}\omega_{j}^{k}=0$.
 ### [SL98] 1.1.7
 >[!problem] 习题
-设 $z_{1},\cdots,z_{n},w_{1},\cdots,w_{n}$ 是任意 $2n$ 个复数, 证明复数形式的 Lagrange 等式:
-$$ \left|\sum_{j=1}^{n}z_{j}w_{j}\right|^{2}=\left(\sum_{j=1}^{n}|z_{j}|^{2}\right)\left(\sum_{j=1}^{n}|w_{j}|^{2}\right)-\sum_{1\leq j<k\leq n}|z_{j}\overline{w}_{k}-z_{k}\overline{w}_{j}|^{2}, $$
-并由此推出 Cauchy 不等式:
-$$ \left|\sum_{j=1}^{n}z_{j}w_{j}\right|^{2}\leq\left(\sum_{j=1}^{n}|z_{j}|^{2}\right)\left(\sum_{j=1}^{n}|w_{j}|^{2}\right). $$
-不等式中等号成立的条件是什么?
+>设 $z_{1},\cdots,z_{n},w_{1},\cdots,w_{n}$ 是任意 $2n$ 个复数, 证明复数形式的 Lagrange 等式:
+>$$ \left|\sum_{j=1}^{n}z_{j}w_{j}\right|^{2}=\left(\sum_{j=1}^{n}|z_{j}|^{2}\right)\left(\sum_{j=1}^{n}|w_{j}|^{2}\right)-\sum_{1\leq j<k\leq n}|z_{j}\overline{w}_{k}-z_{k}\overline{w}_{j}|^{2}, $$
+>并由此推出 Cauchy 不等式:
+>$$ \left|\sum_{j=1}^{n}z_{j}w_{j}\right|^{2}\leq\left(\sum_{j=1}^{n}|z_{j}|^{2}\right)\left(\sum_{j=1}^{n}|w_{j}|^{2}\right). $$
+>不等式中等号成立的条件是什么?
 
 #### Lagrange 等式
 将等式改写为
@@ -174,29 +182,32 @@ $$\begin{align}
 当且仅当$\sum_{1\leq j<k\leq n}|z_{j}\overline{w}_{k}-z_{k}\overline{w}_{j}|^{2}= 0$, 即 $z_{j}\overline{w}_{k}=z_{k}\overline{w}_{j}, 1\leq j<k\leq n$ 时取等.
 ### [SL98] 1.1.8
 >[!problem] 习题
-设 $z_{1},\cdots,z_{n}$ 是任意 $n$ 个复数, 证明必有 $\{1,2,\cdots,n\}$ 的子集 $E$, 使得
-$$ \left|\sum_{j\in E}z_{j}\right|\geq \frac{1}{6}\sum_{j=1}^{n}|z_{j}|. $$
+>设 $z_{1},\cdots,z_{n}$ 是任意 $n$ 个复数, 证明必有 $\{1,2,\cdots,n\}$ 的子集 $E$, 使得
+>$$ \left|\sum_{j\in E}z_{j}\right|\geq \frac{1}{6}\sum_{j=1}^{n}|z_{j}|. $$
 
-记 $Z_k=\{z \in \mathbb{C}:\dfrac{k\pi}{4}<z\text{ 的某个辐角} \leq \dfrac{(k+2)\pi}{4} \}$ , 则 $\mathbb{C}\textbackslash\{0\}$是 $Z_1,\cdots,Z_4$ 的无交并.
-不失一般性地, 设 $\sum_{j=1}^{n}|z_{j}|=1$, 且不妨假设 $z_{1},\cdots,z_{n}$ 都不为0.
-我们可以得到 $1=\sum_{j=1}^{n}|z_{j}|=\sum_{k=1,2,3,4}\sum_{z_j\in Z_k}|z_{j}|$.
-根据抽屉原理, 存在一个 $k\in\{1,2,3,4\}$ , 使得$\sum_{z_j\in Z_k}|z_{j}|\geq \frac{1}{4}$, 不妨设这个 $k$ 为 $1$.
-$z\in Z_1 \Rightarrow \operatorname{Im}z >0,\operatorname{Im}z\geq \operatorname{Re}z  \Rightarrow \operatorname{Im}z>\dfrac{|z|}{\sqrt{2}}$ .
-$\left|\sum_{j\in Z_1}z_{j}\right|\geq \sum_{j\in Z_1}\operatorname{Im}z_{j}>\sum_{j\in Z_1}\dfrac{|z|}{\sqrt{2}}\geq\dfrac{1}{4\sqrt{2}}>\dfrac{1}{6}$.
-因此$\left|\sum_{j\in Z_1}z_{j}\right|\geq \dfrac{1}{6}\sum_{j=1}^{n}|z_{j}|$.
+记 $Z_k=\{re^{i\theta}:r>0,(2k-1)\pi/4<\theta\leq(2k+1)\pi/4\}$, 则 $\mathbb C\setminus\{0\}$ 是 $Z_1,\dots,Z_4$ 的无交并.
+
+由抽屉原理, 至少有一个扇形内的模长之和不小于总和的 $1/4$. 旋转后不妨设它是 $Z_1$. 取 $E=\{j:z_j\in Z_1\}$, 则
+$$
+\left|\sum_{j\in E}z_j\right|\geq\sum_{j\in E}\operatorname{Im}z_j
+\geq\frac1{\sqrt 2}\sum_{j\in E}|z_j|
+\geq\frac1{4\sqrt 2}\sum_{j=1}^n|z_j|.
+$$
+
 >[!tip] 加强与推广
 >1. $v_{1},\cdots,v_{n} \in \mathbb{R}^2$ 且满足$\sum_{j=1}^{n}|v_{j}|=1$, 证明必有 $\{1,2,\cdots,n\}$ 的子集 $E$, 
-$$ \left|\sum_{j\in E}v_{j}\right|> \frac{1}{\pi}.$$且$\dfrac{1}{\pi}$是最佳系数.
+>$$ \left|\sum_{j\in E}v_{j}\right|> \frac{1}{\pi}.$$且$\dfrac{1}{\pi}$是最佳系数.
 >2.  $v_{1},\cdots,v_{n} \in \mathbb{R}^d$ 且满足$\sum_{j=1}^{n}|v_{j}|=1$, 证明必有 $\{1,2,\cdots,n\}$ 的子集 $E$, 使得
-$$ \left|\sum_{j\in E}v_{j}\right| > \frac{\Gamma \left( \frac{d}{2}\right) }{2\sqrt{\pi}\Gamma \left( \frac{d+1}{2} \right)}.$$且$\frac{\Gamma \left( \frac{d}{2}\right) }{2\sqrt{\pi}\Gamma \left( \frac{d+1}{2} \right)}$是最佳系数.
+>$$ \left|\sum_{j\in E}v_{j}\right| > \frac{\Gamma \left( \frac{d}{2}\right) }{2\sqrt{\pi}\Gamma \left( \frac{d+1}{2} \right)}.$$且$\frac{\Gamma \left( \frac{d}{2}\right) }{2\sqrt{\pi}\Gamma \left( \frac{d+1}{2} \right)}$是最佳系数.
+
 #### 1. 命题的加强
 ##### 方法1 周长与直径
 令 $v_{n+1}=-(v_1+\cdots+v_n)$.
 将 $v_1,\cdots,v_{n+1}$ 中的非零向量按辐角主值升序排列, 首尾相接, 得到一个周长大于等于 $1$ 的凸多边形.
 我们根据以下两个事实:
 (1) 任何凸集被包含在一个与它直径相同等宽曲线中 (可以直接构造); 
-(2) 如果一个凸集包含另一个凸集, 则它的半径不会更小 (根据弧长积分推导);
-得到: 平面凸集的周长与直径最小比值为 $\pi$ (当且仅当该凸集为等宽曲线时取等) 
+(2) 如果一个凸集包含另一个凸集, 则它的周长不会更小 (根据弧长积分推导);
+得到: 平面凸集的周长与直径的最大比值为 $\pi$ (当且仅当该凸集为等宽曲线时取等) 
 而凸多边形的直径总是两个顶点的距离,所以 $v_1,\cdots,v_{n+1}$ 中一定存在一些向量的加和的模长大于$\dfrac{1}{\pi}$.
 如果这些向量中包含 $v_{n+1}$, 则取剩下的向量, 它们的和具有相同的模长.
 ##### 方法2 积分与期望

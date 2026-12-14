@@ -1,3 +1,8 @@
+---
+tags:
+  - topology/algebraic-topology/homology
+---
+
 ___
 
 > [!problem] [HAT] 2.2.36

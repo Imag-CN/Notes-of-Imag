@@ -1,3 +1,8 @@
+---
+tags:
+  - algebra/group-actions
+---
+
 ___
 
 >[!problem] Problem 1
@@ -21,8 +26,7 @@ ___
 >[!problem] Problem 3
 >Let $\mathbb{P}^1(\mathbb{C})$ be the 1-dimensional projective space
 >$$
->\{[x : y] \mid x, y \in \mathbb{C},\, (x, y) 
-eq (0, 0)\}/\sim
+>\{[x : y] \mid x, y \in \mathbb{C},\, (x, y) \neq (0, 0)\}/\sim
 >$$
 >where the equivalence relation is given by
 >$$

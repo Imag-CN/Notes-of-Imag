@@ -1,3 +1,8 @@
+---
+tags:
+  - topology/algebraic-topology/homology
+---
+
 ___
 
 > [!problem] [HAT] 2.1.30
@@ -7,20 +12,20 @@ ___
 >\usepackage{tikz-cd}
 >
 >\begin{document}
-\begin{tikzcd}
-A \arrow[r] \arrow[d] & B \\
-C \arrow[ur] 
-\end{tikzcd}
-\qquad
-\begin{tikzcd}
-A \arrow[r] \arrow[d] & B \arrow[d] \\
-C \arrow[r] & D
-\end{tikzcd}
-\qquad
-\begin{tikzcd}
-A \arrow[r] \arrow[d] & B \\
-C \arrow[r] & D \arrow[u]
-\end{tikzcd}
+>\begin{tikzcd}
+>A \arrow[r] \arrow[d] & B \\
+>C \arrow[ur] 
+>\end{tikzcd}
+>\qquad
+>\begin{tikzcd}
+>A \arrow[r] \arrow[d] & B \arrow[d] \\
+>C \arrow[r] & D
+>\end{tikzcd}
+>\qquad
+>\begin{tikzcd}
+>A \arrow[r] \arrow[d] & B \\
+>C \arrow[r] & D \arrow[u]
+>\end{tikzcd}
 >\end{document}
 >```
 

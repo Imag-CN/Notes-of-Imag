@@ -1,3 +1,8 @@
+---
+tags:
+  - algebraic-geometry/sheaves
+---
+
 ___
 
 > [!problem] [HAR] II.1.18

@@ -1,3 +1,8 @@
+---
+tags:
+  - complex-analysis/holomorphic-functions
+---
+
 ### [GAM01] II.1.11
 >[!problem]
 >At what points does the function $\operatorname{Arg} z$ have a limit? Where is $\operatorname{Arg} z$ continuous? Justify your answer.
@@ -101,7 +106,7 @@ Therefore, $f$ is constant.
 ___
 ### [GAM01] II.3.4
 >[!problem]
-Show that if $f$ is analytic on a domain $D$, and if $|f|$ is constant, then $f$ is constant.  
+>Show that if $f$ is analytic on a domain $D$, and if $|f|$ is constant, then $f$ is constant.  
 
 Let $|f| = c$ constant on $D$.  
 If $c = 0$: $f \equiv 0$ constant.  
@@ -166,7 +171,7 @@ ___
 
 For any $z_1\in D$, let $B(z_1,r)\supseteq D$ be a neighborhood of $z_1$ in $D$.
 For any $z_2\in B(z_1,r)$, the segment connecting $z_1$ and $z_2$ is contained in $B(z_1,r)$, thus in $D$.
-Therefore, $z_1$ can be joined to $z_{0}$ by broken lines in $D$ if and if only $z_1$ can be joined to $z_{0}$ by broken lines in $D$.
+Therefore, $z_1$ can be joined to $z_{0}$ by broken lines in $D$ if and only if $z_1$ can be joined to $z_{0}$ by broken lines in $D$.
 This is to say, $z_1\in S\iff z_2\in S, i.e.$ for any $z_1\in S \text{ (or }D\setminus S$), there exists a neighborhood of $z_1$ contained in $S \text{ (or }D\setminus S$).
 Hence, both $S$ and $D\setminus S$ are open in $\mathbb{C}$.
 ___
@@ -174,6 +179,7 @@ ___
 >Let $D\subset \mathbb{C}$ be a nonempty open subset. Let $\gamma:[a,b]\to D$ be a continuous path.
 >(a) Show that there exist a partition $$a=a_{0}<a_{1}<\cdots<a_{n}=b$$ and a number $r>0$ such that the open disk $B(\gamma(a_{i}),r)\subset D$ ($0\leq i\leq n$) and $$\gamma([a_{j},a_{j+1}])\subset B(\gamma(a_{j}),r)\cap B(\gamma(a_{j+1}),r)$$ for $0\leq j<n$.
 >(b) Use (a) to prove the following claim: suppose two points $z_{0},z_{1}\in D$ can be joined by a continuous curve $\gamma:[0,1]\to D$ then they can also be joined by broken lines in D.
+
 #### (a)
 $\gamma$ and $\partial D$ are compact, so $\gamma\times\partial D$ is compact.
 Let $$d(x,y)=|x-y|,x\in\gamma,y\in\partial D.$$

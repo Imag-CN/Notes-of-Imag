@@ -1,3 +1,8 @@
+---
+tags:
+  - algebra/galois-theory
+---
+
 ___
 
 >[!theorem] Theorem 0

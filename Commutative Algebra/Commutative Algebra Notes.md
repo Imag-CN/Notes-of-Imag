@@ -1,3 +1,8 @@
+---
+tags:
+  - algebra/commutative-algebra/rings
+---
+
 **Proposition 1.10.** i) If $\alpha_i, \alpha_j$ are coprime whenever $i \neq j$, then $\prod \alpha_i = \bigcap \alpha_i$. ii) $\phi$ is surjective $\Leftrightarrow \alpha_i, \alpha_j$ are coprime whenever $i \neq j$. iii) $\phi$ is injective $\Leftrightarrow \bigcap \alpha_i = (0)$.
 **Proposition 1.11.** i) Let $\mathfrak{p}_1, \ldots, \mathfrak{p}_n$ be prime ideals and $\mathfrak{a}$ be an ideal contained in $\bigcup_{i=1}^n \mathfrak{p}_i$. Then $\mathfrak{a} \subseteq \mathfrak{p}_i$ for some $i$. ii) Let $\mathfrak{a}_1, \ldots, \mathfrak{a}_n$ be ideals and $\mathfrak{p}$ be a prime ideal containing $\bigcap_{i=1}^n \mathfrak{a}_i$. Then $\mathfrak{p} \supseteq \mathfrak{a}_i$ for some $i$. If $\mathfrak{p} = \bigcap \mathfrak{a}_i$, then $\mathfrak{p} = \mathfrak{a}_i$ for some $i$.
 **Exercise 1.12.** i) $\mathfrak{a} \subseteq (\mathfrak{a}:\mathfrak{b})$ ii) $(\mathfrak{a}:\mathfrak{b})\mathfrak{b} \subseteq \mathfrak{a}$ iii) $((\mathfrak{a}:\mathfrak{b}):\mathfrak{c}) = (\mathfrak{a}:\mathfrak{b}\mathfrak{c}) = ((\mathfrak{a}:\mathfrak{c}):\mathfrak{b})$ iv) $(\bigcap_i \mathfrak{a}_i : \mathfrak{b}) = \bigcap_i (\mathfrak{a}_i : \mathfrak{b})$ v) $(\mathfrak{a} : \sum_i \mathfrak{b}_i) = \bigcap_i (\mathfrak{a} : \mathfrak{b}_i)$

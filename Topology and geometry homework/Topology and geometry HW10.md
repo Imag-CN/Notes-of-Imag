@@ -1,3 +1,8 @@
+---
+tags:
+  - geometry/differential-geometry/surfaces
+---
+
 ___
 
 >[!problem] Problem 1
@@ -230,14 +235,14 @@ ___
 >[!problem] Problem 10
 >Let $\mathbb{R}^{2}=\{(x, y, z)\in \mathbb{R}^{3};z=-1\}$ be identified with the complex plane $\mathbb{C}$ by setting $(x,y,-1)=x+iy=\zeta\in\mathbb{C}$. Let $P:\mathbb{C}\to\mathbb{C}$ be the complex polynomial
 >
->$$ P(\zeta)=a_{0}\zeta^{n}+a_{1}\zeta^{n-1}+\cdots+a_{n},\quad a_{0}\neq 0,a_{i}\in\mathbb{C}, i=1,\ldots, n. $$
+>$$ P(\zeta)=a_{0}\zeta^{n}+a_{1}\zeta^{n-1}+\cdots+a_{n},\quad n\ge1,\ a_{0}\neq 0,a_{i}\in\mathbb{C}, i=1,\ldots, n. $$
 >
 >Denote by $\pi_{N}$ the stereographic projection of $S^{2}=\{(x, y,z)\in \mathbb{R}^{3};x^{2}+y^{2}+z^{2}=1\}$ from the north pole $N=(0,0,1)$ onto $\mathbb{R}^{2}$. Prove that the map $F\colon S^{2}\to S^{2}$ given by
 >
 >$$ \begin{align*}
-F(p)&=\pi_{N}^{-1}\circ P\circ\pi_{N}(p),\quad\text{if }p\in S^{2}-\{N\},\\
-F(N)&=N
-\end{align*} $$
+>F(p)&=\pi_{N}^{-1}\circ P\circ\pi_{N}(p),\quad\text{if }p\in S^{2}-\{N\},\\
+>F(N)&=N
+>\end{align*} $$
 >
 >is differentiable.
 
@@ -254,11 +259,10 @@ For $p \neq N$:
 - $\pi_N^{-1}$ differentiable
 Composition: $F = \pi_N^{-1} \circ P \circ \pi_N$ is differentiable on $S^2\setminus\{N\}$
 
-For $p = N$:
-Use south pole stereographic projection $\pi_S$ as alternative chart:
-$$F = \pi_S^{-1} \circ (\pi_S \circ \pi_N^{-1}) \circ P \circ (\pi_N \circ \pi_S^{-1}) \circ \pi_S$$
-$\pi_S \circ \pi_N^{-1}$ is Möbius transformation $\zeta \mapsto 1/\zeta$.
-Rational function $\circ$ Polynomial $\circ$ Rational function = Rational function $\Rightarrow$ $F$ differentiable at $N$.
+At $N$ use the coordinate $w=1/\zeta$, extended by $w(N)=0$. Indeed, for $\zeta=2(x+iy)/(1-z)$ we have $w=(x-iy)/(2(1+z))$, a smooth coordinate near $N$.
+In this chart the map is
+$$w\longmapsto\frac{1}{P(1/w)}=\frac{w^n}{a_0+a_1w+\cdots+a_nw^n}.$$
+Since $a_0\ne0$ and $n\ge1$, it extends smoothly with value $0$.
 
 In conclusion, $F$ is differentiable on entire $S^2$
 ___

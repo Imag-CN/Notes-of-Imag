@@ -1,3 +1,8 @@
+---
+tags:
+  - algebra/commutative-algebra/ideals
+---
+
 ___
 
 > [!problem] [ATI] 1.21

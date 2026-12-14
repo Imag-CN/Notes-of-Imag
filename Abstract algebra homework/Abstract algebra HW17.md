@@ -1,3 +1,8 @@
+---
+tags:
+  - algebra/ideals
+---
+
 ___
 
 >[!problem] Problem 1

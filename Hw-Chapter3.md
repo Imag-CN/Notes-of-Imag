@@ -1,3 +1,8 @@
+---
+tags:
+  - algebra/commutative-algebra/localization
+---
+
 Ex-3-3,4,5,9,10,12,13,14,15,19,20.
 
 **Ex 3.3:** Suppose $S,T$ are multiplicatively closed, then so do $ST$, and suppose $\varphi: A \to S^{-1}A$. Define the morphism $\phi :  (ST)^{-1}A \to U^{-1}(S^{-1}A)$ as $\phi\left( \frac{a}{st} \right) = \frac{a / s}{\varphi(t)}$. Let $\frac{a_{1}}{s_{1}t_{1}} = \frac{a_{2}}{s_{2}t_{2}}$, then $(a_{1}s_{2}t_{2}-a_{2}s_{1}t_{1})u = 0$ for some $u \in ST$. Meanwhile: $$\phi\left(  \frac{a_{1}}{s_{1}t_{1}} \right) - \phi \left( \frac{a_{2}}{s_{2}t_{2}} \right) = \frac{a_{1} / s_{1}}{\varphi(t_{1})} - \frac{a_{2} / s_{2}}{\varphi (t_{2})} = \frac{a_{1} / s_{1}}{t_{1} / 1} - \frac{a_{2} / s_{2}}{t_{2} / 1}.$$This equals $0$ if and only if $$\left( \frac{a_{1}t_{2}}{s_{1}} - \frac{a_{2}t_{1}}{s_{2}} \right)v = 0 \quad (\exists v \in U),$$equivalently: $$(a_{1}s_{2}t_{2}-a_{2}s_{1}t_{1})tw = 0 \quad (\exists t \in T, w \in S).$$Hence $\phi(x_{1})-\phi(x_{2}) = 0$ if and only if $x_{1} = x_{2}$. "If" part verifies the well-definess, and the "only if" part shows that $\phi$ is injective. For any $\frac{a / s}{u}$, there is some $t \in T$ such that $\varphi(t) = u$, then $\phi\left( \frac{a}{st} \right) = \frac{a / s}{u}$, showing that $\phi$ is surjective.

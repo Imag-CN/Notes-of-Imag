@@ -1,3 +1,8 @@
+---
+tags:
+  - complex-analysis/series
+---
+
 ___
 
 >[!problem] Problem 1

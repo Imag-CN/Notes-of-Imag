@@ -1,3 +1,8 @@
+---
+tags:
+  - analysis/functional-analysis/lp-spaces
+---
+
 ___
 
 >[!problem] [SHE] 7A.13
@@ -222,3 +227,6 @@ Let $U, W$ be subspaces of a Hilbert space $V$.
 $(\Rightarrow)$ Assume $\overline{U} = \overline{W}$. Since $U^\perp = (\overline{U})^\perp$ and $W^\perp = (\overline{W})^\perp$, we have $U^\perp = (\overline{U})^\perp = (\overline{W})^\perp = W^\perp$.
 
 $(\Leftarrow)$ Assume $U^\perp = W^\perp$. Taking orthogonal complements, we obtain $(U^\perp)^\perp = (W^\perp)^\perp$. For any subspace $S$ of a Hilbert space, $(S^\perp)^\perp = \overline{S}$. Hence $\overline{U} = (U^\perp)^\perp = (W^\perp)^\perp = \overline{W}$.
+
+> [!note] Remark
+>Compare [[The property of lp space as a subspace of lq space|sequence spaces]]. On $[0,1]$ the inclusion for $p<q$ goes in the opposite direction by Hölder’s inequality.

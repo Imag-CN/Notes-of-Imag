@@ -1,3 +1,8 @@
+---
+tags:
+  - complex-analysis/power-series
+---
+
 ___
 
 >[!problem] [GAM] V.3.2
@@ -370,7 +375,7 @@ $$\text{Area}(G) = \pi \sum_{n=1}^{\infty} n |a_n|^2 R^{2n}$$
 ___
 
 >[!problem]
-Let $f : D \to \mathbb{C}$ be an analytic function defined on a domain $D \subset \mathbb{C}$. Let $a \in D$ and suppose $B(a,R)$ is the largest open disk inside $D$. Prove that if $f$ is not bounded in $B(a,R)$, then $R$ is the radius of convergence of the Taylor series of $f$ at $a$.
+>Let $f : D \to \mathbb{C}$ be an analytic function defined on a domain $D \subset \mathbb{C}$. Let $a \in D$ and suppose $B(a,R)$ is the largest open disk inside $D$. Prove that if $f$ is not bounded in $B(a,R)$, then $R$ is the radius of convergence of the Taylor series of $f$ at $a$.
 
 **Proof:**
 Let $R_T$ be the radius of convergence of the Taylor series of $f$ at $a$.

@@ -1,3 +1,8 @@
+---
+tags:
+  - algebra/quadratic-fields
+---
+
 ___
 
 >[!problem] Problem 1

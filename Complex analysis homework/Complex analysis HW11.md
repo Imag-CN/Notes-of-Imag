@@ -1,3 +1,8 @@
+---
+tags:
+  - complex-analysis/laurent-series
+---
+
 ___
 
 >[!problem] [GAM] V.5.1

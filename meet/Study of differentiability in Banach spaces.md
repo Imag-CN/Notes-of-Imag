@@ -1,10 +1,15 @@
+---
+tags:
+  - analysis/functional-analysis/differentiability
+---
+
 ___
 
 >[!definition]
->Let $X$ and $Y$ be Banach spaces, and let $U$ be an open subset of $X$.
+>Let $X$ and $Y$ be real Banach spaces, and let $U$ be an open subset of $X$.
 >
 >**Gâteaux Differentiability**
->A function $f: U \to Y$ is said to be Gâteaux differentiable at a point $x \in U$ if for every $h \in X$, there exists a linear operator $A: X \to Y$ (not necessarily bounded) and a remainder $r(t; h)$ such that
+>A function $f: U \to Y$ is said to be Gâteaux differentiable at a point $x \in U$ if there exists a linear operator $A:X\to Y$ (not necessarily bounded here) such that for every $h\in X$ we have
 >$$
 >f(x + th) = f(x) + tA(h) + r(t; h), \quad \text{where} \quad \lim_{t \to 0} \frac{r(t; h)}{t} = 0.
 >$$
@@ -18,13 +23,13 @@ ___
 >
 >The operator $A$ is uniquely determined and is called the Fréchet derivative of $f$ at $x$, denoted $D_F f(x)$ or simply $f'(x)$.
 
-If $f$ is Fréchet differentiable at $x$, then it is Gâteaux differentiable with the same derivative. The converse is false in general, as shown by following example.
+If $f$ is Fréchet differentiable at $x$, then it is Gâteaux differentiable with the same derivative. The converse is false in general, as shown by the following example.
 
 >[!problem]
->We note that for a Banach space $l$, the norm $\|\cdot\|$ is Gâteaux differentiable at $x_0$ if and only if all coordinates of $x_0$ are nonzero; moreover, the norm $\|\cdot\|$ is not Fréchet differentiable at any point $x_0\in l$.
+>We note that for the real Banach space $l=l^1(\mathbb N)$, the norm $\|\cdot\|$ is Gâteaux differentiable at $x_0$ if and only if all coordinates of $x_0$ are nonzero; moreover, the norm $\|\cdot\|$ is not Fréchet differentiable at any point $x_0\in l$.
 
 **Proof:**
-**(i)** If for some $\xi_n=0$, where $x=\{\xi_n\}$, then
+**(i)** If $\xi_n=0$ for some $n$, where $x=\{\xi_n\}$, then
 $$
 \frac{\|x+te_n\|-\|x\|}{t}=\frac{|t|}{t},
 $$
@@ -35,12 +40,12 @@ $$
 \sum_{n\geq n_0}|\eta_n|<\frac{\varepsilon}{2}.
 $$
 Then choose $\delta>0$ such that for $1\leq n\leq n_0$ and $|t|<\delta$, we have $\operatorname{sgn}(\xi_n+t\eta_n)=\operatorname{sgn}\xi_n$.
-Let $x^*=\{\operatorname{sgn}\xi_n\}$. Then for $|t|<\delta$, we have
+Let $x^*=\{\operatorname{sgn}\xi_n\}$. Then for $0<|t|<\delta$, we have
 $$
 \left|\frac{\|x+ty\|-\|x\|}{t}-x^*(y)\right|=\left|\frac{\|x+ty\|-\|x\|}{t}-\sum_{n=1}^{\infty}\operatorname{sgn}\xi_n\cdot\eta_n\right|
 $$
 $$
-\leq\left|\sum_{n=1}^{n_0}\frac{|\xi_n+t\eta_n|-|\xi_n|-t\eta_n\operatorname{sgn}\xi_n}{t}\right|+2\sum_{n=1}^{\infty}|\eta_n|
+\leq\left|\sum_{n=1}^{n_0}\frac{|\xi_n+t\eta_n|-|\xi_n|-t\eta_n\operatorname{sgn}\xi_n}{t}\right|+2\sum_{n>n_0}|\eta_n|
 $$
 $$
 =2\sum_{n>n_0}|\eta_n|<\varepsilon.
@@ -58,5 +63,9 @@ $$
 so the norm $\|\cdot\|$ is not Fréchet differentiable at $x=\{\xi_n\}$.
 ___
 
->[!remark]
->That $f:X \to Y$ is Gâteaux differentiable at $x$ is equivalent to that $f \mid_{x+F}$ is Fréchet differentiable at $x$ for any finite-dimensional subspace $F$ of $X$. One direction is obvious since line is one-dimensional; the other direction can be shown by taking a basis of $F$.
+> [!note] Remark
+>Gâteaux differentiability only controls each fixed direction. Even in $\mathbb R^2$, take
+>$$f(x,y)=\frac{x^3y}{x^4+y^2},\qquad f(0,0)=0$$
+>with the fraction used off the origin. Since $|f(x,y)|\leq |x|/2$, $f$ is continuous at $0$. For each fixed $h$, $f(th)/t\to0$, yet $f(x,x^2)=x/2$. Thus $D_G f(0)=0$ but $D_F f(0)$ does not exist.
+>
+>In [[满足柯西-黎曼方程但不复可微的例子|the Cauchy–Riemann example]], even linearity in the direction fails.

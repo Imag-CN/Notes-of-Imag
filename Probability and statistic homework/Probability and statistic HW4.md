@@ -1,3 +1,8 @@
+---
+tags:
+  - probability/distributions
+---
+
 >[!problem] Problem 1
 >Let random variable $X$ follow the Cauchy distribution with probability density function $f(x)=\frac{1}{\pi}\frac{1}{1 + x^{2}},x\in(-\infty,\infty)$.
 >

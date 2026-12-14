@@ -1,3 +1,8 @@
+---
+tags:
+  - algebra/commutative-algebra/integral-extensions
+---
+
 Exercise 5.11
 Let $f: A \to B$ be a flat homomorphism of rings. Then $f$ has the going-down property. 
 

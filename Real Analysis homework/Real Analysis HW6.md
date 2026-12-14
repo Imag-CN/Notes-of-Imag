@@ -1,3 +1,8 @@
+---
+tags:
+  - analysis/measure-theory/measurable-functions
+---
+
 ___
 
 >[!problem] [SHE] 2E.10

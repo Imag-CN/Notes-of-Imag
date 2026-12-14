@@ -1,60 +1,36 @@
+---
+tags:
+  - probability/random-walks
+---
+
 >[!problem] Gambler's ruin problem
->Consider the following game: You begin with $n$ coins. In each round of the game, you win a coin have with probability $p$ and lose a coin with $1-p$. The game continues infinitely until you lose all the coins. What' s the probability $p_n$ that the game ends?
+>Consider the following game: You begin with $n$ coins. In each round of the game, you win a coin with probability $p$ and lose a coin with probability $1-p$, independently of the other rounds. The game continues infinitely until you lose all the coins. What's the probability $p_n$ that the game ends?
 
 We have recursive relation and boundary condition:
 $$p_n=p\cdot p_{n+1}+(1-p)\cdot p_{n-1},p_0=1.$$
-Solve the characteristic equation:
-$$
-x=px^2+1-p\Rightarrow x_1=1,x_2=\frac{1-p}{p}.
-$$
-Thus
-$$
-p_n=c_1+c_2\left(\frac{1-p}{p}\right)^n,p_0=c_1+c_2=1.
-$$
-When $p=1/2$, $p_n=c_1+c_2=1$.
+First stop at $0$ or $N$, where $0<n<N$. Write $u_n$ for the probability of hitting $0$ first. We have the same recurrence with $u_0=1,u_N=0$.
 
-When $p<1/2$, then $\left(\dfrac{1-p}{p}\right)^n$ is boundless, but $p_n$ is bounded, so $c_2=0$.Thus $p_n=p_0=1$.
-
-When $p>1/2$, then the expectation of the coins you gain in each round is $p-1/2>0$, so for $n$ sufficiently large, you tend to always win coins in the long run. This is to say $\lim_{n\rightarrow\infty}p_n=0$, so $c_1=0,c_2=1,p_n=\left(\dfrac{1-p}{p}\right)^n$.
-
-In conclusion,
-$$
-p_n=\begin{cases}
-1&,p\leq1/2,\\
-\left(\dfrac{1-p}{p}\right)^n&,p>1/2.\\
-\end{cases}
-$$
+For $0<p<1$, put $r=(1-p)/p$. Then $u_{n+1}-u_n=r(u_n-u_{n-1})$. Summing gives
+$$u_n=\begin{cases}
+( r^n-r^N)/(1-r^N),&p\ne 1/2,\\
+1-n/N,&p=1/2.
+\end{cases}$$
+Any path that reaches $0$ does so in finitely many steps, hence has a finite maximum before ruin. Thus these events increase to eventual ruin as $N\to\infty$, and
+$$p_n=\begin{cases}
+1,&p\leq 1/2,\\
+((1-p)/p)^n,&p>1/2.
+\end{cases}$$
+The cases $p=0,1$ are immediate for $n>0$.
 ___
-We need a more solid prove to illustrate that when $p>1/2$, $\lim_{n\rightarrow\infty}p_n=0$.
+**Generating function**
 
-To simplify, let $n$ be even (if not, start at the second round), and substitute $n$ with $2n$.
+Let $T$ be the first hitting time of $0$ starting at $1$, and $F(s)=\sum_{k\ge1}P(T=k)s^k$. Starting at $n$, the generating function is $F(s)^n$ since we must first go from $n$ to $n-1$, then to $n-2$, etc., with independent increments after each hitting time.
 
-Let $Q_{k}$ be the probability that you lose at exactly the $k$th round, then we have:
-$$
-Q_{k}=
-\begin{cases}
-0&,\text{ if }k<2n\text{ or }k\text{ is odd}, \\
-\binom{2n+2m}{m} \dfrac{2n+1}{2n+m+1} p^m (1-p)^{2n+m}=0 &,\text{ where }m=1,2,\dots
-\end{cases}
-$$
-The probability that the game ends is $\sum_{k\geq 1}Q_{k}$.
-Thus we only have to show that 
-$$
-\lim_{ n \to \infty } \sum_{m\geq 0} \binom{2n+2m}{m} \dfrac{2n+1}{2n+m+1} p^m (1-p)^{2n+m}=0.
-$$
-Consider generate function. Let
-$$
-f(x)=\sum_{m\geq 0} \binom{2n+2m}{m} \dfrac{2n+1}{2n+m+1} x^m
-$$
-By taking the limit of the ratio of consecutive terms, we can determine that $R=\dfrac{1}{4}$ is the radius of convergence.​
+Conditioning on the first step gives $F=s(1-p+pF^2)$. Since $F(0)=0$, for $0<p<1$ and $0<s<1$ we have
+$$F(s)=\frac{1-\sqrt{1-4p(1-p)s^2}}{2ps}.$$
+Letting $s\uparrow1$ gives $p_n=F(1)^n$ as above.
 
-By generalized binomial theorem, we have
-$$
-f(x)=\dfrac{1}{\sqrt{ 1-4x }}\left( \dfrac{1+\sqrt{ 1-4x }}{2x} \right)^{2n+1}.
-$$
-Thus
-$$
-\sum_{m\geq 0} \binom{2n+2m}{m} \dfrac{2n+1}{2n+m+1} p^m (1-p)^{2n+m}=f(p(1-p))(1-p)^{2n}=\left( \dfrac{1+|2p-1|}{2p} \right)^{2n} .
-$$
-We acually directly derive the answer, no need to illustrate that when $p>1/2$, $\lim_{n\rightarrow\infty}p_n=0$.
-
+> [!note] Remark
+>For $2n$ initial coins, the probability of first hitting $0$ at step $2n+2m$ is
+>$$[s^{2n+2m}]F(s)^{2n}=\frac{2n}{2n+2m}\binom{2n+2m}{m}p^m(1-p)^{2n+m},\qquad m\ge0,$$
+>by Lagrange inversion. All other hitting times have probability zero.

@@ -1,3 +1,8 @@
+---
+tags:
+  - statistics/estimation
+---
+
 ___
 
 >[!problem] Problem 1
@@ -121,7 +126,7 @@ ___
 **Proof:**
 **a.** $U$ is a linear combination of independent normal variables $X_i$, hence normal.
 
-Futhermore, let $w = \sum_{i=1}^{n} \frac{1}{\sigma_i^2}$, then:
+Furthermore, let $w = \sum_{i=1}^{n} \frac{1}{\sigma_i^2}$, then:
 $$E[U]=\frac{\sum_{i=1}^{n}\frac{\mu}{\sigma_{i}^{2}}}{w}=\mu, \quad Var[U]=\frac{\sum_{i=1}^{n}\frac{\sigma_{i}^{2}}{\sigma_{i}^{2}}}{w}=\frac{n}{w}$$
 Thus $U \sim  N\left( \mu,\frac{n}{w} \right)$.
 
@@ -168,3 +173,6 @@ $$
 M_{W}(t)=(1-2t)^{-1 /2},M_{W+V}(t)=(1-2t)^{-n /2}.
 $$
 Since $U$ and $V$ are independent, $W$ and $V$ are independent too. Hence, we have $M_{W+V}(t)=M_{W}(t)\cdot M_{V}(t)$, so the mgf of $V$ is $M_{V}(t)=(1-2t)^{-(n-1) /2}$. Therefore, we have $V\sim\chi^{2}(n-1)$.
+
+> [!note] Remark
+>For the assumptions behind maximum likelihood estimation, see [[Research on MLE]].

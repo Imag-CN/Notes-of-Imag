@@ -1,3 +1,8 @@
+---
+tags:
+  - topology/general-topology
+---
+
 >[!problem] Problem 1
 >Let $X$ be a topological space and $A$ be a subset of $X$. Suppose that for every $x\in A$, there is an open set $U$ containing $x$ such that $U \subset A$. Show that $A$ is open.
 

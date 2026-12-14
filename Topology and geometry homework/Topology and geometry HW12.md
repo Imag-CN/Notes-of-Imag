@@ -1,3 +1,8 @@
+---
+tags:
+  - geometry/differential-geometry/surfaces
+---
+
 ___
 
 >[!problem] Problem 1

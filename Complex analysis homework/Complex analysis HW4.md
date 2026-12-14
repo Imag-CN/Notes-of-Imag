@@ -1,3 +1,8 @@
+---
+tags:
+  - complex-analysis/complex-differentiability
+---
+
 ### [GAM01] II.2.5
 >[!problem]
 >If $f=u+iv$ is analytic, then $\left|\nabla u\right|=\left|\nabla v\right|=\left|f^{\prime}\right|$.
@@ -337,3 +342,6 @@ $$
 f'(z)=\dfrac{1}{2}\left(\dfrac{\partial u}{\partial x}+\dfrac{\partial v}{\partial y}\right) +\dfrac{i}{2}\left(\dfrac{\partial v}{\partial x}-i\dfrac{\partial u}{\partial y}\right)=\dfrac{1}{2}\left(\dfrac{\partial u}{\partial x}+i\dfrac{\partial v}{\partial x}-i\dfrac{\partial u}{\partial y}+\dfrac{\partial v}{\partial y}\right)\dfrac{\partial f}{\partial z}
 $$
 Therefore, the complex derivative of $f$ is given by $\dfrac{\partial f}{\partial z}$.
+
+> [!note] Remark
+>For a pointwise counterexample when real differentiability is dropped, see [[满足柯西-黎曼方程但不复可微的例子]].

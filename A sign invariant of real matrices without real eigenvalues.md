@@ -1,3 +1,8 @@
+---
+tags:
+  - algebra/linear-algebra/real-matrices
+---
+
 ___
 Consider the following elementary-looking problem, whose standard proof is far from elementary.
 
@@ -125,7 +130,7 @@ For each fixed $n$, the assertion of Problem 1.1 is expressible as a first-order
 
 The result follows from the completeness of $\operatorname{RCF}$.
 
-> [!tip] Remark 4.2
+> [!note] Remark 4.2
 > Alternatively, the entire construction can be carried out over an arbitrary real closed field. The resulting invariant $\varepsilon$ is continuous and semialgebraic.
 >
 > Replacing the trigonometric path by a piecewise linear path from $A$ to $B$ and then to $-A$, the proof follows from semialgebraic connectedness.
@@ -196,7 +201,7 @@ $$
 
 Since $\operatorname{GL}_{2m}(\mathbb R)$ has exactly two path-connected components and $\operatorname{GL}_m(\mathbb C)$ is contained in $\operatorname{GL}_{2m}^+(\mathbb R)$, the quotient also has exactly two path-connected components, distinguished by the induced orientation. By Proposition 5.1, these components are precisely the fibers of $\varepsilon$.
 
-> [!remark] 5.3 Homotopy Type
+> [!note] Remark · 5.3 Homotopy Type
 > The space of linear complex structures deformation retracts onto the space of orthogonal complex structures. Consequently,
 > $$\Omega_{2m}\simeq\operatorname{O}(2m)/\operatorname{U}(m).$$
 > The invariant $\varepsilon$ can therefore be interpreted as the connected-component invariant of this homogeneous space.
@@ -241,7 +246,7 @@ $$|\eta(A)|=\prod_{k=1}^m\frac{s_k+s_k^{-1}}{2}\geq1.$$
 
 Equality holds if and only if $s_k=1$ for every $k$, or equivalently, $J_A^tJ_A=I$.
 
-> [!tip] Remark 6.3 (Geometric Interpretation)
+> [!note] Remark 6.3 (Geometric Interpretation)
 > Define the alternating bilinear form
 > $$\omega_A(u,v)=\frac12\langle u,(J_A-J_A^t)v\rangle.$$
 > Since $J_A-J_A^t$ is invertible, $\omega_A$ is a symplectic form. By the exterior algebra interpretation of the Pfaffian,
@@ -252,7 +257,7 @@ Equality holds if and only if $s_k=1$ for every $k$, or equivalently, $J_A^tJ_A=
 >
 > In particular, the restriction of $|\eta|$ to $\mathcal J_{2m}$ attains its minimum precisely on the space of orthogonal complex structures $\operatorname{O}(2m)/\operatorname{U}(m)$.
 
-> [!tip] Remark 6.4
+> [!note] Remark 6.4
 > The essential difference between $\varepsilon$ and $\eta$ is that the former is a topological invariant, while the latter is a metric-dependent geometric quantity.
 >
 > The invariant $\varepsilon$ depends only on the orientation induced by the associated complex structure, whereas $\eta$ also depends on the choice of Euclidean inner product. This explains why the transformation law for $\varepsilon$ holds under arbitrary similarity transformations, while that for $\eta$ holds under orthogonal similarity transformations.

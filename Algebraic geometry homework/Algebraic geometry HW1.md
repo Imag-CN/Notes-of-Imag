@@ -1,3 +1,8 @@
+---
+tags:
+  - algebraic-geometry/sheaves
+---
+
 ___
 
 >[!problem] [HAR] II.1.8
@@ -53,3 +58,6 @@ ___
 Second, an example where $D_U$ is not surjective: take $U=\mathbb{C}\setminus\{0\}$ and $g(z)=1/z\in\mathscr{O}_\mathbb{C}(U)$. If there existed $f\in\mathscr{O}_\mathbb{C}(U)$ with $f'=g$, then $f$ would be a branch of $\log z$, which cannot be globally holomorphic on $\mathbb{C}\setminus\{0\}$. Hence $D_U$ is not surjective.
 
 Third, $D_U$ is surjective iff $U$ is simply connected. Indeed, a holomorphic function on a simply connected domain has a primitive (antiderivative) by Cauchy's theorem. Conversely, if $U$ is not simply connected, there exists a closed curve $\gamma$ in $U$ that is not null-homotopic; then $g(z)=1/(z-a)$ for some $a$ in a "hole" provides a counterexample, as above.
+
+> [!note] Remark
+>For inverse images of sheaves and the adjunction, see [[Algebraic geometry HW2]].

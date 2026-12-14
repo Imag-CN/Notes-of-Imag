@@ -1,3 +1,8 @@
+---
+tags:
+  - algebra/commutative-algebra/integral-extensions
+---
+
 ___
 
 > [!problem] [ATI] 5.1

@@ -1,3 +1,8 @@
+---
+tags:
+  - probability/concentration-inequalities
+---
+
 ___
 >[!problem] Problem 1
 >If the distribution of $Y$ is $Binomial(n,0.25)$, give a lower bound for $P(|Y/n-0.25|<0.05)$ when

@@ -1,16 +1,21 @@
+---
+tags:
+  - complex-analysis/elementary-functions
+---
+
 ### [GAM01]I.3.1
 >[!problem] 
-Sketch the image under the spherical projection of the following sets on the sphere:
-**(a)** the lower hemisphere $Z \leq 0$  
-**(b)** the polar cap $\frac{3}{4} \leq Z \leq 1$  
-**(c)** lines of latitude  
-$X = \sqrt{1 - Z^{2}} \cos\theta$,  
-$Y = \sqrt{1 - Z^{2}} \sin\theta$,  
-for $Z$ fixed and $0 \leq \theta \leq 2\pi$  
-**(d)** lines of longitude  
-$X = \sqrt{1 - Z^{2}} \cos\theta$,  
-$Y = \sqrt{1 - Z^{2}} \sin\theta$,  
-for $\theta$ fixed and $-1 \leq Z \leq 1$  
+>Sketch the image under the spherical projection of the following sets on the sphere:
+>**(a)** the lower hemisphere $Z \leq 0$  
+>**(b)** the polar cap $\frac{3}{4} \leq Z \leq 1$  
+>**(c)** lines of latitude  
+>$X = \sqrt{1 - Z^{2}} \cos\theta$,  
+>$Y = \sqrt{1 - Z^{2}} \sin\theta$,  
+>for $Z$ fixed and $0 \leq \theta \leq 2\pi$  
+>**(d)** lines of longitude  
+>$X = \sqrt{1 - Z^{2}} \cos\theta$,  
+>$Y = \sqrt{1 - Z^{2}} \sin\theta$,  
+>for $\theta$ fixed and $-1 \leq Z \leq 1$  
 
 #### (a)
 Unit closed disk $|z|\leq1$.![[Pasted image 20251009102038.png]]
@@ -27,7 +32,7 @@ Thus the image is $\operatorname{arg}z=\theta$ joint with $\infty$.![[Pasted ima
 ___
 ### [GAM01]I.3.2
 >[!problem] 
-If the point $P$ on the sphere corresponds to $z$ under the stereographic projection, show that the antipodal point $-P$ on the sphere corresponds to $-1/\overline{z}$.
+>If the point $P$ on the sphere corresponds to $z$ under the stereographic projection, show that the antipodal point $-P$ on the sphere corresponds to $-1/\overline{z}$.
 
 Let $P=(X,Y,Z),(X^2+Y^2+Z^2=1)$, and $z=x+iy$, then$$x=\frac{X}{1-Z},y=\frac{Y}{1-Z}.$$
 Suppose $-P$ on the sphere corresponds to $z'=x'+iy'$, then$$x'=\frac{-X}{1+Z},y'=\frac{-Y}{1+Z}.$$
@@ -51,6 +56,7 @@ Let $P=(X,Y,Z)$ be an arbitrary point on the sphere $(X^2+Y^2+Z^2=1)$, and $P$ c
  >Sketch each curve in the $z$-plane, and sketch its image under $w=z^{2}$.
  >(a) $|z-1|=1$  
  >(b) $x=1$  
+
 #### (a)
 We have $$\begin{align}
 |z-1|&=1\\
@@ -95,7 +101,7 @@ $1$.
 $-e$.
 ![[Pasted image 20251009214402.png]]
 #### (c)
-$e^{-\pi/3}(1\2+\sqrt{3}/2)$.
+$e^{-\pi/3}(1/2+i\sqrt{3}/2)$.
 ![[Pasted image 20251009214412.png]]
 #### (d)
 $-1$.
@@ -123,13 +129,13 @@ Suppose, $w=re^{i\theta}$, then $e^{-\sqrt{\pi^2/4-\theta ^2}}\leq r\leq e^{\sqr
 ___
 ### [GAM01]I.5.3
 >[!problem]
-Show that $e^{\overline{z}}=\overline{e^{z}}$.
+>Show that $e^{\overline{z}}=\overline{e^{z}}$.
 
 Let $z=x+iy$, then $\overline{z}=x-iy$.
 $$\begin{align}
-e^{\overline{z}}&=e^x(\cos{(-y)}+\sin{(-y)})\\
-&=e^x(\cos{y}-\sin{y})\\
-&=\overline{e^x(\cos{y}+\sin{y})}\\
+e^{\overline{z}}&=e^x(\cos{(-y)}+i\sin{(-y)})\\
+&=e^x(\cos{y}-i\sin{y})\\
+&=\overline{e^x(\cos{y}+i\sin{y})}\\
 &=\overline{e^{z}}\\
 \end{align}$$
 ___
@@ -145,9 +151,9 @@ Therefore, $z=k(2\pi i),k\in \mathbb{Z}$.
 ___
 ### [GAM01]I.6.1
 >[!problem]
- Find and plot $\log z$ for the following complex numbers $z$. Specify the principal value.
- (a) $2$,
- (d) $\frac{1+i\sqrt{3}}{2}$.
+>Find and plot $\log z$ for the following complex numbers $z$. Specify the principal value.
+>(a) $2$,
+>(d) $\frac{1+i\sqrt{3}}{2}$.
  
 #### (a)
  $\log2=\ln2+2k\pi i,k\in\mathbb{Z},\text{Log} 2=\ln2$.
@@ -156,10 +162,10 @@ ___
  
 ### [GAM01]I.6.2
 >[!problem]
-Sketch the image under the map $w = \text{Log } z$ of each of the following figures.
- (b) the half-disk $|z| < 1$, $\text{Re } z > 0$,
- (d) the slit annulus $\sqrt{e} < |z| < e^2$, $z \notin (-e^2, -\sqrt{e})$,
- (e) the horizontal line $y = e$,
+>Sketch the image under the map $w = \text{Log } z$ of each of the following figures.
+>(b) the half-disk $|z| < 1$, $\text{Re } z > 0$,
+>(d) the slit annulus $\sqrt{e} < |z| < e^2$, $z \notin (-e^2, -\sqrt{e})$,
+>(e) the horizontal line $y = e$,
 
 Suppose $z=re^{i\theta},w=u+iv$.
 #### (b)
@@ -173,13 +179,13 @@ $r\sin\theta=e\Rightarrow u+\ln \sin v=1,\theta=v\in(0,\pi)$.
 ![[Pasted image 20251009194843.png]]
 ### [GAM01]I.6.3
 >[!problem]
-Define explicitly a continuous branch of $\log z$ in the complex plane slit along the negative imaginary axis, $\mathbb{C} \setminus [0, -i\infty)$.
+>Define explicitly a continuous branch of $\log z$ in the complex plane slit along the negative imaginary axis, $\mathbb{C} \setminus [0, -i\infty)$.
 
 Let $z=re^{i\theta},r\in(0,+\infty),\theta\in(-\pi/2,3\pi/2)$.
 Define $\text{Log} z=\ln r +i\theta$ as a branch of $\log z$.
 ### [GAM01]I.6.4
 >[!problem]
-How would you make a branch cut to define a single-valued branch of the function $\log(z+i-1)$? How about $\log(z-z_0)$?
+>How would you make a branch cut to define a single-valued branch of the function $\log(z+i-1)$? How about $\log(z-z_0)$?
 
 We directly define a branch of $\log(z-z_0)$, and we can let $z_0=1-i$.
 Let $z-z_0=re^{i\theta},r\in(0,+\infty),\theta\in(-\pi,\pi)$, 
@@ -199,7 +205,7 @@ They are all on a same ray.![[d0074f8415dbb4543626952df9d30574.jpg]]
 ___
 ### [GAM01]I.7.6
 >[!problem]
-Determine the phase factors of the function $z^{a}(1-z)^{b}$ at the branch points $z=0$ and $z=1$. What conditions on $a$ and $b$ guarantee that $z^{a}(1-z)^{b}$ can be defined as a (continuous) single-valued function on $\mathbb{C}\setminus[0,1]$?
+>Determine the phase factors of the function $z^{a}(1-z)^{b}$ at the branch points $z=0$ and $z=1$. What conditions on $a$ and $b$ guarantee that $z^{a}(1-z)^{b}$ can be defined as a (continuous) single-valued function on $\mathbb{C}\setminus[0,1]$?
 
 The phase factors of the function $z^{a}(1-z)^{b}$ is $e^{2\pi ia}$ at the branch points $z=0$ and $e^{2\pi ib}$ at the branch points $z=1$.
 Condition: $a+b\in\mathbb{Z}$.
@@ -226,6 +232,7 @@ ___
 ### [GAM01]I.8.2
 >[!problem]
 >Show that $|\cos z|^{2}=\cos^{2}x+\sinh^{2}y$, where $z=x+iy$. Find all zeros and periods of $\cos z$.
+
 #### (1) Prove $|\cos z|^{2}=\cos^{2}x+\sinh^{2}y$
 We have
 $$\cos z = \cos(x+iy) = \cos x\cos(iy) - \sin x\sin(iy) = \cos x\cosh y - i\sin x\sinh y$$
@@ -266,8 +273,8 @@ This shows $\tan w = z$ if and only if $2iw$ is one of the values of the logarit
 ___
 ### [GAM01]I.2.1
 >[!problem]
- Establish the following:
- (d) $\lim_{n\to\infty}\frac{z^{n}}{n!}=0$, $z\in\mathbb{C}$.
+>Establish the following:
+>(d) $\lim_{n\to\infty}\frac{z^{n}}{n!}=0$, $z\in\mathbb{C}$.
 
 Let $k=\lceil |z| \rceil$, then $\forall n>k, |\frac{z^{n}}{n!}|\leq\frac{|z|^{k}}{k!}\left(\frac{|z|}{k+1}\right)^{n-k}$.
 $\frac{|z|^{k}}{k!}$ is a constant, while $\left(\frac{|z|}{k+1}\right)^{n-k}\rightarrow 0, n\rightarrow \infty$.
@@ -281,7 +288,7 @@ For $n>2/r$, $n^{n}r^{n}>2^n\rightarrow +\infty,n\rightarrow \infty$, so $\{n^{n
 ___
 ### [GAM01]I.2.5
 >[!problem]
-Show that the sequence $$b_{n}=1+\frac{1}{2}+\frac{1}{3}+\cdots+\frac{1}{n}-\log n,\quad n\geq 1,$$ is decreasing, while the sequence $a_{n}=b_{n}-1/n$ is increasing. Show that the sequences both converge to the same limit $\gamma$. Show that $\frac{1}{2}<\gamma<\frac{3}{5}$.
+>Show that the sequence $$b_{n}=1+\frac{1}{2}+\frac{1}{3}+\cdots+\frac{1}{n}-\log n,\quad n\geq 1,$$ is decreasing, while the sequence $a_{n}=b_{n}-1/n$ is increasing. Show that the sequences both converge to the same limit $\gamma$. Show that $\frac{1}{2}<\gamma<\frac{3}{5}$.
 
 $b_{n+1}-b_n=1/(n+1)-\log(1+1/n)=1/(n+1)+\log(1-1/(n+1))\leq0$, so $\{b_n\}$ is decreasing.
 $a_{n+1}-a_n=1/n-\log(1+1/n)\geq1/n-1/n\geq0$, so $\{a_n\}$ is increasing.

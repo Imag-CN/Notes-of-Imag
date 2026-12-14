@@ -1,3 +1,8 @@
+---
+tags:
+  - topology/algebraic-topology/fundamental-group
+---
+
 ___
 
 >[!problem]

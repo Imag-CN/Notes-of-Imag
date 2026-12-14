@@ -1,3 +1,8 @@
+---
+tags:
+  - analysis/functional-analysis
+---
+
 ___
 
 > [!problem] [SHE] 6C.14

@@ -1,3 +1,8 @@
+---
+tags:
+  - recreational-mathematics/card-games
+---
+
 **流程**: 
 1. **开局**: 主持人随机抽取4张扑克牌公开.
     

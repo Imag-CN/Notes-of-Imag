@@ -1,3 +1,8 @@
+---
+tags:
+  - algebra/linear-algebra/matrix-factorization
+---
+
 ___
 It follows immediately from the Jordan canonical form theorem that every square matrix over an algebraically closed field is the product of an invertible symmetric matrix and a symmetric matrix. We shall prove that this property holds over an arbitrary field.
 
@@ -56,7 +61,7 @@ The structure theorem for finitely generated torsion modules over a PID can be i
 > H_f=\begin{pmatrix}
 > a_1&a_2&\cdots&a_{d-1}&1\\
 > a_2&a_3&\cdots&1&0\\
-> \vdots&\vdots&\iddots&\vdots&\vdots\\
+> \vdots&\vdots&⋰&\vdots&\vdots\\
 > a_{d-1}&1&\cdots&0&0\\
 > 1&0&\cdots&0&0
 > \end{pmatrix}.
@@ -81,7 +86,7 @@ A=(PHP^t)(P^{-t}H^{-1}CP^{-1})
 $$
 is the desired symmetric factorization.
 
-> [!tip] Remark
+> [!note] Remark
 > The construction is independent of the characteristic, perfectness, or algebraic closedness of $K$. In particular, it remains valid in characteristic $2$.
 >
 > The underlying algebraic fact is that $K[x]/(f)$ is a commutative Frobenius algebra.

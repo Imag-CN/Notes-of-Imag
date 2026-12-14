@@ -1,3 +1,8 @@
+---
+tags:
+  - combinatorics/algebraic-combinatorics
+---
+
 ___
 
 > [!problem] 9.1
@@ -50,7 +55,7 @@ s_\lambda(\mathbf{x})
 =
 \det(M).
 $$
->[!remark] Remark
+> [!note] Remark
 >Applying $\omega$ to the identity gives $\omega(s_{\lambda})=s_{\lambda'}$.
 
 ___

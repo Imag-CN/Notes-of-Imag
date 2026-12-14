@@ -1,3 +1,8 @@
+---
+tags:
+  - algebra/group-actions
+---
+
 ___
 
 > [!problem] Problem 1

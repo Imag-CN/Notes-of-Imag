@@ -1,3 +1,8 @@
+---
+tags:
+  - complex-analysis/singularities
+---
+
 ___
 
 >[!problem] [GAM] V.5.2

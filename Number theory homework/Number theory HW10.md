@@ -1,3 +1,8 @@
+---
+tags:
+  - number-theory/algebraic-number-theory
+---
+
 ___
 *Using Chatgpt to help write markdown problem statements , provide ideas for problem 1, 2, 3, and enhance writing conventions.*
 ___

@@ -1,3 +1,8 @@
+---
+tags:
+  - number-theory/algebraic-number-theory
+---
+
 ___
 *Using DeepSeek to help write markdown problem statements, provided ideas for problem 2, 3 and 4, and enhance writing conventions.*
 ___
@@ -55,7 +60,7 @@ p\text{ splits completely in }\mathbb{Q}(\zeta_n)
 p\equiv1\pmod n.
 $$
 
->[!remark] Remark
+> [!note] Remark
 >The prime $p$ is inert in $\mathbb{Q}(\zeta_n)$ if and only if the Frobenius element generates the whole Galois group. 
 >
 >By (i), $$ i(\operatorname{Frob}_{\mathfrak p})\equiv p\pmod n. $$ Hence $$ p\text{ is inert in }\mathbb{Q}(\zeta_n) \iff \langle p\bmod n\rangle=(\mathbb{Z}/n\mathbb{Z})^\times \iff \operatorname{ord}_n(p)=\varphi(n). $$ Thus $p$ is inert if and only if $p$ has multiplicative order $\varphi(n)$ modulo $n$, i.e. $p\bmod n$ is a generator of $(\mathbb{Z}/n\mathbb{Z})^\times$.
@@ -64,8 +69,8 @@ ___
 
 >[!problem] Problem 2 (Continue from the previous problem.)
 >Assume that $n = q$ is a prime such that $q \equiv 1 \bmod 4$. Recall there is a canonical isomorphism
-   $$ i: \operatorname{Gal}(\mathbb{Q}(\zeta_q)/\mathbb{Q}) \xrightarrow{\sim} (\mathbb{Z}/q\mathbb{Z})^\times $$
-   sending the Frobenius element $(p, \mathbb{Q}(\zeta_q)/\mathbb{Q})$ to $p \in (\mathbb{Z}/q\mathbb{Z})^\times$ for every $p \neq q$. Let's take on faith the fact that $\mathbb{Q}(\sqrt{q}) \subset \mathbb{Q}(\zeta_q)$. (We'll be able to show this later in the course.) Now fix an odd prime $p \neq q$. Use the isomorphism $i$ to do the following.
+>   $$ i: \operatorname{Gal}(\mathbb{Q}(\zeta_q)/\mathbb{Q}) \xrightarrow{\sim} (\mathbb{Z}/q\mathbb{Z})^\times $$
+>   sending the Frobenius element $(p, \mathbb{Q}(\zeta_q)/\mathbb{Q})$ to $p \in (\mathbb{Z}/q\mathbb{Z})^\times$ for every $p \neq q$. Let's take on faith the fact that $\mathbb{Q}(\sqrt{q}) \subset \mathbb{Q}(\zeta_q)$. (We'll be able to show this later in the course.) Now fix an odd prime $p \neq q$. Use the isomorphism $i$ to do the following.
 >
 >(i) Verify that $p$ is a square modulo $q$ if and only if $(p, \mathbb{Q}(\zeta_q)/\mathbb{Q})$ fixes the subfield $\mathbb{Q}(\sqrt{q})$ element-wise.
 >
@@ -139,7 +144,7 @@ $$
 
 (This proves the quadratic reciprocity law in the case $q\equiv1\pmod4$ without using quadratic reciprocity itself.)
 
->[!remark] Remark
+> [!note] Remark
 >Suppose $q\equiv3\pmod4$. Then $\mathbb{Q}(\sqrt{-q})\subset\mathbb{Q}(\zeta_q)$.
 >
 >As before, the subgroup of $\operatorname{Gal}(\mathbb{Q}(\zeta_q)/\mathbb{Q})$ fixing $\mathbb{Q}(\sqrt{-q})$ corresponds under $i$ to the unique subgroup of index $2$ in $(\mathbb{Z}/q\mathbb{Z})^\times$, namely the subgroup of squares.

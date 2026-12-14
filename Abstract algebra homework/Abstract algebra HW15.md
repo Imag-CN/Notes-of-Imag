@@ -1,3 +1,8 @@
+---
+tags:
+  - algebra/group-presentations
+---
+
 ___
 
 > [!problem] Problem 1
@@ -7,7 +12,7 @@ ___
 > $$
 
 **Proof:**
-See Christion Kassel, Vladimir Yuraev, *Braid Groups*, p327.
+See Christian Kassel, Vladimir Turaev, *Braid Groups*, p327.
 
 ___
 
@@ -24,10 +29,10 @@ ___
 > (ii) We have proved that $x=(1,2)$ and $y=(1,2,\ldots,n)$ generate $S_n$. Use the above relations to find complete relations between $x$ and $y$, and find a presentation of $S_n$ using 2 generators.
 
 **Proof:**
-**(i)** See Christion Kassel, Vladimir Yuraev, *Braid Groups*, p151.
+**(i)** See Christian Kassel, Vladimir Turaev, *Braid Groups*, p151.
 
 **(ii)** Define $x=(1,2)$ and $y=(1,2,\ldots,n)$. 
 
-Note that $s_i=y^{i-1}xy^{-(i+1)}$ for $1\leq i\leq n-1$.
+Note that $s_i=y^{i-1}xy^{-(i-1)}$ for $1\leq i\leq n-1$.
 
-Substituting into the relations from (i) yields the solution.
+Substitute these words into (i) and add $y=s_1s_2\cdots s_{n-1}$, with the same substitutions on the right. Indeed, the resulting group maps onto $S_n$, and (i) gives an inverse since $s_1=x$ and the product recovers $y$.

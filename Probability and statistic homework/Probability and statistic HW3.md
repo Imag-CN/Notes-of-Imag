@@ -1,3 +1,8 @@
+---
+tags:
+  - probability/joint-distributions
+---
+
 >[!problem] Problem 1
 >Roll a pair of four-sided dice. Denote $Z_{i}$, the outcome of die $i$, $i=1,2$. Assume $P(Z_{i}=1)=\frac{6}{12}$, $P(Z_{i}=2)=\frac{1}{12}$, $P(Z_{i}=3)=\frac{2}{12}$, $P(Z_{i}=4)=\frac{3}{12}$. Let $X$ denote the smaller and $Y$ the larger outcome on the dice, i.e., $X=\min\{Z_{1},Z_{2}\}$, $Y=\max\{Z_{1},Z_{2}\}$.
 >
@@ -8,6 +13,7 @@
 >c. Find the conditional pmf of $X$ given $Y=3$.
 >
 >d. Determine if $X,Y$ are independent or not.
+
 #### a.
 The sample space is $\{1,2,3,4\}^2$.
 For $x < y$ we have:
@@ -67,6 +73,7 @@ ___
 >c. Determine if $X,Y$ are independent or not.
 >
 >d. Find the conditional pdf of $X$ given $Y=3$.
+
 #### a.
 $$
 \int_0^4\int_x^4 c\,dy\,dx = 1 \Rightarrow c\int_0^4(4-x)dx = 1 \Rightarrow c[4x - x^2/2]_0^4 = 1,
@@ -102,6 +109,7 @@ ___
 >d. Find the marginal pdf of $U$.
 >
 >e. Determine if $U,W$ are independent or not.
+
 #### a.
 Since $X$ and $Y$ are independent:
 $$
@@ -136,6 +144,7 @@ ___
 >a. Find the joint pdf of $X,Y$.
 >
 >b. Compute $P(Y<X)$.
+
 #### a.
 Since $X$ and $Y$ are independent:
 $$

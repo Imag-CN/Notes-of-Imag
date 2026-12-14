@@ -1,3 +1,8 @@
+---
+tags:
+  - complex-analysis/power-series
+---
+
 ___
 
 >[!problem] [GAM] V.7.1

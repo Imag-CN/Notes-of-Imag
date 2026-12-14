@@ -1,7 +1,12 @@
+---
+tags:
+  - topology/surfaces
+---
+
 ___
 
 >[!problem] Problem 1
-For over 2000 years it has been known that there are only five regular polyhedra, namely, the regular tetrahedron, cube, octahedron, dodecahedron, and icosahedron. Prove this by considering subdivisions of the sphere into $n$-gons ($n$ fixed) such that exactly $m$ edges meet at each vertex ($m$ fixed, $m,n \geq 3$). Use the fact that $\chi(S^2) = 2$.
+>For over 2000 years it has been known that there are only five regular polyhedra, namely, the regular tetrahedron, cube, octahedron, dodecahedron, and icosahedron. Prove this by considering subdivisions of the sphere into $n$-gons ($n$ fixed) such that exactly $m$ edges meet at each vertex ($m$ fixed, $m,n \geq 3$). Use the fact that $\chi(S^2) = 2$.
 
 **Proof:**
 For a regular polyhedron with $F$ faces, $E$ edges, and $V$ vertices:
@@ -31,7 +36,7 @@ These correspond to the five Platonic solids:
 ___
 
 >[!problem] Problem 2
-The sides of a regular octagon are identified in pairs in such a way as to obtain a compact surface. Prove that the Euler characteristic of this surface is $\geq -2$.
+>The sides of a regular octagon are identified in pairs in such a way as to obtain a compact surface. Prove that the Euler characteristic of this surface is $\geq -2$.
 
 **Proof:**
 Let the surface be obtained by identifying pairs of sides of a regular octagon.
@@ -44,7 +49,7 @@ So Euler characteristic: $\chi = V - E + F = V - 4 + 1 = V - 3\geq -2$.
 ___
 
 >[!problem] Problem 3
-Prove that any surface (orientable or nonorientable) of Euler characteristic $\geq -2$ can be obtained by suitable identifying in pairs the sides of a regular octagon.
+>Prove that any surface (orientable or nonorientable) of Euler characteristic $\geq -2$ can be obtained by suitable identifying in pairs the sides of a regular octagon.
 
 **Proof:**
 We classify surfaces with $\chi\geq -2$ by Euler characteristic and orientability and check all of them:
@@ -64,7 +69,7 @@ Therefore, any surface with $\chi \geq -2$ can be obtained from an octagon.
 ___
 
 >[!problem] Problem 4
-Let $S_1$ be a surface that is the connected sum of $m$ tori, $m \geq 1$, and let $S_2$ be a surface that is the connected sum of $n$ projective planes, $n \geq 1$. Suppose two holes are cut in each of these surfaces, and the two surfaces are then glued together along the boundaries of the holes. What surface is obtained by this process?
+>Let $S_1$ be a surface that is the connected sum of $m$ tori, $m \geq 1$, and let $S_2$ be a surface that is the connected sum of $n$ projective planes, $n \geq 1$. Suppose two holes are cut in each of these surfaces, and the two surfaces are then glued together along the boundaries of the holes. What surface is obtained by this process?
 
 **Solution:**
 Let $S$ be the surface obtained.
@@ -75,7 +80,7 @@ The operation in the problem statement increase the number of vertices and edges
 ___
 
 >[!problem] Problem 5
-What surface is represented by a regular 10-gon with the edges identified in pairs according to the symbol $abcdec^{-1}da^{-1}b^{-1}e^{-1}$.
+>What surface is represented by a regular 10-gon with the edges identified in pairs according to the symbol $abcdec^{-1}da^{-1}b^{-1}e^{-1}$.
 
 **Solution:**
 Compute Euler characteristic
@@ -88,7 +93,7 @@ Therefore the surface is the connected sum of $5$ projective planes.
 ___
 
 >[!problem] Problem 6
-What surface is represented by a regular $2n$-gon with the edges identified in pairs according to the symbol $a_1a_2\cdots a_na_1^{-1}a_2^{-1}\cdots a_{n-1}^{-1}a_n$.
+>What surface is represented by a regular $2n$-gon with the edges identified in pairs according to the symbol $a_1a_2\cdots a_na_1^{-1}a_2^{-1}\cdots a_{n-1}^{-1}a_n$.
 
 **Solution:**
 The term $a_{n}$ forms a Mobius band, thus the surface is non-orientable.
@@ -102,7 +107,7 @@ Therefore the surface is the connected sum of $n$ projective planes.
 ___
 
 >[!problem] Problem 7
-What surface is represented by a regular $2n$-gon with the edges identified in pairs according to the symbol $a_1a_2\cdots a_na_1^{-1}a_2^{-1}\cdots a_{n-1}^{-1}a_n^{-1}$.
+>What surface is represented by a regular $2n$-gon with the edges identified in pairs according to the symbol $a_1a_2\cdots a_na_1^{-1}a_2^{-1}\cdots a_{n-1}^{-1}a_n^{-1}$.
 
 **Solution:**
 The surface is orientable since it contains no Mobius bands.

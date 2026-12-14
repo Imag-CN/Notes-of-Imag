@@ -1,3 +1,8 @@
+---
+tags:
+  - algebra/associative-algebras
+---
+
 ___
 
 >[!problem] Exercise 1.1.2

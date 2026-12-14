@@ -1,3 +1,8 @@
+---
+tags:
+  - algebra/galois-theory
+---
+
 ___
 
 > [!problem] Problem 1

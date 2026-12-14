@@ -1,20 +1,26 @@
+---
+tags:
+  - geometry/convex-geometry
+---
 ___
 
->[!theorem] Helly 定理 - 有限维版本
->设 $\mathcal{F}$ 是 $\mathbb{R}^d$ 中的一族凸集, 且 $\mathcal{F}$ 的任意 $d+1$ 个成员的交集都非空, 则 $\bigcap_{F \in \mathcal{F}} F \neq \varnothing$.
+>[!theorem] Helly 定理 - 有限族
+>设 $\mathcal{F}$ 是 $\mathbb{R}^d$ 中的有限非空凸集族, 且 $\mathcal{F}$ 的任意至多 $d+1$ 个成员的交集都非空, 则 $\bigcap_{F \in \mathcal{F}} F \neq \varnothing$.
 
 **证明**:
-对维数 $d$ 进行归纳. 当 $d=1$ 时, 凸集即为区间, 任意两个区间交集非空, 故整体交集非空.
+假设不然, 取一个成员数最少的交为空的子族 $F_1,\dots,F_m$, 则 $m\geq d+2$. 去掉任意一个就有公共点, 取
+$$x_i\in\bigcap_{j\neq i}F_j.$$
 
-假设结论对 $\mathbb{R}^{d-1}$ 成立. 对每个 $i=1, \dots, d$, 考虑第 $i$ 个坐标超平面 $H_i=\{x\in\mathbb{R}^d:x_i=0\}$. 对 $F\in\mathcal{F}$, 记其在 $H_i$ 上的投影为 $F_i=\pi_i(F)$, 则 $F_i$ 为凸集.
+现在只需找一个点, 去掉任意一个 $x_i$ 后它还在剩下的点的凸包里.
 
-由于 $\mathcal{F}$ 的任意 $d+1$ 个成员交集非空, 投影族 $\{F_i:F\in\mathcal{F}\}$ 也满足此性质. 由归纳假设, $\bigcap_{F\in\mathcal{F}}F_i\neq\varnothing$.
+由于 $(x_i,1)\in\mathbb R^{d+1}$ 线性相关, 存在不全为 $0$ 的 $\lambda_i$ 使得
+$$\sum_i\lambda_i x_i=0,\qquad \sum_i\lambda_i=0.$$
+将负项移到右边, 再同除以正系数之和 $s$, 即得
+$$x=\sum_{\lambda_i>0}\frac{\lambda_i}{s}x_i
+=\sum_{\lambda_i<0}\frac{-\lambda_i}{s}x_i.$$
+对每个 $j$, 两个凸组合中至少有一个没用到 $x_j$, 故 $x\in F_j$, 矛盾.
 
-取 $x^{(i)}\in\bigcap_{F\in\mathcal{F}}F_i$, 则对每个 $F\in\mathcal{F}$, 存在 $x_F^{(i)}\in F$ 使得 $\pi_i(x_F^{(i)})=x^{(i)}$. 考虑 $\{x_F^{(i)}:i=1, \dots, d\}$ 的凸包, 该凸包含于每个 $F$, 故 $\bigcap_{F\in\mathcal{F}}F\neq\varnothing$.
+> [!note] Remark · 无限族
+>即使在 $\mathbb R$ 中, 取 $F_n=(0,1/n)$, 任意有限交都非空, 闭包的交也有 $0$, 但全体的交为空.
 
->[!remark] Helly 定理 - 无限维推广
->设 $X$ 是一个实数域上的拓扑向量空间, $\mathcal{F}$ 是 $X$ 中的一族凸集, 且 $\mathcal{F}$ 满足:
->1. $\mathcal{F}$ 的任意有限子族的交集都非空;
->2. $\bigcap_{F \in \mathcal{F}} \overline{F} \neq \varnothing$（其中 $\overline{F}$ 表示 $F$ 在 $X$ 的拓扑下的闭包）.
->
->则 $\bigcap_{F \in \mathcal{F}} F \neq \varnothing$.
+若各 $F$ 都闭且其中有一个紧集 $K$, 则有限交性质就够了. 考虑 $K$ 中的闭集族 $\{K\cap F:F\in\mathcal F\}$ 即可. 参见[[度量与全序的相似, 不同与统一|紧性]].

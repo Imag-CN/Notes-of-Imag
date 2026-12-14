@@ -1,3 +1,8 @@
+---
+tags:
+  - topology/general-topology
+---
+
 >[!problem] Problem 1
 >Show that if $X$ is a subspace of $Y$, and $A$ is a subset of $X$, then the topology $A$ inherits from $X$ is the same as the topology it inherits from $Y$.
 
@@ -39,8 +44,8 @@ Therefore, $\pi_{1}$ is an open map.
 
 Similarily, $\pi_{2}$ is an open map.
 
->[!tip] Remark
->Projection maps are continous (let $U$ be an open set in $X$, then $\pi_{1}(U)=U\times Y$, which is open).
+> [!note] Remark
+>Projection maps are continuous (let $U$ be an open set in $X$, then $\pi_{1}(U)=U\times Y$, which is open).
 >When it comes to infinite dimensions, under both the product topology and the box topology, the projection maps are stills continuous and open maps (proofs are similar).
 >However, projection maps don't necessarily send closed set to closed set (for example, $\{ (x,y)\in \mathbb{R}^2: xy\geq 1 \}$).
 
@@ -146,12 +151,12 @@ To show homeomorphism, we also need to show that both $\phi$ and $\phi ^{-1}$ ar
 - $\phi^{-1}$ is continuous: Define square root map $s: \mathbb{R}_{\geq 0}\to \mathbb{R}, C \to \sqrt{ C }$, we already know square root map is continuous. Define inclusion map: $i:\mathbb{R}\to \mathbb{R}^2,C\to(C,0)$. Since projection maps are open maps (proven in Problem 3), inclusion map $i$ is continuous. By definition $\pi$ is continuous. Therefore, $\phi^{-1}=\pi \circ i\circ s$ is continuous for it is a composition of continuous maps.
 
 Thus, $\phi$ is a homeomorphism, and $\mathbb{R}^2/{\sim} \cong \mathbb{R}_{\geq 0}$.
->[!tip] Remark
+> [!note] Remark
 >To illustrate continuity of $\phi$ in Problem 7 and Problem 8, the better (and more nature) way is to use universal property.
 >
 >Let $X$ be a topological space with an equivalence relation $\sim$, and let $\pi: X \to X/{\sim}$ be the quotient map. The universal property states: If $Y$ is any topological space, a function $g: X/{\sim} \to Y$ is continuous if and only if the composition $g \circ \pi: X \to Y$ is continuous.
 >
->Take Problem 7 for example.  $(\phi \circ \pi)(x, y) = \phi([(x, y)]) = x + y^2$ is continous, thus by universal property, $\phi$ is continuous. 
+>Take Problem 7 for example.  $(\phi \circ \pi)(x, y) = \phi([(x, y)]) = x + y^2$ is continuous, thus by universal property, $\phi$ is continuous. 
 >
 >The proof in the main text essentially amounts to reproving the universal property.
 

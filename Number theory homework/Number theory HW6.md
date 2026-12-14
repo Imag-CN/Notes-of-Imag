@@ -1,3 +1,8 @@
+---
+tags:
+  - number-theory/local-fields
+---
+
 ___
 *Using Chatgpt to help write markdown problem statements, provided ideas for problem 2, 3 and 4, and enhance writing conventions.*
 ___
@@ -122,7 +127,7 @@ ___
 For each $x\in A^\flat$, write $f^{-1}(x)=(y_0,y_1,\ldots)$. Define $x^\#\in A$ to be $y_0$, namely the first coordinate in $f^{-1}(x)$. Thus we obtain a map $f^\#:A^\flat\longrightarrow A$ given by $x\mapsto x^\#$.
 ___
 
->[!remark] Remark
+> [!note] Remark
 >Fix the residue characteristic $p$. The construction $A\mapsto A^\flat$ defines a functor from valuation rings of perfectoid fields, with continuous ring homomorphisms, to perfect rings of characteristic $p$. Using the identification $A^\flat\cong\varprojlim_p A$, a morphism $\phi:A\to B$ induces $\phi^\flat((y_i))=(\phi(y_i))$. This preserves multiplication and, by continuity, addition, since
 >$$
 >(y+z)_i=\lim_{n\to\infty}(y_{i+n}+z_{i+n})^{p^n}.

@@ -1,3 +1,8 @@
+---
+tags:
+  - algebra/finite-fields
+---
+
 ___
 
 > [!problem] Problem 1
@@ -8,13 +13,13 @@ ___
 
 **Proof:**
 **(i)** Trivial
-**(ii)** Use Bezout's Theorem or the fact that $p\mathbb{Z}$ is a maximal ideal of $\mathbb{Z}$ (thus $\mathbb{Z} / p\mathbb{Z}$ is a field).
-**(iii)** Denote $G=(\mathbb{Z} /p \mathbb{Z})\setminus\{ 0 \}$, and denote $\psi(d)$ as the number of elements of order $d$ in $G$ ($d$ is a divisor of $p-1$). Then by Lagrange' Theorem we have
+**(ii)** Use Bézout's identity or the fact that $p\mathbb{Z}$ is a maximal ideal of $\mathbb{Z}$ (thus $\mathbb{Z} / p\mathbb{Z}$ is a field).
+**(iii)** Denote $G=(\mathbb{Z} /p \mathbb{Z})\setminus\{ 0 \}$, and denote $\psi(d)$ as the number of elements of order $d$ in $G$ ($d$ is a divisor of $p-1$). Then by Lagrange's theorem we have
 $$
 p-1=\sum_{d\mid p-1}\psi(d).
 $$
-Suppose $b$ is a $d$-ordered element, then $b^{i},i=1,2,\dots d$ satisfies $(b^{i})^{d}=1$, thus they are the entire and distinct roots of $x^{d}-1$ ($\mathbb{Z}/ p \mathbb{Z}$ is a field, thus this polynomial has at most $d$ roots).
-Also, we have $\operatorname{ord}(b^{i})=d / \operatorname{gcd}(i,d)$. Let $\phi(d)$ be the Euler's function, i.e. the number of integers less than and coprime with $d$. Then we have $\psi(d)=\phi(d)$ if $\psi(d)>0$, thus $\psi(d)\leq \phi(d)$.
+Suppose $b$ is an element of order $d$, then $b^{i},i=1,2,\dots d$ satisfies $(b^{i})^{d}=1$, thus they are the entire and distinct roots of $x^{d}-1$ ($\mathbb{Z}/ p \mathbb{Z}$ is a field, thus this polynomial has at most $d$ roots).
+Also, we have $\operatorname{ord}(b^{i})=d / \operatorname{gcd}(i,d)$. Let $\phi(d)$ be Euler's totient function, i.e. the number of integers $1\le i\le d$ coprime to $d$. Then we have $\psi(d)=\phi(d)$ if $\psi(d)>0$, thus $\psi(d)\leq \phi(d)$.
 
 On the other hand, consider $p-1$ fractions:
 $$

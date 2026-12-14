@@ -1,3 +1,8 @@
+---
+tags:
+  - complex-analysis/power-series
+---
+
 ___
 > [!problem] [GAM] V.2.7
 > Let $a_n$ be a bounded sequence of complex numbers. Show that for each $\epsilon > 0$, the series $\sum_{n=1}^{\infty} a_n n^{-z}$ converges uniformly for $\operatorname{Re} z \geq 1 + \epsilon$. Here we choose the principal branch of $n^{-z}$.

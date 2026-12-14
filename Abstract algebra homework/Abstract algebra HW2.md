@@ -1,3 +1,8 @@
+---
+tags:
+  - algebra/finite-groups
+---
+
 ___
 
 >[!problem] Problem 1

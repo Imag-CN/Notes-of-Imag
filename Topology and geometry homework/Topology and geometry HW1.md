@@ -1,12 +1,17 @@
+---
+tags:
+  - topology/metric-spaces
+---
+
 ### 1. Problem 1
 > [!problem] 
-For  $x, y \in \mathbb{R}$, define
-$$d_1(x, y) = (x - y)^2,$$
-$$d_2(x, y) = \sqrt{|x - y|},$$
-$$d_3(x, y) = |x^2 - y^2|,$$
-$$d_4(x, y) = |x - 2y|,$$
-$$d_5(x, y) = \frac{|x - y|}{1 + |x - y|}.$$
-Determine for each whether it is a metric or not.
+>For  $x, y \in \mathbb{R}$, define
+>$$d_1(x, y) = (x - y)^2,$$
+>$$d_2(x, y) = \sqrt{|x - y|},$$
+>$$d_3(x, y) = |x^2 - y^2|,$$
+>$$d_4(x, y) = |x - 2y|,$$
+>$$d_5(x, y) = \frac{|x - y|}{1 + |x - y|}.$$
+>Determine for each whether it is a metric or not.
 
 #### 1.1 $d_1$ is not a metric
 $d_1(0,1)+d_1(1,2)=2<d_1(0,2)=4$.
@@ -18,14 +23,14 @@ $$
 \begin{aligned}
 &d_2(x,y)+d_2(y,z) \geq d_2(x,z)\\
 \Leftrightarrow & (d_2(x,y)+d_2(y,z))^2 \geq d_2(x,z)^2\\
-\Leftrightarrow & |x-y|+|y-z|+\sqrt{|x-y|\cdot |y-z|} \geq |x-z|
+\Leftrightarrow & |x-y|+|y-z|+2\sqrt{|x-y|\cdot |y-z|} \geq |x-z|
 \end{aligned}
 $$
-This inequility holds since $|x-y|+|y-z| \geq |x-z|$ and $\sqrt{|x-y|\cdot |y-z|}\geq 0$.
+This inequality holds since $|x-y|+|y-z| \geq |x-z|$ and $\sqrt{|x-y|\cdot |y-z|}\geq 0$.
 #### 1.3 $d_3$ is not a metric
-$d(1,-1)=0$ but $1\ne -1$.
+$d_3(1,-1)=0$ but $1\ne -1$.
 #### 1.4 $d_4$ is not a metric
-$d(0,1)=2 \ne 1 =d(1,0)$.
+$d_4(0,1)=2 \ne 1 =d_4(1,0)$.
 #### 1.5 $d_5$ is a metric 
 (a)$d_5(x,y)= \dfrac{|x - y|}{1 + |x - y|} \geq 0, d_5(x,y)=0 \Leftrightarrow \dfrac{|x - y|}{1 + |x - y|}=0 \Leftrightarrow |x-y|=0 \Leftrightarrow x=y$,
 (b)$d_5(x,y)= \dfrac{|x - y|}{1 + |x - y|}= \dfrac{|y-x|}{1 + |y - x|}=d_5(y,x)$,
@@ -37,13 +42,12 @@ d_5(x,y)+d_5(y,z)&= \dfrac{|x-y|+|y-z|+2|x-y|\cdot |y-z|}{1+|x-y|+|y-z|+|x-y|\cd
 &= 1-\dfrac{1}{1+|x-y|+|y-z|+|x-y|\cdot |y-z|}\\
 &\geq1-\dfrac{1}{1+|x-y|+|y-z|}\\
 &=\dfrac{|x-y|+|y-z|}{1+|x-y|+|y-z|}\\
-&=\dfrac{1}{\frac{1}{|x-y|+|y-z|}+1}\\
-&\geq \dfrac{1}{\frac{1}{|x-z|}+1}=\frac{|x-z|}{1+|x-z|}=d_5(x,z)\\
+&\geq \frac{|x-z|}{1+|x-z|}=d_5(x,z).
 \end{aligned}
 $$
 ### 2. Problem 2
 >[!problem]
-Let $(X, d)$ be a metric space. Suppose every bounded closed set is complete. Show that $(X, d)$ is complete.
+>Let $(X, d)$ be a metric space. Suppose every bounded closed set is complete. Show that $(X, d)$ is complete.
 
 Take an arbitrary Cauchy sequence $\{ x_n \}$ in $(X,d)$.
 Take $\epsilon=1$, there exsists $N \in \mathbb{Z}^+$,s.t. for all $i,j > N$, we have $d(x_i,x_j)<1$.
@@ -67,18 +71,10 @@ $\Rightarrow \text{diam }E=\text{sup}\{d(x,y):x,y \in E\}\leq 2r<+\infty$.
 Thus $\text{diam } E < +\infty$.
 ### 4. Problem 4
 >[!problem]
-Prove that $E'$ is closed. Do $E$ and $E'$ always have the same limit points.
+>Prove that $E'$ is closed. Do $E$ and $E'$ always have the same limit points.
+
 #### 4.1 Proof
-We use the equivalent definition that $A$ is closed if and if only $A' \subseteq A$. We will show that $(E')' \subseteq E'$. Suppose $x$ is a limit point of $E'$, we will show that $x\in E'$.
- $\forall \epsilon > 0$, since $x$ is a limit point of $E'$, we have$$(B(x,\frac{\epsilon}{2})\textbackslash \{x\})\cap E'\ne \emptyset,$$
-i.e. there exists a point $x_1 \in E'$ s.t. $d(x,x_1)<\frac{\epsilon}{2},x\ne x_1$.
-Since $x_1$ is a limit point of $E'$, we can similarly obtain that there exsits a point $x_2 \in E$ s.t.   $d(x_1,x_2)<\frac{\epsilon}{2},x_1 \ne x_2$ .
-Further more, there exsits a point $x_3 \in E$ s.t. $d(x_1,x_3)<d(x_1,x_2)<\frac{\epsilon}{2},x_1 \ne x_3$.
-$d(x_1,x_3)<d(x_1,x_2)$ promises that $x_2\ne x_3$, thus $x \ne x_2$ or $x\ne x_3$.
-We may assume that $x \ne x_2$.
-By triangle inequility, we have $d(x,x_2)<d(x,x_1)+d(x_1,x_2)<\epsilon$, i.e.
-$$x_2 \in (B(x,\epsilon)\textbackslash \{x\})\cap E\ne \emptyset,$$
-Thus $x$ is a limit point of $E$, i.e. $x \in E'$.
+Suppose $x\in(E')'$. Given $\epsilon>0$, choose $y\in E'$ with $0<d(x,y)<\epsilon/2$. Since $y\in E'$, take $z\in E$ with $0<d(y,z)<d(x,y)$. Then $z\neq x$ and $d(x,z)<\epsilon$, hence $x\in E'$. Thus $E'$ is closed.
 #### 4.2 The statement is false.
 Let $E= \{ \dfrac{1}{n}:n\in \mathbb{Z}^+ \}$.
 The limit point of $E$ is $\{0\}$,
@@ -87,10 +83,10 @@ Since $E'$ has no limit point, the statement is false.
 
 ### 5. Problem 5
 >[!problem]
-Let $X$ be a metric space, and $\{A_i\}_{i=1}^\infty$ be a countable family of subsets of $X$. Prove:
-(a) $\bigcup_{i=1}^n \overline{A_i} =\overline{\bigcup_{i=1}^n A_i}$
-(b) $\bigcup_{i=1}^\infty \overline{A_i} \subseteq \overline{\bigcup_{i=1}^\infty A_i}$
-(c) Give an example where (b) is a proper subset.
+>Let $X$ be a metric space, and $\{A_i\}_{i=1}^\infty$ be a countable family of subsets of $X$. Prove:
+>(a) $\bigcup_{i=1}^n \overline{A_i} =\overline{\bigcup_{i=1}^n A_i}$
+>(b) $\bigcup_{i=1}^\infty \overline{A_i} \subseteq \overline{\bigcup_{i=1}^\infty A_i}$
+>(c) Give an example where (b) is a proper subset.
 
 #### 5.1（a）
 We shall use a property: $A\subseteq B \Rightarrow \overline{A} \subseteq \overline{B}$.
@@ -115,7 +111,7 @@ Then $\bigcup_{i=1}^\infty \overline{A_i} =(-1,1), \overline{\bigcup_{i=1}^\inft
 
 ### 6. Problem 6
 >[!problem]
-Let $X$ be a infinite set with discrete metric. Describe all open sets, closed sets and compact sets in $(X, d)$.
+>Let $X$ be a infinite set with discrete metric. Describe all open sets, closed sets and compact sets in $(X, d)$.
 
 #### 6.1 Open sets
 First, empty set is open.
@@ -141,26 +137,27 @@ Thus $B$ is non-empty.
 In conclusion, compact sets in $X$ are all the finite sets in $X$.
 ### 7. Problem 7
 >[!problem]
-Consider the following new metric $d$ on the set of rational numbers $\mathbb{Q}$.
-(a) We first define a valuation function $v : \mathbb{Z}\backslash\{0\} \to \mathbb{N}$ by $$v(n) = k \text{ if } 2^k \mid n \text{ but } 2^{k+1} \nmid n.$$
-Compute $v(3), v(16), v(-24), v(1000), v(1001)$.
-(b) We extend the valuation function on $\mathbb{Q}\backslash\{0\}$ by
-$$v\left(\frac{p}{q}\right) = v(p) - v(q), \text{ for } p, q \text{ non-zero integers}.$$
-Compute $v(3/2), v(0.512), v(-0.03125)$.
-(c) Given any pair of rational numbers $r, s \in \mathbb{Q}$, we define$$d(r, s) = 
-\begin{cases} 
-0 & r = s \\ 
-\frac{1}{2^{v(r-s)}} & r \neq s 
-\end{cases}$$
-Compute $d(11, -53)$ and $d(9.99, 10.0525)$.
-(d) Prove the sequence $\{1, 2, 2^2, ..., 2^n, ...\}$ is a Cauchy sequence.
-(e) Prove $(\mathbb{Q}, d)$ is a metric space, and it is non-complete.
+>Consider the following new metric $d$ on the set of rational numbers $\mathbb{Q}$.
+>(a) We first define a valuation function $v : \mathbb{Z}\backslash\{0\} \to \mathbb{N}$ by $$v(n) = k \text{ if } 2^k \mid n \text{ but } 2^{k+1} \nmid n.$$
+>Compute $v(3), v(16), v(-24), v(1000), v(1001)$.
+>(b) We extend the valuation function on $\mathbb{Q}\backslash\{0\}$ by
+>$$v\left(\frac{p}{q}\right) = v(p) - v(q), \text{ for } p, q \text{ non-zero integers}.$$
+>Compute $v(3/2), v(0.512), v(-0.03125)$.
+>(c) Given any pair of rational numbers $r, s \in \mathbb{Q}$, we define$$d(r, s) = 
+>\begin{cases} 
+>0 & r = s \\ 
+>\frac{1}{2^{v(r-s)}} & r \neq s 
+>\end{cases}$$
+>Compute $d(11, -53)$ and $d(9.99, 10.0525)$.
+>(d) Prove the sequence $\{1, 2, 2^2, ..., 2^n, ...\}$ is a Cauchy sequence.
+>(e) Prove $(\mathbb{Q}, d)$ is a metric space, and it is non-complete.
+
 #### 7.1 (a)
 By definition we have $v(3)=0, v(16)=4, v(-24)=3, v(1000)=3, v(1001)=0$.
 #### 7.2 (b)
 By definition we have $v(3/2)=-1, v(0.512)=6, v(-0.03125)=-5$.
 
-Due to the existence and uniqueness of the prime factorization of an integer (Fundamental Theorem of Arithmetic), we have $v(p)=v(-p)$ and $v(pq) = v(p) + v(q)$ for $p,q\in \mathbb{Z}\textbackslash\{0\}.$
+Due to the existence and uniqueness of the prime factorization of an integer (Fundamental Theorem of Arithmetic), we have $v(p)=v(-p)$ and $v(pq) = v(p) + v(q)$ for $p,q\in \mathbb{Z}\setminus\{0\}.$
 This ensures the well-definedness of $v\left(\frac{p}{q}\right)$.
 ### 7.3 (c)
 By definition we have $d(11, -53)=1/64$ and $d(9.99, 10.0525)=16$.
@@ -170,6 +167,7 @@ $\forall \epsilon > 0$, let $N=max \{1,\lceil-\log_{2}\epsilon \rceil \}$, then 
 Thus $\{a_n\}_{n\in \mathbb{Z}_{\geq 0}}$ is a Cauchy sequence.
 >[!tip] 
 >It's also easy to show that $\{a_n\}$ converges to $0$.
+
 #### 7.5 (e)
 ##### 7.5.1 Metric space
 $\forall r,s,t \in \mathbb{Q}$
@@ -212,5 +210,5 @@ In conclusion, $(\mathbb{Q}, d)$ is non-complete.
 >2. $\sqrt{2}$ ,
 >3. $e=\sum_{k=0}^{\infty}\dfrac{1}{k!}$.
 >
->My first thought is to show that a number in $\mathbb{Q}_p$ is in $\mathbb{Q}$ if and if only its $p$-adic expansion repeats, which is easy to prove but too complicated to be written here. Then I tried to prove that$\sum_{k=0}^{\infty}n!$ or $\sum_{k=0}^{\infty}2^{n!}$ is not rational (it's true), but also had some trouble making it short. I come up with the final construction according to the fact (related to Hensel's lemma) that in $\mathbb{Q}_2$, a nonzero element $x = 2^n u, u \in \mathbb{Z}_2^*$ is a square if and if only: $n$ is even, and $u \equiv 1 \pmod{8}$. So $17$ is a good example that is a square in $\mathbb{Q}_2$ but not square in $\mathbb{Q}$. Then we only have to find the $2$-adic expansion of $\sqrt{17}$ , which is written at the beginning. 
+>My first thought is to show that a number in $\mathbb{Q}_p$ is in $\mathbb{Q}$ if and only if its $p$-adic expansion repeats, which is easy to prove but too complicated to be written here. Then I tried to prove that$\sum_{k=0}^{\infty}n!$ or $\sum_{k=0}^{\infty}2^{n!}$ is not rational (it's true), but also had some trouble making it short. I come up with the final construction according to the fact (related to Hensel's lemma) that in $\mathbb{Q}_2$, a nonzero element $x = 2^n u, u \in \mathbb{Z}_2^*$ is a square if and only if: $n$ is even, and $u \equiv 1 \pmod{8}$. So $17$ is a good example that is a square in $\mathbb{Q}_2$ but not square in $\mathbb{Q}$. Then we only have to find the $2$-adic expansion of $\sqrt{17}$ , which is written at the beginning. 
 

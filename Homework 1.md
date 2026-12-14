@@ -1,3 +1,8 @@
+---
+tags:
+  - algebra/commutative-algebra/ideals
+---
+
 All "$\subset$" here are actually $\subsetneq$. $\mathfrak{R}$ is used for nilradical instead of Jacobson radical.
 
 **Ex1.21**
@@ -106,7 +111,7 @@ Let $P$ be the colimit of the system $(M_{i} \otimes N)$. Let $g_{i} : M_{i} \ti
 **Ex 2.21**
 $\mathbb{Z}$-mod has promised the abelian group structure. By the disjoint union description, $1$ exists in $A$ as the equivalence class of any $1_{A_{i}}$. Now take any two elements $[(x,i)]$ and $[(y,j)]$ from $A$, there is some $k \geq i,j$ such that $\mu_{ik}(x) = z, \mu_{jk}(y) = w$. Define $[(x,i)][(y,j)]$ as $[(zw,k)]$. It is well-defined as for any $k' \geq i,j$, there exists some $l \geq k,k'$ and $$\mu_{kl} \circ \mu_{ik} = \mu_{il} = \mu_{k'l} \circ \mu_{ik'} ,\quad \mu_{kl} \circ \mu_{jk} = \mu_{jl} = \mu_{k'l} \circ \mu_{jk'}.$$Hence $[(zw,k)] = [(z'w',k')]$. It is clear that this multiplication is commutative. Define the addition in the same way and clearly it associates with multiplication. These operations are compatible with the $\mathbb{Z}$-mod structure for the reason that $a \in \mathbb{Z}$ can be embedded in any $A_{i}$, and thus multiplication by $s$ can be directly pass into the bracket without altering index $i$.
 
-Now suppose $A = 0$, then $0 = 1$ in $A$. As non-trival ring morphisms send $1$ to $1$, the class $[(1,i)]$ can not be identified with any $[(0,j)]$ if none of $A_{i}$ is $0$, a contradiction.
+Now suppose $A = 0$, then $0 = 1$ in $A$. As non-trivial ring morphisms send $1$ to $1$, the class $[(1,i)]$ can not be identified with any $[(0,j)]$ if none of $A_{i}$ is $0$, a contradiction.
 
 **Ex 2.22**
 Set for each $i$ a exact sequence $$0 \to \mathfrak{R}_{i} \to A_{i} \to A_{i} / \mathfrak{R}_{i} \colon = B_{i} \to 0.$$The $(B_{i})$ forms a directed systems with the morphisms inherited from $A_{i} \to A_{j}$. By Ex 2.19, the induced colimit sequence is also exact: $$0 \to \mathrm{colim}\mathfrak{R}_{i} \to \mathrm{colim}A_{i} \to \mathrm{colim} B_{i} \to 0.$$Now it suffices to check that $\mathrm{colim}B_{i}$ has no non-zero nilpotent. Suppose for contradiction that there exists some non-trivial $[(x,i)]^n = 0$ in it, then $[(x^n,i)] = 0$ with non-trivial $x$. This means either $x^n$ is mapped to some $0 \in B_{j}$ or $x^n = 0$ in $B_{i}$. The latter case is impossible as $B_{i}$ do not have non-trivial nilpotent. The former one implies that $\mu_{ij}(y) \in \mathfrak{R}_{j}$ for a representing element $y \in A_{i}$ of $x^n \in B_{i}$ with $y \not\in \mathfrak{R}_{i}$. It forces $\mu_{ij}(y) = 0$ and thus $\mu_{i}(y) = 0$ as $\mu_{j} \circ \mu_{ij} = \mu_{i}$, but this means that $[(x,i)]$ is trivial, a contradiction.

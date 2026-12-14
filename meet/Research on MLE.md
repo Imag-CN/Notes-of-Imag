@@ -1,3 +1,8 @@
+---
+tags:
+  - statistics/maximum-likelihood
+---
+
 ___
 ## 1. Basic definitions
 
@@ -61,7 +66,7 @@ $$
 \theta_1 \neq \theta_2 \quad \Longrightarrow \quad f(x|\theta_1) \neq f(x|\theta_2) \quad \text{on a set of positive measure}.
 $$
 
-**(A3) Continuity:** For each $x$, the function $\theta \mapsto \log f(x|\theta)$ is **upper semicontinuous** on $\Theta$.
+**(A3) Upper semicontinuity:** For each $x$, the function $\theta \mapsto \log f(x|\theta)$ is **upper semicontinuous** on $\Theta$.
 
 **(A4) Integrable Envelope:** There exists an integrable function $m(x)$ (w.r.t. $P_{\theta_0}$) such that for all $\theta \in \Theta$,
 $$
@@ -73,7 +78,7 @@ Furthermore, $\mathbb{E}_{\theta_0}[\log f(X|\theta_0)] > -\infty$.
 $$
 \sup_{\theta \in \Theta} |M_n(\theta) - M(\theta)| \xrightarrow{a.s.} 0.
 $$
->[!remark]
+> [!note] Remark
 >Under (A1), (A3), and (A4), a uniform law of large numbers (e.g., via the theory of Glivenko–Cantelli classes) guarantees (A5).
 
 ---
@@ -83,13 +88,13 @@ To proof consistency we need the following lemma:
 >[!lemma] Kullback–Leibler Inequality
 >Under identifiability (A2) and integrability (A4), for any $\theta \in \Theta$,
 >$$
-M(\theta) \le M(\theta_0),
+>M(\theta) \le M(\theta_0),
 >$$
 >with equality if and only if $\theta = \theta_0$ ($P_{\theta_0}$-a.s.). Hence, $\theta_0$ is the **unique global maximizer** of $M(\theta)$ on $\Theta$.
 
 **Proof:** By Jensen's inequality,
 $$
-M(\theta) - M(\theta_0) = \mathbb{E}_{\theta_0} \left[ \log \frac{f(X|\theta)}{f(X|\theta_0)} \right] \le \log \mathbb{E}_{\theta_0} \left[ \frac{f(X|\theta)}{f(X|\theta_0)} \right] = \log 1 = 0.
+M(\theta) - M(\theta_0) = \mathbb{E}_{\theta_0} \left[ \log \frac{f(X|\theta)}{f(X|\theta_0)} \right] \le \log \mathbb{E}_{\theta_0} \left[ \frac{f(X|\theta)}{f(X|\theta_0)} \right] \le \log 1 = 0.
 $$
 Equality holds iff $f(X|\theta)/f(X|\theta_0) = 1$ a.s., i.e., $\theta = \theta_0$.
 
@@ -121,9 +126,9 @@ Consequently,
 $$
 M(\theta_0) - M(\hat{\theta}_n) \le 2\eta \xrightarrow{a.s.} 0.
  $$
-By continuity of $M(\theta)$ (which follows from (A3), (A4), and the dominated convergence theorem) and Kullback–Leibler Inequality ($\theta_0$ is the unique maximizer), combined with compactness of $\Theta$, we obtain $\hat{\theta}_n \xrightarrow{a.s.} \theta_0$. More rigorously: if $\hat{\theta}_n$ did not converge a.s. to $\theta_0$, there would exist a subsequence $\hat{\theta}_{n_k} \to \theta^* \neq \theta_0$. By upper semicontinuity, $\limsup M(\hat{\theta}_{n_k}) \le M(\theta^*)$. But from above, $M(\hat{\theta}_{n_k}) \to M(\theta_0)$, so $M(\theta^*) \ge M(\theta_0)$, contradicting Lemma 1. Hence $\hat{\theta}_n \xrightarrow{a.s.} \theta_0$.
+By (A3), (A4) and reverse Fatou, $M$ is upper semicontinuous. Work on a sample path where (A5) holds. If $\hat{\theta}_n$ did not converge to $\theta_0$, compactness would give a subsequence $\hat{\theta}_{n_k} \to \theta^* \neq \theta_0$. By upper semicontinuity, $\limsup M(\hat{\theta}_{n_k}) \le M(\theta^*)$. But from above, $M(\hat{\theta}_{n_k}) \to M(\theta_0)$, so $M(\theta^*) \ge M(\theta_0)$, contradicting Lemma 1. Hence $\hat{\theta}_n \xrightarrow{a.s.} \theta_0$.
 
->[!remark]
+> [!note] Remark
 >Consistency of the MLE does not require differentiability. It only requires a compact parameter space, identifiability, some continuity (upper semicontinuity) of the log-likelihood, and an integrable envelope to guarantee uniform convergence of the sample average log-likelihood to its expectation. Once uniform convergence holds, the Kullback–Leibler inequality ensures $\theta_0$ is the unique maximizer, and the MLE naturally converges to it.
 
 ___
@@ -271,7 +276,7 @@ $$
 \tilde{\Sigma}(\theta_0) \ge I(\theta_0)^{-1}.
 $$
 Since the MLE achieves $I(\theta_0)^{-1}$, it is efficient.
->[!remark]
+> [!note] Remark
 >Consistency conditions (compact parameter space, identifiability, upper semicontinuity) are **global and topological**, ensuring existence and convergence of the extremum. Asymptotic normality/efficiency conditions (interior point, second/third-order differentiability, positive definite information matrix) are **local and smooth**, enabling a local quadratic expansion.
 >
-Consistency allows the parameter to be on the boundary. Asymptotic normality **requires an interior point**; otherwise, the Taylor expansion fails and the limiting distribution is non-standard.
+>Consistency allows the parameter to be on the boundary. Asymptotic normality **requires an interior point**; otherwise, the Taylor expansion fails and the limiting distribution is non-standard.

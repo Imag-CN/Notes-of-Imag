@@ -1,3 +1,8 @@
+---
+tags:
+  - probability/independence
+---
+
 
 >[!problem] Problem 1
 >If $P(A)=0.6, P(B)=0.5$, and $P(A\cup B)=0.8$, are $A$ and $B$ independent events? Why or why not?
@@ -8,13 +13,14 @@ ___
 
 >[!problem] Problem 2
 >Toss a fair coin 3 times, and the occurrence of each outcome is equally likely.
-a. What's sample space $\Omega$?  
-b. Let A, B, C, D be the events given by  
-$A=\{$ at least 2 heads $\}$,  
-$B=\{$ at most 2 tails $\}$,  
-$C=\{$ heads on the third toss $\}$, and  
-$D=\{$ $2$ heads and 1 tail $\}$.  
-Find the $P(A), P(B), P(C), P(D), P(A\cap B), P(A\cup C), P(A\cap C)$, and $P(B\cap D)$.
+>a. What's sample space $\Omega$?  
+>b. Let A, B, C, D be the events given by  
+>$A=\{$ at least 2 heads $\}$,  
+>$B=\{$ at most 2 tails $\}$,  
+>$C=\{$ heads on the third toss $\}$, and  
+>$D=\{$ $2$ heads and 1 tail $\}$.  
+>Find the $P(A), P(B), P(C), P(D), P(A\cap B), P(A\cup C), P(A\cap C)$, and $P(B\cap D)$.
+
 #### a.
 We use $H$ for head and $T$ for tail.
 $$
@@ -43,8 +49,9 @@ Let the line segment be $[0,1]$, then the length of longer segment is at least t
 ___
 >[!problem] Problem 4
 > There are $n+1$ apples, $n$ is positive and even, and distribute them to Tom and Jerry. Assume each apple is equally likely being assigned to Tom or Jerry.
-a. What's the probability that Tom gets less apples than Jerry?  
-b. What's the probability that Tom receive at least one apple, and Jerry receive at least two apples?
+>a. What's the probability that Tom gets less apples than Jerry?  
+>b. What's the probability that Tom receive at least one apple, and Jerry receive at least two apples?
+
 #### a.
 Since each apple is equally likely being assigned to Tom or Jerry, the probability that Tom gets less apples than Jerry equals to the probability that Jerry gets less apples than Tom.
 Since $n$ is even, Tom and Jerry cannot get the same number of apples, so Jerry gets less apples than Tom means Tom gets more apples than Jerry, and Tom gets more apples than Jerry is the complement event of Tom gets less apples than Jerry.
@@ -57,8 +64,9 @@ So the probability that Tom receive at least one apple, and Jerry receive at lea
 ___
 >[!problem] Problem 5
 > Let $A$ and $B$ be two events.
-a. If the events $A$ and $B$ are mutually exclusive, are $A$ and $B$ always independent? If the answer is no, can they ever be independent? Explain.  
-b. If $A\subset B$, can $A$ and $B$ ever be independent events? Explain.
+>a. If the events $A$ and $B$ are mutually exclusive, are $A$ and $B$ always independent? If the answer is no, can they ever be independent? Explain.  
+>b. If $A\subset B$, can $A$ and $B$ ever be independent events? Explain.
+
 #### a.
 $A$ and $B$ are mutually exclusive means $A\cap B=\varnothing$, so $P(A\cap B)$ is always $0$. 
 Therefore, $P(A\cap B)=P(A)\cdot P(B)$ ($A$ and $B$ are independent) if and only if $P(A)=0$ or $P(B)=0$.
@@ -96,17 +104,19 @@ ___
 >[!problem] Problem 7
 > A common test for AIDS is called the ELISA (enzyme-linked immunosorbent assay) test. Among 1 million people who are given the ELISA test, we can expect results similar to those given in the following table:
 > 
-|       | Has AIDS (B1) | Does Not Have AIDS (B2) | **Totals** |
-| :---------------------: | :-----------: | :---------------------: | :--------: |
-| **Test Positive (A1)** |     4,885     |         73,630          |   78,515   |
-| **Test Negative (A2)** |      115      |         921,370         |  921,485   |
-| **Totals**             |     5,000     |         995,000         | 1,000,000  |
-If one of these 1 million people is selected randomly, find the following probabilities:
-a. $P(B1)$.  
-b. $P(A1)$.  
-c. $P(A1|B2)$.  
-d. $P(B1| A1)$.  
-e. In words, what do parts (c) and (d) say?
+>|       | Has AIDS (B1) | Does Not Have AIDS (B2) | **Totals** |
+>| :---------------------: | :-----------: | :---------------------: | :--------: |
+>| **Test Positive (A1)** |     4,885     |         73,630          |   78,515   |
+>| **Test Negative (A2)** |      115      |         921,370         |  921,485   |
+>| **Totals**             |     5,000     |         995,000         | 1,000,000  |
+>
+>If one of these 1 million people is selected randomly, find the following probabilities:
+>a. $P(B1)$.  
+>b. $P(A1)$.  
+>c. $P(A1|B2)$.  
+>d. $P(B1| A1)$.  
+>e. In words, what do parts (c) and (d) say?
+
 #### a.
 $P(B1)=5,000/1,000,000=0.005$.
 #### b.

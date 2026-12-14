@@ -1,3 +1,8 @@
+---
+tags:
+  - topology/algebraic-topology/poincare-duality
+---
+
 ___
 
 > [!problem] [HAT] 3.3.3

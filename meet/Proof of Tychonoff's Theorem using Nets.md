@@ -1,6 +1,11 @@
+---
+tags:
+  - topology/general-topology/compactness
+---
+
 ___
 >[!note] Tychonoff's Theorem
-The product of any collection of compact topological spaces is compact in the product topology.
+>The product of any collection of compact topological spaces is compact in the product topology.
 
 **Proof:**
 We use a property of net: a space is compact if and only if every net has a convergent subnet.
@@ -69,3 +74,6 @@ Actually, every net has a convergent subnet $\Rightarrow$ compact can be proven 
 BPI is a proposition weaker then AC, and it's equivalent to that a space is compact if and only if every net has a convergent subnet under (Willard's definition), also equivalent to a weaker form of Tychonoff's Theorem: The product of any collection of compact Hausdorff topological spaces is compact in the product topology.
 
 AC is equivalent to the general form of Tychonoff's Theorem.
+
+> [!note] Remark
+>For an application to sequential compactness, see [[The equivalence condition of sequentially compact and compact|the product indexed by the subsets of the integers]].

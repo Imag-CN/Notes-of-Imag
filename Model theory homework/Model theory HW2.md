@@ -1,3 +1,8 @@
+---
+tags:
+  - logic/model-theory
+---
+
 ___
 
 > [!problem] [MAR] 2.5.1
@@ -19,7 +24,7 @@ $$
 $$
 for every positive integer $m$. Thus $K$ is non-Archimedean.
 
->[!remark] Remark
+> [!note] Remark
 > If we take the elementary diagram of $\mathbb{R}$, we can actually make $K$ an extension of $\mathbb{R}$.
 
 ___
@@ -104,7 +109,7 @@ $$
 $$
 Indeed, suppose
 $$
-\mathcal{M}\models\text{"$X$ is uncountable."}
+\mathcal{M}\models\text{"}X\text{ is uncountable."}
 $$
 The set of elements that $\mathcal{M}$ regards as belonging to $X$ is
 $$

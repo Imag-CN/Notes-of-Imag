@@ -1,3 +1,8 @@
+---
+tags:
+  - number-theory/algebraic-number-theory
+---
+
 ___
 *Using DeepSeek to help write markdown problem statements, and enhance writing conventions.*
 ___

@@ -1,3 +1,8 @@
+---
+tags:
+  - complex-analysis/residues
+---
+
 ___
 
 >[!problem] [GAM] VII.2.4

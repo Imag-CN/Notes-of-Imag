@@ -1,8 +1,14 @@
+---
+tags:
+  - probability/distributions
+---
+
 >[!problem] Problem 1
 > Give a sequence of Bernoulli trials of size $n$. For each Bernoulli trial, assume $P(\text{Success})=p$. Let $X$ be the number of successes of this Bernoulli sequence. Denote $\mathbb{X}$, the support of $X$.
 >a. List $\mathbb{X}$.
 >b. Find the pmf of $X$, i.e. $\forall x\in\mathbb{X}$, find $f(x)$.
 >c. Verify that $\sum_{x\in\mathbb{X}}f(x)=1$.
+
 #### a.
 $$\mathbb{X}=\{0,1,\cdots,n\}.$$
 #### b.
@@ -15,12 +21,12 @@ ___
 >a. A random variable $X$ with $P(X=1)=0.4$, $P(X=2)=0.3$, $P(X=3)=0.3$.
 >b. A random variable $X$ with $f(x)=2x$, $\forall x\in[0,1]$, otherwise $f(x)=0$.
 >c. A random variable $X$ with $$F(x)=\begin{cases}0, &\text{if }x<a,\\
-\frac{x-a}{b-a},&\text{if }a\leq x\leq b,\\
-1,&\text{if }x>b\end{cases}$$
+>\frac{x-a}{b-a},&\text{if }a\leq x\leq b,\\
+>1,&\text{if }x>b\end{cases}$$
 >where $a,b\in\mathbb{R}$ and $a<b$.
 >d. A random variable $X$ with $$F(x)=\begin{cases}0, &\text{if }x<1,\\
-\frac{k}{6},&\text{if }k\leq x<(k+1),k=1,2\ldots,5,\\
-1,&\text{if }x\geq6\end{cases}$$
+>\frac{k}{6},&\text{if }k\leq x<(k+1),k=1,2\ldots,5,\\
+>1,&\text{if }x\geq6\end{cases}$$
 >e. A random variable $X$ with $\mathbb{X}=\{1,2,\ldots,m\}$.
 >f.  A random variable $X$ with $\mathbb{X}=(a,b)$, where $a,b\in\mathbb{R}$ and $a<b$.
 
@@ -106,9 +112,9 @@ ___
 $$P(X>a+b|X>b)=\frac{e^{-\lambda (a+b)}}{e^{-\lambda b}}=e^{-\lambda a}=P(X>a),\forall b>0.$$
 ___
 >[!problem] Problem 9
-Assume $Z$ follows the standard normal distribution. Let $X=\sigma Z+\mu$, where $\sigma>0$, $\mu\in\mathbb{R}$, i.e., $X\sim N(\mu,\sigma^2)$. Denote $\Phi(z)=P(Z\leq z)$, find the following probabilities.
-a. $P(X>1)$.
-b. $P(4<X<5)$.
+>Assume $Z$ follows the standard normal distribution. Let $X=\sigma Z+\mu$, where $\sigma>0$, $\mu\in\mathbb{R}$, i.e., $X\sim N(\mu,\sigma^2)$. Denote $\Phi(z)=P(Z\leq z)$, find the following probabilities.
+>a. $P(X>1)$.
+>b. $P(4<X<5)$.
 
 #### a.
 $$\begin{align*}

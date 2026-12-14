@@ -1,3 +1,8 @@
+---
+tags:
+  - geometry/differential-geometry/submanifolds
+---
+
 ___
 
 >[!definition] Definition (Submanifold)
@@ -47,7 +52,7 @@ For $x \in W$,
 Hence $\psi(W \cap P) = \psi(W) \cap (\mathbb{R}^p \times \{0\}^{m-p})$, so $P$ is a $p$-dimensional submanifold of $M$.
 ___
 
->[!notes] Definition (Manifold with Boundary).
+>[!note] Definition (Manifold with Boundary).
 >Let $M$ be a topological space. We say that $M$ is an **$n$-dimensional topological manifold with boundary** if it is Hausdorff, second-countable, and every point $p \in M$ has a neighborhood homeomorphic to either an open subset of $\mathbb{R}^n$ or an open subset of the closed upper half-space
 >$$
 >\mathbb{H}^n := \{(x^1, \dots, x^n) \in \mathbb{R}^n \mid x^n \ge 0\}.
@@ -58,7 +63,7 @@ A point $p$ is called a **boundary point** if there exists a chart $(U, \varphi)
 An $n$-dimensional **smooth** manifold with boundary is a topological manifold with boundary equipped with a **smooth structure**, i.e., an atlas of charts $(U_\alpha, \varphi_\alpha)$ mapping $U_\alpha$ to open subsets of $\mathbb{H}^n$, such that all transition maps $\varphi_\beta \circ \varphi_\alpha^{-1}$ are smooth.
 ___
 
->[!notes] Definition (Submanifold with Boundary).
+>[!note] Definition (Submanifold with Boundary).
 >Let $M$ be an $m$-dimensional smooth manifold with boundary. A subset $N \subset M$ is called an $n$-dimensional **submanifold with boundary** of $M$ if for every point $p \in N$, there exists a coordinate chart $(U, \varphi)$ of $M$ around $p$ such that one of the following holds:
 >
 >1.  $\varphi(p) \in \operatorname{Int}(\mathbb{H}^m)$ and

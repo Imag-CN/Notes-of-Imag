@@ -1,9 +1,14 @@
+---
+tags:
+  - topology/algebraic-topology/fundamental-group
+---
+
 ___
 
 >[!definition] The Topology on Loop Spaces and Fundamental Groups
 >
 >Let $(X, x_0)$ and $(Y, y_0)$ be pointed topological spaces. We denote their loop spaces by $\Omega(X, x_0)$ and $\Omega(Y, y_0)$, both equipped with the **compact-open topology**.
->The fundamental groups are the quotient spaces $\pi_1(X, x_0) = \Omega(X, x_0)/\simeq$ and $\pi_1(Y, y_0) = \Omega(Y, y_0)/\simeq$, endowed with the corresponding quotient topologies (also called the compact-open topology).
+>The fundamental groups are the quotient spaces $\pi_1(X, x_0) = \Omega(X, x_0)/\simeq$ and $\pi_1(Y, y_0) = \Omega(Y, y_0)/\simeq$, endowed with the corresponding quotient topologies induced by the compact-open topology.
 
 ___
 
@@ -16,7 +21,7 @@ ___
 
 **Key Property:** The map $\hat{f}$ is **continuous** in the compact-open topology.
 
-**Reason:** Precomposition with a continuous map is a continuous operation in the compact-open topology. More formally, for a subbasic open set $\langle K, V \rangle = \{ \alpha \in \Omega(Y, y_0) \mid \alpha(K) \subset V \}$ in $\Omega(Y, y_0)$, its preimage under $\hat{f}$ is $\hat{f}^{-1}(\langle K, V \rangle) = \langle K, f^{-1}(V) \rangle$, which is open in $\Omega(X, x_0)$.
+**Reason:** Postcomposition with a continuous map is a continuous operation in the compact-open topology. More formally, for a subbasic open set $\langle K, V \rangle = \{ \alpha \in \Omega(Y, y_0) \mid \alpha(K) \subset V \}$ in $\Omega(Y, y_0)$, its preimage under $\hat{f}$ is $\hat{f}^{-1}(\langle K, V \rangle) = \langle K, f^{-1}(V) \rangle$, which is open in $\Omega(X, x_0)$.
 ___
 
 >[!definition] Induced Homomorphisms on Fundamental Groups
@@ -34,10 +39,10 @@ q_X \downarrow & & \downarrow q_Y \\
 \pi_1(X, x_0) & \xrightarrow{f_*} & \pi_1(Y, y_0)
 \end{array}
 $$
-where $q_X$ and $q_Y$ are the quotient maps. Since $\hat{f}$ is continuous and $q_Y$ is a quotient map, the map $f_*$ is continuous. (If $h \circ q$ is continuous and $q$ is a quotient map, then $h$ is continuous; apply this with $h = f_*$ and $q = q_X$, noting that $f_* \circ q_X = q_Y \circ \hat{f}$).
+where $q_X$ and $q_Y$ are the quotient maps. Since $\hat{f}$ is continuous and $q_X$ is a quotient map and $q_Y$ is continuous, the map $f_*$ is continuous. (If $h \circ q$ is continuous and $q$ is a quotient map, then $h$ is continuous; apply this with $h = f_*$ and $q = q_X$, noting that $f_* \circ q_X = q_Y \circ \hat{f}$).
 
->[!remark]
->This makes $\pi_1: \mathbf{Top}_* \to \mathbf{TopGrp}$ a functor to the category of topological groups.
+> [!note] Remark
+>This gives a functor to quasitopological groups. Inversion and translations descend from continuous maps on loops. Joint continuity of multiplication is a separate question.
 
 ___
 
@@ -62,13 +67,11 @@ ___
 >[!failure]
 >**The Topological Problem:** While $\Psi$ is a homeomorphism of loop spaces, the induced map $\psi$ on the quotients is **not a homeomorphism** in general.
 >
->**The Key Discrepancy:** The topology on $\mathcal{T}_{\text{co}}$ on $\pi_1(X \times Y)$ is coarser than the topology $\mathcal{T}_{\text{prod}}$ on $\pi_1(X) \times\pi_{1} (Y)$ via the algebraic isomorphism $\psi$. In other words,
->$$
->\psi: (\pi_1(X) \times \pi_1(Y), \mathcal{T}_{\text{prod}}) \to (\pi_1(X \times Y), \mathcal{T}_{\text{co}})
->$$
->is continuous, but its inverse is not.
+>**Which direction is continuous?** The two projections induce continuous maps. Together they give $\psi^{-1}$. Thus the quotient topology on $\pi_1(X\times Y)$ is at least as fine as the product topology under this identification.
 >
->**Counterexample:** As before, take $X = Y = \bigvee_{\mathbb{N}} S^1$. The algebraic isomorphism $\psi$ is not a homeomorphism; the product topology $\mathcal{T}_{\text{prod}}$ is strictly finer than $\mathcal{T}_{\text{co}}$.
+>For the other direction, $\psi\circ(q_X\times q_Y)=q_{X\times Y}\circ\Psi$ is continuous, but $q_X\times q_Y$ need not be a quotient map.
 
->[!remark]
->The functor $\pi_1: \mathbf{Top}_* \to \mathbf{TopGrp}$ does **not** preserve products. This non-commutativity, from a categorical perspective, stems from the failure of the product (as a type of limit) and the quotient (as a type of colimit) to commute.
+> [!note] Remark
+>Take $X=Y$ to be the Hawaiian earring, with base point the common point of the circles. By [Fabel’s example](https://arxiv.org/abs/0909.3086), $q_X\times q_X$ is not a quotient map. Since $q_{X\times X}\circ\Psi$ is quotient, $\psi$ cannot be a homeomorphism.
+>
+>The countable CW wedge of circles is different. Its fundamental group with the quotient topology is discrete, so it does not give this counterexample.

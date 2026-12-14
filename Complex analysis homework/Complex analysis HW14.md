@@ -1,3 +1,8 @@
+---
+tags:
+  - complex-analysis/argument-principle
+---
+
 ___
 
 >[!problem] [GAM] VIII.1.1
@@ -197,7 +202,7 @@ $$
 $$
 Since $(1-a^2)(1-b^2)>0$ and $1+a^2b^2-2ab\cos\theta=1+|z||w|>0$, $\left| \dfrac{z-w}{1-\overline{ w }z} \right|^2$ is monotonically decreasing with respect to $\cos\theta$, so it attains its maximal value when $\cos\theta=-1$ and attains its minimal value when $\cos\theta=1$. This proves the lemma.
 
->[!remark]
+> [!note] Remark
 >This is a result on Poincare disk.
 
 ___

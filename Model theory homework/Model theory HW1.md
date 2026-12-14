@@ -1,3 +1,8 @@
+---
+tags:
+  - logic/model-theory
+---
+
 ___
 
 > [!problem] [MAR] 1.4.2

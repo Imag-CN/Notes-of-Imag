@@ -1,3 +1,8 @@
+---
+tags:
+  - algebra/rings
+---
+
 ___
 
 All rings are commutative with unit.
@@ -9,7 +14,7 @@ All rings are commutative with unit.
 >\{ \text{homomorphisms } \varphi : \mathbb{Q}[x,y] \to R \} \leftrightarrow R^2
 >$$
 
-**Proof:** $R$ is a $\mathbb{Q}$-algebra.
+**Proof:** Exactly when $R$ is a $\mathbb{Q}$-algebra. A unital map must invert every nonzero integer, which determines its restriction to $\mathbb Q$. Then we may choose the images of $x,y$ freely.
 ___
 
 >[!problem] Problem 2
@@ -23,7 +28,7 @@ ___
 >$$
 >Find the ideal $\ker\varphi$.
 
-**Proof:** $(x^{2}+y^{2}-1)$.
+**Proof:** Clearly $x^2+y^2-1\in\ker\varphi$. Divide by it in $\mathbb Q[y][x]$. If the remainder $a(y)x+b(y)$ maps to zero, replace $t$ by $-t$. Only the $x$-term changes sign. Thus both terms vanish separately. Since $\varphi(y)$ is transcendental over $\mathbb Q$, $a=b=0$.
 ___
 
 >[!problem] Problem 3
@@ -36,7 +41,7 @@ ___
 >Find all ideals of the following rings:
 >(i) $\mathbb{Z}$;
 >(ii) $\mathbb{R}$;
->(iii) $\mathbb{Z}/n\mathbb{Z}$ where $n$ is a positive integer number;
+>(iii) $\mathbb{Z}/n\mathbb{Z}$ where $n$ is a positive integer;
 >(iv) $\mathbb{C}[x]$;
 >(v) $\mathbb{R}[x]$;
 >(vi) $\mathbb{Q}[x]$.
@@ -45,4 +50,4 @@ ___
 **(i)** $\{ (n):n\in \mathbb{Z} \}$.
 **(ii)** $\{ (0),(1) \}$.
 **(iii)** $\{ (d):d\mid n\}$.
-**(iv)(v)(vi)** $\{ (p(x)):p(x)\in \mathbb{F}(x) \}$ where $\mathbb{F}$ is the field.
+**(iv)(v)(vi)** $\{ (p(x)):p(x)\in \mathbb{F}[x] \}$ where $\mathbb{F}$ is the field.

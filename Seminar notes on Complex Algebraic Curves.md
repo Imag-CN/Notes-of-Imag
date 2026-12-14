@@ -1,3 +1,8 @@
+---
+tags:
+  - algebraic-geometry/curves
+---
+
 <center>
 ZIXUAN TENG
 </center>
@@ -39,7 +44,7 @@ Here are three equivalent ways in $P^2$ to define genus.
 
 ---
 
->[!notes] Definition 4.1.1 (Topological Definition)
+>[!note] Definition 4.1.1 (Topological Definition)
 >View $C$ as a compact Riemann surface. Then the genus is defined as
 >
 >$$
@@ -50,7 +55,7 @@ Here are three equivalent ways in $P^2$ to define genus.
 
 ---
 
->[!notes] Definition 4.1.2 (Analytic / Holomorphic Definition)
+>[!note] Definition 4.1.2 (Analytic / Holomorphic Definition)
 >From the complex analytic viewpoint, treating $C$ as a Riemann surface:
 >
 >$$
@@ -63,7 +68,7 @@ Here are three equivalent ways in $P^2$ to define genus.
 
 ---
 
->[!notes] Definition 4.1.3 (Algebraic-Geometric Definition)
+>[!note] Definition 4.1.3 (Algebraic-Geometric Definition)
 >In algebraic geometry, define:
 >
 >$$
@@ -76,7 +81,7 @@ Here are three equivalent ways in $P^2$ to define genus.
 
 ---
 
->[!Question] 
+>[!question] 
 >Why are these three definitions equivalent on $P^2$?
 >
 >**Hint:**  
@@ -92,7 +97,7 @@ The first method is intuitively appealing but it lies beyond the scope of this b
 
 ---
 
->[!notes] Lemma 4.2
+>[!note] Lemma 4.2
 >A complex projective line L in $P_{2}$ is homeomorphic to the *two-dimensional unit sphere*
 >
 >$$
@@ -108,17 +113,17 @@ The first method is intuitively appealing but it lies beyond the scope of this b
 This lemma shows that topologically our singular curve $C_{0}$ is homeomorphic to a union of d spheres meeting in $\frac{1}{2} d(d-1)$ points.
 
 Note that:
-- $C_p[x,y,z]$ ={homogeneous of polynomials of degree d in $x,y,z$ with complex coefficients}
-- $C_p^{nonsing}[x,y,z]$ ={$C$ nonsingular: $C\in C_p[x,y,z]$}
-- $C_p^{sing}[x,y,z]$ ={$C$ singular: $C\in C_p[x,y,z]$}
+- $C_d[x,y,z]$ ={homogeneous polynomials of degree d in $x,y,z$ with complex coefficients}
+- $C_d^{nonsing}[x,y,z]$ ={$C$ nonsingular: $C\in C_d[x,y,z]$}
+- $C_d^{sing}[x,y,z]$ ={$C$ singular: $C\in C_d[x,y,z]$}
 
 ---
->[!notes] Lemma 4.3(Euler’s Theorem on Homogeneous Functions)
+>[!note] Lemma 4.3(Euler’s Theorem on Homogeneous Functions)
 >Let
 >$$
 >f(x_1, x_2, \dots, x_n)
 >$$
->be a **homogeneous polynomial (or function)** of degree $d$.  
+>be a **homogeneous polynomial (or differentiable homogeneous function)** of degree $d$.  
 >
 >That is, for every scalar $\lambda \in \mathbb{C}$ (or $\mathbb{R}$),
 >$$
@@ -130,6 +135,8 @@ Note that:
 >$$
 >x_1 \frac{\partial f}{\partial x_1} + x_2 \frac{\partial f}{\partial x_2} + \cdots + x_n \frac{\partial f}{\partial x_n} = d\, f(x_1, x_2, \dots, x_n).
 >$$
+
+^lemma-4-3
 
 **Proof.** Since $f$ is homogeneous of degree $d$, we have
 
@@ -184,15 +191,17 @@ $$
 \boxed{ \displaystyle \sum_{i=1}^n x_i \frac{\partial f}{\partial x_i} = d f }
 $$
 ---
->[!notes] Lemma 4.4
+>[!note] Lemma 4.4
 >$$
->\dim_{C}C_p[x,y,z]=\frac{1}{2}(d+1)(d+2):=N_d,
+>\dim_{C}C_d[x,y,z]=\frac{1}{2}(d+1)(d+2):=N_d,
 >$$
->$$\dim_C C_p^{sing}[x,y,z]=N_d-1.
+>$$\dim_C C_d^{sing}[x,y,z]=N_d-1.
 >$$ 
 
+^lemma-4-4
+
 **Informal Proof (Sketch)** 
-Define the *incidence variety* $$I=\{(p,F)\in P^2\times C_d[x,y,z]:p\text{ is a singular point of }F\}$$and define $$Ip=\{F\in C_d[x,y,z]:F(p)=0,\nabla F(p)=0\}$$By [[#**Lemma 4.3(Euler’s Theorem on Homogeneous Functions)**|Lemma 4.3]],
+Define the *incidence variety* $$I=\{(p,F)\in P^2\times C_d[x,y,z]:p\text{ is a singular point of }F\}$$and define $$Ip=\{F\in C_d[x,y,z]:F(p)=0,\nabla F(p)=0\}$$By [[#^lemma-4-3|Lemma 4.3]],
 $$
 xF_x+yF_y+zF=dF.
 $$
@@ -207,11 +216,11 @@ $$
  
 ---
 
->[!tip] Remark 4.5
+> [!note] Remark 4.5
 >Take$$F(x,y,z)=y^2z^{(d-2)}-x^d,$$Then F only has one singular point at $[x,y,z]=[0,0,1]$.
 
 ---
-By [[#**Lemma 4.4|Lemma 4.4]], the subset $C_{d}^{\text{nonsing}}[x, y, z]$ is dense in  $C_{d}[x, y, z]$ . 
+By [[#^lemma-4-4|Lemma 4.4]], the subset $C_{d}^{\text{nonsing}}[x, y, z]$ is dense in  $C_{d}[x, y, z]$ . 
 It is in fact always possible to perturb the coefficients of the polynomial defining $C$ by an arbitrarily small amount to get a nonsingular projective curve $C^{'}$. 
 Then take $C=C_0$.  It turns out that what happens on a topological level when such a perturbation takes place is that the singular points of intersection of the projective lines making up $C_{0}$ become very thin smooth "necks" or handles joining the projective lines (cf. Figure 4.3). Precisely $d-1$ of these handles are used to join the $d$ spheres together to form one sphere (topologically). Thus the nonsingular perturbation $C_{1}$ of $C_{0}$ is topologically equivalent to a sphere with $$\frac{1}{2}d(d-1)-(d-1)=\frac{1}{2}(d-1)(d-2)$$
 handles. Thus we have at least one nonsingular curve with the right topology.
@@ -221,7 +230,7 @@ handles. Thus we have at least one nonsingular curve with the right topology.
 The second step is to show that that if the coefficients of the polynomial defining a nonsingular curve are perturbed by a sufficiently small amount then the topology of the curve remains unchanged.
 
 The third step is to show that the space $C_{d}^{\text{nonsing}}[x, y, z]$ of homogeneous polynomials of degree $d$ in $x,y,z$ defining nonsingular projective curves is path-connected. For $P(x,y,z),Q(x,y,z)\in C_{d}^{\text{nonsing}}[x, y, z]$  
-Take$$P_t(x,y,z)=(1-t)P(x,y,z)+tQ(x,y,z)$$to get a path from $P(x, y, z)$ to $Q(x, y, z)$ in the space $C_{d}[x, y, z]$. Since such a path has real dimension one and the complement of $C_{d}^{\text{nonsing}}[x, y, z]$ in $C_{d}[x, y, z]$ has real codimension(By [[#**Lemma 4.4|Lemma 4.4]]) two we can always shift the path very slightly to ensure that it misses the complement of $C_{d}^{\text{nonsing}}[x, y, z]$ and hence defines a path in $C_{d}^{\text{nonsing}}[x, y, z]$ as required.
+Take$$P_t(x,y,z)=(1-t)P(x,y,z)+tQ(x,y,z)$$to get a path from $P(x, y, z)$ to $Q(x, y, z)$ in the space $C_{d}[x, y, z]$. Since such a path has real dimension one and the complement of $C_{d}^{\text{nonsing}}[x, y, z]$ in $C_{d}[x, y, z]$ has real codimension(By [[#^lemma-4-4|Lemma 4.4]]) two we can always shift the path very slightly to ensure that it misses the complement of $C_{d}^{\text{nonsing}}[x, y, z]$ and hence defines a path in $C_{d}^{\text{nonsing}}[x, y, z]$ as required.
 
 Now we can put these three steps together to obtain the result we want. Let C be any nonsingular projective curve of degree d in $P_{2}$. By the first step there exists a nonsingular projective curve $C_{1}$ of degree $d$ in $P_{2}$ which is topologically a sphere with $$g=\frac{1}{2}(d-1)(d-2)$$handles. By the third step there is a path$$t\mapsto C_t, t\in[0,1]$$from C to $C_{1}$ in the space of nonsingular projective curves of degree d in $P_{2}$. By the second step, given $t\in[0,1]$ there exists $\varepsilon(t)>0$ such that if $s\in[0,1]$ and $|t-s|<\varepsilon(t)$ then $C_{s}$ is homeomorphic to $C_{t}$. It is now easy to deduce that $C_{s}$ and $C_{t}$ are topologically equivalent for all $s, t\in[0,1]$. In particular C is homeomorphic to $C_{1}$ and hence is topologically a sphere with $$g=\frac{1}{2}(d-1)(d-2)$$handles. $\square$ 
 
@@ -234,11 +243,11 @@ To have the second method of proof, we first need to learn two things, **branche
 Let C be a nonsingular projective curve in $P_{2}$ defined by a homogeneous polynomial $P(x, y, z)$ of degree $d>1$. By applying a suitable projective transformation we may assume that $[0,1,0]\notin C$. Then we have a well-defined map $\phi: C\rightarrow P_{1}$ given by$$\phi[x,y,z]=[x,z]$$
 
 ---
->[!notes] Definition 4.3
-The ramification index $\nu_{\phi}[a, b, c]$ of $\phi$ at a point $[a, b, c]\in C$ is the order of the zero of the polynomial $P(a, y, c)$ in y at $y=b$. The point $[a, b, c]$ is called a ramification point of $\phi$ if $\nu_{\phi}[a, b, c]>1$.
+>[!note] Definition 4.3
+>The ramification index $\nu_{\phi}[a, b, c]$ of $\phi$ at a point $[a, b, c]\in C$ is the order of the zero of the polynomial $P(a, y, c)$ in y at $y=b$. The point $[a, b, c]$ is called a ramification point of $\phi$ if $\nu_{\phi}[a, b, c]>1$.
 
 ---
->[!tip] Remark 4.4
+> [!note] Remark 4.4
 >(i) $\nu_{\phi}[a, b, c]>0$ if and only if $[a, b, c]\in C$.
 >(ii) $\nu_{\phi}[a, b, c]>1$ if and only if
 >$$
@@ -286,7 +295,7 @@ Note that each copy of $D\cup\{\infty\}$ is topologically a disc, and its bounda
 This agrees with the degree-genus formula when $d=3$ we get $g=1$.
 
 ---
->[!notes] Lemma 4.5
+>[!note] Lemma 4.5
 >The inverse image $\phi^{-1}([a, c])$ of any $[a, c]$ in $P_{1}$ under $\phi$ contains exactly
 >$$
 >d-\sum_{p\in\phi^{-1}({a,c})}(v_{\phi}(p)-1)
@@ -298,13 +307,13 @@ This agrees with the degree-genus formula when $d=3$ we get $g=1$.
  **Proof.** A point of C lies in $\phi^{-1}([a, c])$ i and only if it is of the form $[a, b, c]$ where $b\in C$ satisfies$$P(a,b,c)=0.$$By assumption $[0,1,0]\notin C$ so $P(0,1,0)\neq 0$. Hence we may assume that $P(0,1,0)=1$. Then $P(a, y, c)$ is a monic polynomial of degree d in y so$$P(a,b,c)=\Pi _{1\le i\le r}(y-b_i)^{m_i}$$where $b_{1},\ldots, b_{r}$ are distinct complex numbers and $m_{1},\ldots, m_{r}$ are positive integers such that$$m_1+…+m_r=d.$$Thus$$\phi^{-1}([a,c])=\{[a,b_i,c]:1\le i\le r\}$$and the ramification index of $\phi$ at $\left[a, b_{i}, c\right]$ is$$\nu_{\phi}[a,b_i,c]=m_i$$The result follows.$\square$
 
 ---
->[!notes] Definition 4.6
-Let R be the set of ramification points of $\phi$. The image $\phi(R)$ of R under $\phi$ is called *the branch locus* of $\phi$, and $\phi: C\rightarrow P_{1}$ is called *a branched cove*r of $P_{1}$.
+>[!note] Definition 4.6
+>Let R be the set of ramification points of $\phi$. The image $\phi(R)$ of R under $\phi$ is called *the branch locus* of $\phi$, and $\phi: C\rightarrow P_{1}$ is called *a branched cover of $P_{1}$.
 
 ---
->[!notes] Lemma 4.7
-(i) $\phi$ has at most $d(d-1)$ ramification points.  
-(ii) If $\nu_\phi[a,b,c] \leq 2$ for all $[a,b,c] \in C$ then $C$ has exactly $d(d-1)$ ramification points.
+>[!note] Lemma 4.7
+>(i) $\phi$ has at most $d(d-1)$ ramification points.  
+>(ii) If $\nu_\phi[a,b,c] \leq 2$ for all $[a,b,c] \in C$ then $C$ has exactly $d(d-1)$ ramification points.
 
 **Proof.** Since $C$ is nonsingular it is irreducible (see corollary 3.10). By assumption $[0,1,0] \not\in C$ so the coefficient $P(0,1,0)$ of $y^d$ in $P(x,y,z)$ is nonzero. Thus the homogeneous polynomial  
 $$
@@ -341,7 +350,7 @@ $$
 This contradiction completes the proof. □
 
 ---
->[!notes] Lemma 4.8
+>[!note] Lemma 4.8
 >By applying a suitable projective transformation to $C$ we may assume that
 >$$
 >\nu_\phi[a,b,c] \leq 2

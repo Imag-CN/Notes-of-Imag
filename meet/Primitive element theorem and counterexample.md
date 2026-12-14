@@ -5,13 +5,14 @@ tags:
   - 单扩张
   - 可分扩张
   - 正规扩张
+  - algebra/field-theory/primitive-elements
 ---
 
 >[!problem] Primitive Element Theorem
 >Let $E/F$ be a finite field extension. The following are equivalent:
 >(1) $E/F$ is a **simple extension**, i.e. there exists $\alpha \in E$ such that $E = F(\alpha)$. Such an $\alpha$ is called a **primitive element**.
->(2) There are only finitely many** intermediate fields **$K$ with $F \subseteq K \subseteq E$.
-Moreover, if $E/F$ is **separable**, then these conditions hold.
+>(2) There are only finitely many **intermediate fields** $K$ with $F \subseteq K \subseteq E$.
+>Moreover, if $E/F$ is **separable**, then these conditions hold.
 
 ___
 ### 1. (1) $\Rightarrow$ (2)
@@ -27,13 +28,13 @@ Denote $m_K(x)$ as $x^d+a_{d-1}x^{d-1}+\cdots+a_0$, let $K_0=F(a_{d-1},\cdots,a_
 Since $E=K(\alpha)=K_0(\alpha)$ and $m_K(x)$ is the minimal polynomial of $\alpha$ in both $K$ and $K_0$, we have $[E:K]=[E:K_0]$.
 Since $[E:F]= [E:K][K:F]=[E:K_0][K_0:F]$, we have $[K:F]=[K_0:F]$.
 On the other hand, $K_0\subseteq K$, so $K_0=K$.
-This guarantees that $\phi (K)$ is injective.
+This guarantees that $\phi$ is injective.
 Since $m(x)$ has only finitely many monic divisors in $E[x]$, there are only finitely many intermediate fields.
 ___
 ### 2. (2) $\Rightarrow$ (1)
 
 #### Case 1: $F$ is finite.
-Then $E$ is finite. The multiplicative group $E^\times$ is cyclic. Let $\alpha$ be a generator. Then $E = F(\alpha)$.
+Then $E$ is finite. The multiplicative group $E^\times$ is cyclic (the argument in [[Abstract algebra HW13]] works for any finite field). Let $\alpha$ be a generator. Then $E = F(\alpha)$.
 #### Case 2: $F$ is infinite.
 Since $E/F$ is finite, we can write $E = F(\beta_1, \dots, \beta_m)$. 
 By induction, it suffices to show: If $E = F(\alpha, \beta)$ and there are finitely many intermediate fields, then $E/F$ is simple.
@@ -62,7 +63,7 @@ Let $F = \mathbb{Q}$, $E = \mathbb{Q}(\sqrt{2}, \sqrt{3})$. This is separable si
 ___
 ### 5. Counterexample showing (1)(2) $\not\Rightarrow$ separable
 Let $F = \mathbb{F}_p(t)$, $E = F(t^{1/p})$.
-Then $x^{1/p}$ is a primitive element.
+Then $t^{1/p}$ is a primitive element.
 This extension is inseparable because the minimal polynomial of $t^{1/p}$ over $F$ is $x^p - t$, which has derivative $0$ in characteristic $p$.
 ___
 ### 6. Counterexample in Inseparable Case

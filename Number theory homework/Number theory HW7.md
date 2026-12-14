@@ -1,3 +1,8 @@
+---
+tags:
+  - number-theory/local-fields
+---
+
 ___
 *Using Chatgpt to help write markdown problem statements, provided ideas for problem 1, 2 and 3, and enhance writing conventions.*
 ___
@@ -54,7 +59,9 @@ The valuation rings of the completions are obtained by taking closures.
 > $$
 > are not isomorphic over $\mathbb{Q}_p$.
 >
-> **[Remark]** Nonisomorphic perfectoid fields can have isomorphic tilts. The fields $\widehat{\mathbb{Q}_p(p^{1/p^\infty})}$ and $\widehat{\mathbb{Q}_p(\zeta_{p^\infty})}$ are different untilts of $\widehat{\mathbb{F}_p((t^{1/p^\infty}))}$.
+
+> [!note] Remark
+> Nonisomorphic perfectoid fields can have isomorphic tilts. The fields $\widehat{\mathbb{Q}_p(p^{1/p^\infty})}$ and $\widehat{\mathbb{Q}_p(\zeta_{p^\infty})}$ are different untilts of $\widehat{\mathbb{F}_p((t^{1/p^\infty}))}$.
 
 **Proof:**
 We use the previous homework's conclusions that
@@ -138,7 +145,9 @@ ___
 > $$
 > such that $\theta([x])=x^\sharp$ for every $x\in A^\flat$.
 >
-> **[Remark]** It is not hard to see how to define $\theta$ uniquely; the main problem is to check the homomorphism property.
+
+> [!note] Remark
+> It is not hard to see how to define $\theta$ uniquely; the main problem is to check the homomorphism property.
 >
 > (3) Show that $\theta$ is surjective.
 >

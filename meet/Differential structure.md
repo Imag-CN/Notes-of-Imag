@@ -1,7 +1,12 @@
+---
+tags:
+  - geometry/differential-geometry/smooth-manifolds
+---
+
 ___
 
 > [!problem]
-> Let $M$ be a topological manifold. Given an $C^r$-atlas $\mathcal{A}$ on $M$, prove that there exists a unique $C^r$-differentiable structure (i.e. a maximal atlas) $\mathcal{D}$ on $M$ that contains $\mathcal{A}$.
+> Let $M$ be a topological manifold. Given a $C^r$-atlas $\mathcal{A}$ on $M$, prove that there exists a unique $C^r$-differentiable structure (i.e. a maximal atlas) $\mathcal{D}$ on $M$ that contains $\mathcal{A}$.
 
 **Proof:**
 Let $\mathcal{A} = \{(U_\alpha, \phi_\alpha)\}_{\alpha \in I}$ be a $C^r$-atlas on $M$. Define $\mathcal{D}$ to be the set of all charts $(V, \psi)$ on $M$ that are $C^r$-compatible with every chart in $\mathcal{A}$, i.e., for all $\alpha \in I$, the transition maps  
@@ -85,3 +90,6 @@ $$
 is $C^1$ by construction. Similarly, $F^{-1}$ is $C^1$ in local coordinates.
 
 Hence, all $C^1$ structures on $\mathbb{R}$ are $C^1$-diffeomorphic.
+
+> [!note] Remark
+>For the local models at boundary points, see [[Submanifold with Boundary]].

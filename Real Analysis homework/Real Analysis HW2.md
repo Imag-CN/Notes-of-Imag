@@ -1,3 +1,8 @@
+---
+tags:
+  - analysis/measure-theory/measurability
+---
+
 ___
 
 > [!problem] [SHE] 2A.8
@@ -114,7 +119,7 @@ ___
 
 **Proof:**
 Let $A$ be the set described. For each $n \in \mathbb{N}$, let
-$$E_n = \{x \in \mathbb{R} : \text{the $n$-th digit in the decimal expansion of $x$ is 5}\}.$$
+$$E_n = \{x \in \mathbb{R} : \text{the }n\text{-th decimal digit of }x\text{ is 5}\}.$$
 Each $E_n$ is a countable union of intervals (since fixing a digit gives a countable union of intervals of length $10^{-n}$), hence Borel.
 
 The set of numbers whose decimal expansion contains infinitely many $5$'s is

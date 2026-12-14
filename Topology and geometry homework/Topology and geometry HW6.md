@@ -1,3 +1,8 @@
+---
+tags:
+  - topology/general-topology
+---
+
 ___
 
 >[!problem] Problem 1

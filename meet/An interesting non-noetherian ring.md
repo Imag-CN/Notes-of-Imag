@@ -1,3 +1,8 @@
+---
+tags:
+  - algebra/commutative-algebra/modules
+---
+
 ___
 
 >[!example] An interesting non-noetherian ring
