@@ -68,3 +68,5 @@ is injective since $G$ is torsion-free. Moreover, $G\otimes_{\mathbb{Z}}\mathbb{
 Thus every model of $T$ embeds into a model of $\operatorname{DAG}$. Since universal sentences are preserved under substructures, $T\models\operatorname{DAG}_{\forall}$.
 
 Therefore $\operatorname{DAG}_{\forall}=T$.
+___
+
